@@ -120,6 +120,7 @@ details.fold[open]>summary{margin-bottom:10px}
 .wx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
 .wx div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 10px;font-size:14px}.wx b{display:block;font-size:15px}
 @media(max-width:600px){.pc{flex-direction:row}.pc img,.noimg{width:120px;aspect-ratio:3/4;object-fit:contain;background:#fff;flex:none;align-self:flex-start;margin:12px 0 0 12px;border-radius:10px}.noimg span{font-size:15px}.noimg small{display:none}.pb{padding:10px 12px 12px}}
+table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}table.cmp th,table.cmp td{text-align:start;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}table.cmp thead th{font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--line)}table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--mute)}table.cmp td.zh{font-size:17px;white-space:nowrap}.tipgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.tipgrid .box{margin:0}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""></head><body>
 
@@ -139,7 +140,7 @@ details.fold[open]>summary{margin-bottom:10px}
 </div></header>
 
 <nav class="scroll" aria-label="섹션">
-<a href="#map">지도</a><a href="#contact">연락처</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#nightmap">밤 동선 지도</a><a href="#taxi">택시 거리</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#check">준비물</a>
+<a href="#map">지도</a><a href="#contact">연락처</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#nightmap">밤 동선 지도</a><a href="#taxi">택시 거리</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#tips">현지 팁</a><a href="#check">준비물</a>
 </nav>
 
 <section class="band" id="map"><div class="wrap">
@@ -163,6 +164,27 @@ details.fold[open]>summary{margin-bottom:10px}
 <p class="ds">가격 대비 볼거리와 겨울 날씨로 판단했습니다. 카드의 "자세히"를 누르면 모두투어 설명과 인터넷 확인 내용이 나옵니다.</p>
 <div class="legend"><span><span class="v ok">추천</span> 하는 게 좋음</span><span><span class="v hm">고민</span> 취향·날씨 따라</span><span><span class="v no">패스</span> 안 함</span></div>
 <div class="optgrid" id="optlist"></div>
+<details class="fold" open><summary>헷갈리는 선택관광 비교</summary>
+<h3 class="h3s">노산 양구 vs 노산 거봉</h3>
+<p class="ds">둘 다 같은 노산(崂山) 안의 다른 구역이고, 가격($100)과 시간(3시간)이 같습니다. 양구는 바다와 바위산을 같이 보는 코스, 거봉은 최고봉 쪽 산 풍경 코스입니다.</p>
+<div class="scroll"><table class="cmp"><thead><tr><th></th><th>양구 (仰口)</th><th>거봉 (巨峰)</th></tr></thead><tbody>
+<tr><th>위치</th><td>노산 북동쪽 바닷가</td><td>노산 한가운데, 최고봉(약 1,133m) 쪽</td></tr>
+<tr><th>보는 것</th><td>바다를 끼고 솟은 바위 봉우리, 도교 사원</td><td>정상부에서 내려다보는 산 풍경</td></tr>
+<tr><th>안 하면</th><td>신선마을에서 자유시간</td><td>양구 해수욕장에서 자유시간</td></tr>
+<tr><th>지금 상태</th><td>운영 중 (폐쇄 공지 없음)</td><td><b>12월 13일부터 입장 중단</b> (길 결빙·케이블카 점검, 재개일 미정)</td></tr>
+<tr><th>판단</th><td><span class="v ok">추천</span> 26일 맑음 예보</td><td><span class="v no">패스</span> 열려도 겨울엔 양구가 덜 추움</td></tr>
+</tbody></table></div>
+<h3 class="h3s">동모 반도원 불야성 vs 명월·산해간 불야성</h3>
+<p class="ds">서로 다른 곳입니다. 둘 다 조명·퍼레이드·먹거리가 있는 야경 테마거리라 성격이 비슷해서, 하룻밤에 하나만 고르면 됩니다.</p>
+<div class="scroll"><table class="cmp"><thead><tr><th></th><th>동모 반도원 (선택관광)</th><th>명월·산해간 (밤 계획 A)</th></tr></thead><tbody>
+<tr><th>가는 방법</th><td>가이드와 단체 이동, $35</td><td>우리끼리 택시</td></tr>
+<tr><th>호텔에서</th><td>22km, 택시 약 21분</td><td>33.8km, 택시 약 32분 (편도 약 70위안)</td></tr>
+<tr><th>주제</th><td>『서유기』: 손오공 퍼레이드, 전통 공연</td><td>『산해경』 신화: 18~21시에 퍼레이드·공연</td></tr>
+<tr><th>정보</th><td>2026년 8월 개장 예정 보도뿐, 후기·입장료 못 찾음</td><td>후기 많음. 2026년 5월부터 유료(약 60위안)라는 블로그 있음</td></tr>
+<tr><th>비용 (1인)</th><td>$35 (약 250위안)</td><td>택시 왕복 약 140위안을 인원수로 나눔 + 입장료 약 60위안(확인 필요)</td></tr>
+</tbody></table></div>
+<p class="small">가이드가 동모 반도원을 제안하면 "문을 열었는지", "$35에 입장료가 포함되는지"를 묻고 정하세요. 편하게 가려면 동모, 검증된 곳을 원하면 명월·산해간입니다.</p>
+</details>
 <details class="fold"><summary id="optnosum">패스한 선택관광 보기</summary><div class="optgrid" id="optno"></div></details>
 <p class="small" style="margin-top:12px">선택관광은 현지에서 가이드에게 신청하고 달러 현금으로 냅니다. 안 하는 사람은 각 카드의 "안 하면" 장소에서 기다립니다. 일정표에 날짜가 적힌 것은 1일차 맥주박물관(휴관), 2일차 마사지·노산 양구풍경구뿐이고, 나머지는 가이드가 현장에서 제안할 수 있는 목록입니다.</p>
 <details class="small"><summary>계산 기준</summary><p>2026-12-21 검색 기준입니다. 가격은 성인·아동 같고, 원화는 상품 페이지 환율($1 = 1,349.9원), 위안화는 1위안 ≈ 190원으로 계산했습니다. 현지 가격은 바뀔 수 있습니다.</p></details>
@@ -240,6 +262,32 @@ details.fold[open]>summary{margin-bottom:10px}
 <div><b>고민: 밤 선택관광</b><span>+$90</span><small>약 12만 원 (야경유람선 $40, 야시장 $15, 동모 불야성 $35). 밤 계획 A·B와 시간이 겹칩니다</small></div>
 </div>
 <p class="small">달러는 소액권으로 1인 $140(가이드 경비 + 노산)에, 고민 항목을 할 만큼 더 준비하세요(필수 경비 + 선택관광). 그 밖의 현지 지출은 위안화나 알리페이로 냅니다. 포함: 공항세, 여행자보험(최대 1억 원), 호텔 2박, 식사 9번(일정표 기준, 1일차 아침 포함). 불포함: 각종 매너팁(포터, 마사지, 객실, 테이블).</p>
+</div></section>
+
+<section class="band" id="tips" style="padding-top:0"><div class="wrap">
+<h2>현지에서 알아둘 것</h2>
+<p class="ds">구글 지도가 잘 맞지 않고 결제는 휴대폰으로 하는 나라라 미리 알아두면 편한 것들입니다.</p>
+<div class="tipgrid">
+<div class="box"><h3>시간·돈</h3><p class="ds">중국은 한국보다 <b>1시간 늦습니다</b>. 비행기 시간표는 현지 시각입니다(청도 도착 07:20 = 한국 08:20). 1위안은 약 190~200원입니다. 대부분 알리페이로 내고, 노점·택시용으로 현금을 조금 챙깁니다. 식당 팁은 없습니다.</p></div>
+<div class="box"><h3>휴대폰 앱</h3><p class="ds"><b>알리페이</b>(결제, 안에 디디 택시 포함), <b>고덕지도(高德地图, 영어판 AMap)</b>나 아이폰 기본 지도(구글 지도는 중국에서 위치가 틀림), <b>파파고</b>(카메라로 메뉴판 번역), <b>디엔핑(大众点评)</b>(맛집·영업시간). 택시 기사에게는 영어 이름 말고 중국어 주소를 보여주세요.</p></div>
+<div class="box"><h3>전기</h3><p class="ds">220V라 충전기는 그대로 씁니다. 다만 콘센트가 11자 3핀(I형)만 있는 곳이 있어 <b>멀티 어댑터</b>를 챙기세요. 드라이기는 호텔 것을 쓰는 게 낫습니다.</p></div>
+<div class="box"><h3>물·화장실·식당</h3><p class="ds">수돗물은 마시지 말고 생수를 삽니다. 공중화장실은 휴지가 없는 곳이 많아 <b>휴지·물티슈</b>를 들고 다니세요. 식당에서는 찬물 대신 뜨거운 물이나 차가 나옵니다. 고수가 싫으면 주문할 때 말하세요(아래 표).</p></div>
+<div class="box"><h3>공항·짐</h3><p class="ds"><b>라이터·성냥은 중국 출발편에서 압수</b>되니 두고 오세요. 액체는 기내에 100ml까지라 술·소스·치약은 부치는 짐에 넣습니다. 수하물 허용량은 예약 확인서로 확인하세요(산동항공 국제선은 위탁 20~23kg, 기내 5kg이라는 비공식 자료가 있습니다). 3일차에는 짐을 하루 종일 버스에 둡니다.</p></div>
+<div class="box"><h3>한국 입국</h3><p class="ds">면세 한도($800, 술 2L)를 넘거나 신고할 물건이 있으면 '여행자 세관신고' 앱으로 미리 신고하면 빠릅니다. 건강상태질문서(Q-CODE)는 2026년 4분기 기준 중국 중점검역 지역이 광둥·광시뿐이라, 청도에서 오면 열·기침 같은 증상이 있을 때만 냅니다. 고기 가공품 반입 금지는 <a href="#shop">쇼핑</a> 아래 상자를 보세요.</p></div>
+<div class="box"><h3>성탄절 (25일)</h3><p class="ds">중국은 성탄절이 공휴일이 아니라 관공서·가게는 평소대로 엽니다. 다만 시내 쇼핑가와 천주교당은 사진 찍으러 온 사람으로 붐빕니다. 소지품을 조심하세요.</p></div>
+</div>
+<details class="fold"><summary>쓸 만한 중국어 한마디</summary><div class="scroll"><table class="cmp"><thead><tr><th>하고 싶은 말</th><th>중국어 (보여주기)</th><th>읽기</th></tr></thead><tbody>
+<tr><th>이거 얼마예요?</th><td class="zh">这个多少钱？</td><td>쩌거 뚜어샤오 치엔</td></tr>
+<tr><th>여기로 가 주세요 (주소 보여주며)</th><td class="zh">请去这里</td><td>칭 취 쩌리</td></tr>
+<tr><th>고수 빼 주세요</th><td class="zh">不要香菜</td><td>부야오 샹차이</td></tr>
+<tr><th>안 맵게 해 주세요</th><td class="zh">不要辣</td><td>부야오 라</td></tr>
+<tr><th>화장실 어디예요?</th><td class="zh">厕所在哪里？</td><td>처쑤어 짜이 나리</td></tr>
+<tr><th>계산할게요</th><td class="zh">买单</td><td>마이딴</td></tr>
+<tr><th>봉투 하나 주세요</th><td class="zh">要一个袋子</td><td>야오 이거 따이쯔</td></tr>
+<tr><th>너무 비싸요 (시장에서)</th><td class="zh">太贵了</td><td>타이 꾸이 러</td></tr>
+<tr><th>알리페이 돼요?</th><td class="zh">可以用支付宝吗？</td><td>커이 용 쯔푸바오 마</td></tr>
+</tbody></table></div></details>
+<p class="small">출처: <a href="https://www.wanderinchina.com/ko/survival-guide/useful-mobile-apps/amap-gaode-map/">고덕지도 가이드</a> · <a href="https://www.trip.com/guide/info/china-plug.html">트립닷컴 중국 콘센트 안내</a> · 질병관리청 중점검역관리지역 발표(2026년 4분기) · <a href="https://apps.apple.com/kr/app/%EC%97%AC%ED%96%89%EC%9E%90-%EC%84%B8%EA%B4%80%EC%8B%A0%EA%B3%A0/id1596697323">여행자 세관신고 앱</a></p>
 </div></section>
 
 <section class="band" id="check" style="padding-top:0"><div class="wrap">
@@ -373,7 +421,11 @@ const CHK=[
 "알리페이 또는 위챗페이에 한국 카드 연결, 디디(DiDi) 설치",
 "데이터 로밍 또는 홍콩 기반 eSIM (중국 현지 유심은 구글·카카오톡이 막힘)", "보조배터리는 3C 인증 표시가 있는 것만, 기내 반입만 가능(기내 사용 금지)", "위안화 현금 조금 (알리페이 외국 카드는 200위안 넘는 결제에 약 3% 수수료)",
 "패딩·장갑·목도리·핫팩 (예보: 25일 눈·바람 1/-5도, 26일 하루 종일 영하 -1/-5도, 27일 4/-2도. 24일에 예보 다시 확인)",
-"호텔 중국어 주소 캡처: 即墨希尔顿逸林酒店"
+"호텔 중국어 주소 캡처: 即墨希尔顿逸林酒店",
+"앱 설치: 알리페이, 고덕지도(AMap), 파파고, 디엔핑",
+"멀티 어댑터, 휴지·물티슈, 상비약(감기약·소화제·진통제)",
+"예약 확인서에서 수하물 허용량 확인 (술·소스를 사 올 거면 무게 계산)",
+"여권 사진면을 휴대폰에 저장"
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const won=d=>Math.round(d*1349.9/500)*500;
