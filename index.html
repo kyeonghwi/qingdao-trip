@@ -67,7 +67,11 @@ ol.steps li.fly i{background:var(--ink);color:var(--bg)}
 .opt .nm{font-weight:900;font-size:17px;line-height:1.3}
 .opt .pr{font-size:22px;font-weight:900;white-space:nowrap}
 .opt .meta{font-size:14px;color:var(--mute);margin:4px 0 6px}
-.opt .why{font-size:15px}
+.opt .why{font-size:15px;margin-bottom:8px}
+.opt .why b,.opt .sec b{display:block;font-size:13px;color:var(--mute);font-weight:700}
+.opt .sec{font-size:14.5px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.opt .src{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.opt .src a{color:var(--d2)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0 16px;font-size:15px}
 .sum{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:14px 0}
 .sum div{background:var(--card);border-radius:14px;padding:14px 16px}
@@ -95,7 +99,7 @@ footer{font-size:14px;color:var(--mute)}
 <div><b>인천공항 집결</b><span>1터미널 03:55까지 (출발 3시간 전)</span></div>
 <div><b>호텔 (2박 같은 곳)</b><span>더블트리 바이 힐튼 지모</span></div>
 <div><b>현지에서 낼 돈 (필수)</b><span>가이드·기사 경비 $40/인</span></div>
-<div><b>선택관광 결론</b><span>맥주박물관은 휴관, 노산만 날씨 보고</span></div>
+<div><b>선택관광 결론</b><span>노산 양구·갈매기 유람선·천고정쇼만 고민</span></div>
 </div>
 </div></header>
 
@@ -122,8 +126,8 @@ footer{font-size:14px;color:var(--mute)}
 <section class="band" style="padding-top:0"><div class="wrap" id="days"></div></section>
 
 <section class="band" id="options" style="padding-top:0"><div class="wrap">
-<h2>선택관광 15개 중 고민할 건 노산 하나</h2>
-<p class="ds">기준: 저녁이거나 우리끼리 따로 갈 수 있는 것은 모두 패스. 낮 일정 중이라 따로 갈 수 없고, 청도에서만 할 수 있는 것만 남겼습니다. 가격은 성인·아동 같고, 원화는 상품 페이지 환율($1 = 1,349.9원)로 계산했습니다.</p>
+<h2>선택관광 15개 중 고민할 건 3개</h2>
+<p class="ds">각 카드에 모두투어 상품 설명과 인터넷에서 확인한 내용(2026-12-21 검색)을 함께 적었습니다. 기준: 저녁이거나 우리끼리 따로 갈 수 있는 것은 모두 패스. 낮 일정 중이라 따로 갈 수 없고, 청도에서만 할 수 있는 것만 남겼습니다. 가격은 성인·아동 같고, 원화는 상품 페이지 환율($1 = 1,349.9원)로, 위안화는 1위안 ≈ 190원으로 계산했습니다. 현지 가격은 바뀔 수 있습니다.</p>
 <div class="legend"><span><span class="v ok">추천</span> 하는 게 좋음</span><span><span class="v hm">고민</span> 취향·날씨 따라</span><span><span class="v no">패스</span> 안 함</span></div>
 <div class="optgrid" id="optlist"></div>
 <p class="small" style="margin-top:12px">선택관광은 현지에서 가이드에게 신청하고 달러 현금으로 냅니다. 안 하는 사람은 각 카드의 "안 하면" 장소에서 기다립니다. 일정표에 날짜가 적힌 것은 1일차 맥주박물관(휴관), 2일차 마사지·노산 양구풍경구뿐이고, 나머지는 가이드가 현장에서 제안할 수 있는 목록입니다.</p>
@@ -136,7 +140,7 @@ footer{font-size:14px;color:var(--mute)}
 <div>
 <div class="box"><h3>1일차 밤 (25일, 크리스마스)</h3><p class="ds">삼겹살 무제한 저녁 뒤 호텔로 돌아갑니다. 객실 칭다오 맥주 2캔으로 가볍게 쉬고, 다음 날을 위해 일찍 잡니다. 새벽 3시대에 공항에 나온 날이라 무리하지 않는 편이 좋습니다.</p></div>
 <div class="box"><h3>2일차 밤 (26일, 토요일) · 여기서 놀기</h3><p class="ds">양꼬치·맥주 저녁 뒤 두 가지 중 하나를 고릅니다.</p>
-<p class="ds"><b>A. 호텔 근처 (쉬움):</b> 지묵고성 야경 산책(호텔에서 차로 10분 안팎, 고성 거리는 밤에 조명을 켬). 또는 호텔 근처 마사지 가게. 선택관광 마사지($35~50)보다 대개 싸고, 디엔핑(大众点评) 앱으로 찾습니다.</p>
+<p class="ds"><b>A. 호텔 근처 (쉬움):</b> 지묵고성 야경 산책(호텔에서 차로 10분 안팎, 24시간 무료 입장). 금·토·일 20:00에 남문 성벽에서 15분짜리 조명쇼를 합니다(2026년 봄 기준이라 겨울에도 하는지는 미확인). 1일차 금요일, 2일차 토요일 모두 해당합니다. 또는 호텔 근처 마사지 가게. 선택관광 마사지($35~50)보다 대개 싸고, 디엔핑(大众点评) 앱으로 찾습니다.</p>
 <p class="ds"><b>B. 시내 야경 (시간 여유 있을 때):</b> 저녁 식사가 시내에서 끝나면, 가이드에게 "식사 뒤 우리끼리 빠져도 되는지" 먼저 묻습니다. 빠지면 5·4광장 바닷가에서 건물 조명을 무료로 보고, 근처 야시장을 걷고, 택시로 호텔에 돌아옵니다. 이탈할 때 확인서를 쓰게 할 수 있습니다.</p></div>
 </div>
 <div>
@@ -149,14 +153,15 @@ footer{font-size:14px;color:var(--mute)}
 </div></section>
 
 <section class="band" id="money"><div class="wrap">
-<h2>1인당 약 85만 원, 노산까지 하면 약 99만 원</h2>
+<h2>1인당 약 85만 원, 고민 3개를 다 하면 약 111만 원</h2>
 <p class="ds">상품가에 현지 필수 경비를 더한 값입니다. 매너팁, 개인 음료, 저녁 택시·마사지는 빠져 있습니다.</p>
 <div class="sum">
 <div><b>상품가 (유류할증료 포함)</b><span>799,000원</span><small>1인실 쓰면 +150,000원</small></div>
 <div><b>가이드·기사 경비 (필수, 현지)</b><span>$40</span><small>약 54,000원</small></div>
-<div><b>노산 (고민)</b><span>$100</span><small>약 135,000원</small></div>
+<div><b>노산 양구 (고민)</b><span>$100</span><small>약 135,000원</small></div>
+<div><b>갈매기 유람선 · 천고정쇼 (고민)</b><span>$30 · $60</span><small>약 40,500원 · 81,000원</small></div>
 </div>
-<p class="small">달러는 소액권으로 $40~140/인 정도 준비하세요(필수 경비 + 선택관광). 그 밖의 현지 지출은 위안화나 알리페이로 냅니다. 포함: 공항세, 여행자보험(최대 1억 원), 호텔 2박, 식사 8번(1일차 조식 포함). 불포함: 각종 매너팁(포터, 마사지, 객실, 테이블).</p>
+<p class="small">달러는 소액권으로 $40~230/인 정도 준비하세요(필수 경비 + 선택관광). 그 밖의 현지 지출은 위안화나 알리페이로 냅니다. 포함: 공항세, 여행자보험(최대 1억 원), 호텔 2박, 식사 8번(1일차 조식 포함). 불포함: 각종 매너팁(포터, 마사지, 객실, 테이블).</p>
 </div></section>
 
 <section class="band" id="check" style="padding-top:0"><div class="wrap">
@@ -215,7 +220,7 @@ steps:[
 ["opt","노산 양구풍경구 · 선택 $100","바다와 산을 함께 보는 왕복 케이블카, 약 3시간. 안 하면 신선마을에서 자유시간","lao"],
 ["","호텔 (1일차와 같은 곳)","",null]],
 meals:[["아침","호텔식"],["점심","산동요리",1],["저녁","양꼬치 무제한 + 칭다오맥주 (성인 1인 3병)",1]],
-opts:"마사지 → <span class='v no'>패스</span> · 노산 → <span class='v hm'>고민</span>"},
+opts:"마사지 → <span class='v no'>패스</span> · 노산 양구 → <span class='v hm'>고민</span> (거봉 쪽은 12/13부터 입장 중단)"},
 {c:"var(--d3)",t:"공원 + 시장, 밤 비행기",d:"12월 27일 (일)",route:["htl","sg","mk","md","air"],
 steps:[
 ["","체크아웃 → 세기공원","청양구의 큰 도시공원",null],
@@ -227,21 +232,73 @@ meals:[["아침","호텔식"],["점심","현지식"],["저녁","현지식"]],
 opts:"찌모루 시장은 기본 일정에 포함 (선택관광 $15로 또 내지 않도록 확인)"}
 ];
 const OPTS=[
-["hm","노산 양구풍경구",100,"3시간","신선마을에서 자유시간","2일차 일정표에 있는 것. 청도 최고의 자연 경관이지만 비싸고, 12월 말은 산 위가 춥고 바람이 셉니다. 맑은 날이면 하고, 흐리면 패스."],
-["hm","노산 거봉풍경구",100,"3시간","양구 해수욕장 자유시간","양구풍경구와 같은 노산의 다른 코스. 한다면 둘 중 하나만 고르세요."],
-["hm","해천뷰 전망대 (81층, 369m)",50,"60분","바닷가 자유시간","청도에서 가장 높은 전망대. 겨울 맑은 날 시야가 좋습니다. 노산을 안 하면 대안."],
-["no","전신마사지 (발 제외)",35,"60분","가게 휴게실에서 대기","저녁에 호텔 근처에서 우리끼리 받을 수 있고, 대개 더 쌉니다. 팁도 따로 듭니다."],
-["no","발마사지",35,"50분","가게 휴게실에서 대기","위와 같은 이유로 패스."],
-["no","발 + 전신마사지",50,"90분","가게 휴게실에서 대기","위와 같은 이유로 패스."],
-["no","야경유람선",40,"30분","5·4광장 근처 자유시간","저녁 코스. 5·4광장 바닷가에서 건물 조명은 무료로 볼 수 있습니다."],
-["no","야시장 투어",15,"60분","근처 마트·쇼핑몰 자유시간","저녁 코스. 야시장은 우리끼리 가면 무료입니다."],
-["no","서커스",35,"70분","주변 자유시간 또는 호텔 휴식","저녁 공연(평일 19:30). 원하면 직접 예매할 수 있습니다."],
-["no","동모 반도원 불야성",35,"60분","주변 자유시간 또는 호텔 휴식","2026년 8월 문을 연 서유기 테마 야경 거리. 저녁 코스이고 택시로 직접 갈 수 있습니다."],
-["no","실크로드 파크 & 천고정쇼",60,"120분","근처 자유시간","저녁 공연. 상품 설명의 주소가 시안(西安)으로 적혀 있어 내용이 불분명합니다."],
-["no","찌모루시장",15,"40분","피차이위엔 골목 자유시간","3일차 기본 일정에 이미 들어 있습니다. 가이드에게 확인하세요."],
-["no","유람선 일주",30,"60분","해변 공원 자유시간","낮 코스지만 한겨울 바다 위는 춥고, 바닷가 산책으로 비슷한 풍경을 봅니다."],
-["no","와인박물관",30,"40분","와인거리 자유시간","맥주 도시에서 굳이 고를 이유가 적습니다."],
-["no","맥주박물관 (휴관 중)",30,"50분","박물관 주변 거리 자유시간","2026년 12월 1일부터 리모델링으로 휴관했습니다(박물관 2026.11.15 공지). 근처 1903 빵집·기념품 가게와 타이류루 공장의 순생 투어는 계속 엽니다."]
+["hm","노산 양구풍경구",100,"3시간","신선마을에서 자유시간",
+"바다를 끼고 솟은 노산(1,133m)의 북동쪽 코스. 왕복 케이블카로 올라가 바위 봉우리와 바다 풍경을 봅니다. 도교 사원이 많은 산입니다.",
+"12월~2월 경내 운영은 대략 07:30~16:30~17:00이고, 케이블카는 큰 바람이 불면 멈춥니다. 직접 가면 비수기 입장료 약 60위안과 케이블카 왕복 약 70위안을 합쳐 약 130위안(약 2.5만 원)입니다. 다만 호텔에서 차로 1시간 넘게 걸려 일정 중에 따로 갈 수는 없습니다. 지난 결빙 때도 양구 구역은 계속 연 기록이 있습니다.",
+"당일 아침 케이블카가 운행하는지 가이드에게 묻고, 운행하고 맑으면 하세요. 흐리거나 바람이 세면 패스.",
+[["崂山 겨울 운영(본지보)","https://m.qd.bendibao.com/news/68427.shtm"],["崂山 운영 공지(2026.4)","https://finance.sina.com.cn/wm/2026-04-29/doc-inhwcqxn6780112.shtml"]]],
+["no","노산 거봉풍경구",100,"3시간","양구 해수욕장 자유시간",
+"노산 최고봉 쪽 코스. 케이블카로 정상부 가까이 올라갑니다.",
+"2026년 12월 13일 정오부터 도로 결빙과 케이블카 점검으로 거봉 구역 입장이 중단됐습니다. 재개 날짜는 공지되지 않았습니다.",
+"현재 갈 수 없을 가능성이 큽니다. 노산을 한다면 양구 쪽으로.",
+[["광명망 보도(2026.12.13)","https://m.gmw.cn/2026-12/13/content_1304594526.htm"]]],
+["hm","갈매기 유람선 일주",30,"60분","해변 공원 자유시간",
+"올림픽요트경기장 등에서 배를 타고 잔교·소어산·신호산 같은 해안 명소를 바다에서 봅니다.",
+"겨울에도 운항합니다. 2026년 11월~2027년 3월은 '갈매기 시즌'이라 8개 선착장에서 갈매기 항로를 운영하고, 표를 사면 갈매기 먹이를 줍니다. 직접 사면 성인 약 79~85위안(약 1.5~1.6만 원)이고, 출항은 대략 10:00~18:00입니다.",
+"낮 일정 중이라 따로 가기 어렵습니다. 겨울에만 볼 수 있는 갈매기 떼가 볼만하니, 바람이 약한 날이면 할 만합니다.",
+[["갈매기 시즌 안내(웨이보)","https://weibo.com/2/detail/comos:nkeumtw3555381"]]],
+["hm","실크로드 천고정쇼 (丝路千古情)",60,"120분","근처 자유시간",
+"모두투어 설명은 시안(西安)의 공연장으로 잘못 적혀 있습니다.",
+"실제로는 2026년 6월 26일 청도 상합시범구(자오저우, 새 공항 근처)에 문을 연 공연 테마파크입니다. 산동 역사와 해상 실크로드를 다룬 약 70분짜리 대형 공연이 핵심입니다. 12월 31일까지 운영 시간은 10:00~17:00라서 저녁 코스가 아닙니다. 직접 사면 약 159~280위안(약 3~5만 원)입니다.",
+"공항 근처라 3일차 공항 가기 전에 넣을 가능성이 높습니다. 그때 시간이 비면 할 만합니다. 겨울 비수기라 공연 횟수가 줄 수 있습니다.",
+[["개장 보도(소후)","https://www.sohu.com/a/1036680356_467117"],["씨트립","https://gs.ctrip.com/html5/you/sight/jiaozhou1836/155093120.html"]]],
+["no","해천뷰 전망대 (81층, 369m)",50,"60분","바닷가 자유시간",
+"청도 해안의 초고층 빌딩 꼭대기 전망대. 바다와 시내를 한눈에 봅니다.",
+"직접 사면 성인 약 120위안(약 2.3만 원, 2025년 기준)입니다. 운영 시간은 대략 09:00~21:00라 저녁에도 갈 수 있습니다. 주소는 시난구 샹강시루 48호입니다.",
+"우리끼리 저녁에 갈 수 있어서 기준대로 패스. 시내에 남는 밤이 있으면 직접 가는 게 훨씬 쌉니다.",
+[["대하표무 가격 안내","https://www.dahepiao.com/lvyounews1/20240103440402.html"]]],
+["no","전신마사지 (발 제외)",35,"60분","가게 휴게실에서 대기",
+"중국식 전신 마사지. 상품 설명에는 그 밖의 정보가 없습니다.",
+"청도 일반 마사지 가게는 30~60분 기본 코스가 대략 39~79위안(약 0.7~1.5만 원)입니다. 지모구 가게 가격을 직접 확인한 자료는 아니고 전국 평균 기준입니다.",
+"저녁에 호텔 근처에서 우리끼리 받을 수 있어 패스. 디엔핑(大众点评) 앱에서 평점 보고 고르세요.",
+[["마사지 가격대 참고(시나)","https://sina.cn/detail/nikmumm0116238"]]],
+["no","발마사지",35,"50분","가게 휴게실에서 대기","중국식 발마사지.","위 전신마사지와 같습니다.","패스.",[]],
+["no","발 + 전신마사지",50,"90분","가게 휴게실에서 대기","발마사지와 전신마사지를 함께 받는 90분 코스.","위 전신마사지와 같습니다.","패스.",[]],
+["no","야경유람선",40,"30분","5·4광장 근처 자유시간",
+"5·4광장 건물 조명쇼를 보고 배를 타고 바다에서 야경을 봅니다.",
+"조명쇼는 무료이고, 10월 9일~4월 15일에는 대략 18:30~21:00에 켭니다. 5·4광장 선착장 배는 성인 약 59위안(약 1.1만 원, 예매가)이고 배 안에 난방이 됩니다.",
+"저녁이고 우리끼리 갈 수 있어서 패스. 조명쇼는 바닷가에서 무료로 보면 됩니다.",
+[["조명쇼 시간(본지보)","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],["유람선 예매가(텐센트)","https://view.inews.qq.com/k/20251231A07FMI00"]]],
+["no","야시장 투어",15,"60분","근처 마트·쇼핑몰 자유시간",
+"해산물 꼬치, 양꼬치, 만두 같은 길거리 음식과 생맥주, 잡화 쇼핑을 즐기는 밤 시장.",
+"타이둥(台东) 허싱루(和兴路) 야시장은 지하철 2호선 타이둥역 E출구에서 걸어서 3분이고, 입장료가 없습니다. 겨울 영업 시간은 확인하지 못했습니다.",
+"우리끼리 가면 무료라 패스.",
+[["씨트립 허싱루 야시장","https://gs.ctrip.com/html5/you/sight/5/108956.html"]]],
+["no","서커스",35,"70분","주변 자유시간 또는 호텔 휴식",
+"상품 설명: 2025년 새로 연 대형 서커스. 화~금 19:30, 토·일 16:30/19:30 공연, 월요일 휴무.",
+"이 공연을 확인할 자료를 찾지 못했습니다. 2025년 청양구 산해간 불야성의 국제 서커스는 5~6월 기간 한정 공연이었습니다. 지금 운영하는지 불확실합니다.",
+"저녁 코스라 패스.",
+[["산해간 서커스(본지보)","http://qd.bendibao.com/xiuxian/2025523/97767.shtm"]]],
+["no","동모 반도원 불야성",35,"60분","주변 자유시간 또는 호텔 휴식",
+"서유기를 주제로 한 야경 테마거리. 손오공 같은 캐릭터 퍼레이드와 전통 공연, 먹거리가 있습니다. 청양구에 있습니다.",
+"2026년 8월 1일 개장 예정 보도는 있지만, 개장 뒤 입장료나 후기는 찾지 못했습니다. 근처 명월·산해간 불야성은 최근 입장료 없이 운영한다는 후기가 있습니다.",
+"저녁이고 택시로 직접 갈 수 있어 패스.",
+[["개장 예정 보도(인민망)","http://sd.people.com.cn/n2/2026/0501/c414425-41569754.html"]]],
+["no","찌모루시장",15,"40분","피차이위엔 골목 자유시간",
+"청도 구시가지의 큰 재래시장. 옷, 가방, 시계, 진주, 기념품을 흥정해서 삽니다.",
+"후기는 대부분 2014~2020년 것으로, 물건이 많고 관광지보다 싸다는 평이 많습니다.",
+"3일차 기본 일정에 이미 들어 있어 패스. 돈을 또 내지 않도록 가이드에게 확인하세요.",
+[["취날 후기","https://touch.travel.qunar.com/poi/3699253"]]],
+["no","와인박물관",30,"40분","와인거리 자유시간",
+"옛 와인 저장고와 지하 터널을 고친 약 8,000㎡ 규모의 와인 박물관. 시베이구에 있습니다.",
+"최근 입장료나 후기를 찾지 못했습니다.",
+"맥주 도시에서 굳이 고를 이유가 적어 패스.",
+[]],
+["no","맥주박물관 (휴관 중)",30,"50분","박물관 주변 거리 자유시간",
+"칭다오 맥주 100년 역사와 생산 과정을 보여 주는 공장 안 박물관.",
+"2026년 12월 1일부터 리모델링으로 휴관했습니다. 일부 구역은 2027년 2월 21일, 전체는 6월 하순에 다시 엽니다. 휴관 중에도 박물관 앞 1903 빵집·기념품 가게와 타이류루 2공장 견학 '순생 투어'(08:30~16:00)는 엽니다.",
+"갈 수 없습니다. 대체 코스를 가이드에게 확인하세요.",
+[["휴관 공지(제몐)","https://www.jiemian.com/article/15337250.html"]]]
 ];
 const CHK=[
 "중국 온라인 입국신고서 작성 (2025.12.6부터 의무). 대표 1명이 최대 10명까지 함께 작성 가능. QR은 72시간만 유효하니 출발 1~2일 전에 작성: s.nia.gov.cn/ArrivalCardFillingPhone/ · 도착 도시 qingdao, 주소 DoubleTree by Hilton Qingdao-Jimo",
@@ -259,7 +316,35 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const won=d=>Math.round(d*1349.9/500)*500;
 document.getElementById("days").innerHTML=DAYS.map((d,i)=>'<article class="day" id="day'+(i+1)+'" style="--c:'+d.c+'"><div class="dayhead"><span class="n">'+(i+1)+'일차</span><span class="t">'+d.t+'</span><span class="d">'+d.d+'</span></div><div class="cols"><ol class="steps">'+d.steps.map((s,j)=>'<li class="'+s[0]+'"><i>'+(s[0]==="fly"?"✈":j+1)+'</i><div class="st">'+s[1]+(s[3]?' <a class="mlink" href="'+gm(s[3])+'">지도 ↗</a>':'')+'</div><div class="ds">'+s[2]+'</div></li>').join("")+'</ol><div><div class="box"><h3>식사</h3><div class="meal">'+d.meals.map(m=>'<b>'+m[0]+'</b><span class="'+(m[2]?"sp":"")+'">'+m[1]+'</span>').join("")+'</div></div><div class="box"><h3>이날 선택관광</h3><p class="ds" style="margin:0">'+d.opts+'</p></div></div></div></article>').join("");
 const vc={ok:"var(--ok)",hm:"var(--hm)",no:"var(--no)"},vl={ok:"추천",hm:"고민",no:"패스"};
-document.getElementById("optlist").innerHTML=OPTS.map(o=>'<div class="opt" style="--vc:'+vc[o[0]]+'"><div class="top"><div><span class="v '+o[0]+'">'+vl[o[0]]+'</span><div class="nm">'+esc(o[1])+'</div></div><div class="pr">$'+o[2]+'</div></div><div class="meta">'+o[3]+' · 약 '+won(o[2]).toLocaleString()+'원 · 안 하면: '+esc(o[4])+'</div><div class="why">'+esc(o[5])+'</div></div>').join("");
+document.getElementById("optlist").innerHTML=OPTS.map(o=>'<div class="opt" style="--vc:'+vc[o[0]]+'"><div class="top"><div><span class="v '+o[0]+'">'+vl[o[0]]+'</span><div class="nm">'+esc(o[1])+'</div></div><div class="pr">$'+o[2]+'</div></div><div class="meta">'+o[3]+' · 약 '+won(o[2]).toLocaleString()+'원 · 안 하면: '+esc(o[4])+'</div><div class="why"><b>판단</b> '+esc(o[7])+'</div><div class="sec"><b>상품 설명</b>'+esc(o[5])+'</div><div class="sec"><b>인터넷 확인</b>'+esc(o[6])+(o[8].length?'<span class="src">출처: '+o[8].map(x=>'<a href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join(" · ")+'</span>':'')+'</div></div>').join("");
+let saved={};try{saved=JSON.parse(localStorage.getItem("qd-chk")||"{}")}catch(e){}
+const ul=document.getElementById("chk");
+ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c)+'</span></label></li>').join("");
+ul.addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("qd-chk",JSON.stringify(saved))}catch(x){}});
+DAYS.forEach((d,i)=>{document.getElementById("r"+(i+1)).href="https://www.google.com/maps/dir/"+d.route.map(k=>P[k].a+","+P[k].o).join("/")});
+const proj=(b,W,H,pad)=>{const k=Math.cos(36.2*Math.PI/180),sx=(W-2*pad)/((b[1]-b[0])*k),sy=(H-2*pad)/(b[3]-b[2]),s=Math.min(sx,sy),ox=(W-(b[1]-b[0])*k*s)/2,oy=(H-(b[3]-b[2])*s)/2;return p=>[ox+(p.o-b[0])*k*s,oy+(b[3]-p.a)*s]};
+const col=["","var(--d1)","var(--d2)","var(--d3)"];
+function draw(svg,b,W,H,lines,pts,extra){const f=proj(b,W,H,26);let s=extra?extra(f):"";
+lines.forEach(([d,keys,dash])=>{s+='<polyline data-d="'+d+'" points="'+keys.map(k=>f(P[k]).join(",")).join(" ")+'" fill="none" stroke="'+col[d]+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'+(dash?' stroke-dasharray="6 6"':'')+' opacity=".85"/>'});
+pts.forEach(([k,ds,pos,opt])=>{const[x,y]=f(P[k]);const c=ds.length===1?col[ds[0]]:"var(--ink)";const dy=pos==="b"?20:-10,anc=pos==="l"?"end":pos==="r"?"start":"middle",dx=pos==="l"?-9:pos==="r"?9:0;
+s+='<g data-ds="'+ds.join(",")+'"><circle cx="'+x+'" cy="'+y+'" r="6" fill="'+(opt?"var(--card)":c)+'" stroke="'+c+'" stroke-width="2.5"'+(opt?' stroke-dasharray="3 2"':'')+'/><text x="'+(x+dx)+'" y="'+(y+(pos==="l"||pos==="r"?4:dy))+'" font-size="12.5" text-anchor="'+anc+'">'+P[k].n+'</text></g>'});
+svg.innerHTML=s}
+P.city={n:"시내 (오른쪽 확대 지도)",a:36.064,o:120.36};
+draw(document.getElementById("m1"),[120.06,120.67,36.03,36.42],400,330,
+[[1,["air","city","htl"]],[2,["htl","jm","city","htl"]],[3,["htl","sg","city","air"]],[2,["city","lao"],1]],
+[["air",[1,3],"r"],["htl",[1,2,3],"l"],["jm",[2],"r"],["sg",[3],"l"],["city",[1,2,3],"b"],["lao",[2],"l",1]],
+f=>{const[x,y]=f({o:120.36,a:36.035});return '<text x="'+x+'" y="'+(y+14)+'" font-size="12" text-anchor="middle" style="fill:var(--mute)">바다 (청도만 · 황해)</text>'});
+draw(document.getElementById("m2"),[120.312,120.436,36.048,36.08],400,230,
+[[1,["zq","db","ch","beer"]],[2,["sq","yt","bd"]],[3,["mk","md"]]],
+[["zq",[1],"b"],["db",[1],"l"],["ch",[1],"b"],["beer",[1],"b"],["sq",[2],"t"],["yt",[2],"b"],["bd",[2],"b"],["mk",[3],"t"],["md",[3],"b"]]);
+const tg=document.getElementById("tg");
+tg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset.d;
+tg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+document.querySelectorAll("#m1 [data-d],#m2 [data-d]").forEach(l=>l.style.opacity=d==="0"||l.dataset.d===d?".85":".08");
+document.querySelectorAll("#m1 [data-ds],#m2 [data-ds]").forEach(g=>g.style.opacity=d==="0"||g.dataset.ds.split(",").includes(d)?"1":".15")});
+}
+</script>
+</body></html>+o[2]+'</div></div><div class="meta">'+o[3]+' · 약 '+won(o[2]).toLocaleString()+'원 · 안 하면: '+esc(o[4])+'</div><div class="why"><b>판단</b> '+esc(o[7])+'</div><div class="sec"><b>상품 설명</b>'+esc(o[5])+'</div><div class="sec"><b>인터넷 확인</b>'+esc(o[6])+(o[8].length?'<span class="src">출처: '+o[8].map(x=>'<a href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join(" · ")+'</span>':'')+'</div></div>').join("");
 let saved={};try{saved=JSON.parse(localStorage.getItem("qd-chk")||"{}")}catch(e){}
 const ul=document.getElementById("chk");
 ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c)+'</span></label></li>').join("");
