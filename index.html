@@ -4,10 +4,11 @@
 <title>청도 2박 3일 여행 일정</title>
 <meta name="claude:search" content="패키지 여행 일정을 한눈에 정리한 모바일용 여행 안내 페이지. 일차별 동선, 실제 좌표로 그린 위치 지도, 식사와 호텔, 선택관광별 추천·패스 판정, 저녁 자유시간 계획, 준비물 체크리스트를 담았다. 여행 일정표, 트립 플래너, 여행 가이드북과 비슷하다.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1f);--ink:light-dark(#14212a,#e8eef1);--mute:light-dark(#5a6a73,#9fb0b8);--sea:light-dark(#0f5e73,#0b4252);--seaink:#eaf6f9;--roof:#c8442f;--roofT:light-dark(#c8442f,#ff8a6e);--card:light-dark(#f3f6f7,#17262d);--line:light-dark(#dde5e8,#284049);--d1:#c8442f;--d2:light-dark(#0f6b8a,#3fa9cc);--d3:light-dark(#a86a12,#e0a640);--ok:light-dark(#1f7a4d,#4cc58a);--no:light-dark(#6b757b,#7d8a91);--hm:light-dark(#a86a12,#e0a640)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@supports not (color:light-dark(#fff,#000)){:root{--bg:#ffffff;--ink:#14212a;--mute:#5a6a73;--sea:#0f5e73;--roofT:#c8442f;--card:#f3f6f7;--line:#dde5e8;--d2:#0f6b8a;--d3:#a86a12;--ok:#1f7a4d;--no:#6b757b;--hm:#a86a12}.v.ok,.v.hm{color:#fff}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:92px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
@@ -24,6 +25,7 @@ a{color:inherit}
 .facts div{background:var(--sea);padding:12px 14px}
 .facts b{display:block;font-size:13px;opacity:.75;font-weight:500}
 .facts span{font-size:16px;font-weight:700}
+.facts .zh{color:inherit;display:block;font-size:22px;line-height:1.35;margin:6px 0 4px;font-weight:700}.facts a{font-weight:700}
 nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 nav a{flex:none;text-decoration:none;font-size:15px;font-weight:700;padding:9px 14px;border-radius:99px;background:var(--card);min-height:44px;display:flex;align-items:center}
 .toggles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
@@ -122,7 +124,7 @@ details.fold[open]>summary{margin-bottom:10px}
 @media(max-width:600px){.pc{flex-direction:row}.pc img,.noimg{width:120px;aspect-ratio:3/4;object-fit:contain;background:#fff;flex:none;align-self:flex-start;margin:12px 0 0 12px;border-radius:10px}.noimg span{font-size:15px}.noimg small{display:none}.pb{padding:10px 12px 12px}}
 table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}table.cmp th,table.cmp td{text-align:start;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}table.cmp thead th{font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--line)}table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--mute)}table.cmp td.zh{font-size:17px;white-space:nowrap}.tipgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.tipgrid .box{margin:0}
 </style>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""></head><body>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" media="print" onload="this.media='all'"></head><body>
 
 <header class="band hero"><div class="wrap">
 <h1>청도 2박 3일</h1>
@@ -131,7 +133,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <div><b>가는 비행기</b><span>SC4624 인천 06:55 → 청도 07:20</span></div>
 <div><b>오는 비행기</b><span>SC4623 청도 21:15 → 인천 23:35</span></div>
 <div><b>인천공항 집결</b><span>1터미널 03:55까지 (출발 3시간 전)</span></div>
-<div><b>호텔 (2박 같은 곳)</b><span>더블트리 바이 힐튼 지모</span></div>
+<div><b>호텔 (2박 같은 곳) · 택시 기사에게 이 칸을 보여주세요</b><span>더블트리 바이 힐튼 지모</span><span class="zh" lang="zh">青岛即墨希尔顿逸林酒店<br>青岛市即墨区盛兴路79号</span><a href="tel:+8653288508888">호텔 전화 +86 532-8850-8888</a></div>
 <div><b>현지에서 낼 돈 (필수)</b><span>가이드·기사 경비 $40/인</span></div>
 <div><b>선택관광 결론</b><span>노산 양구 추천(맑으면), 나머지는 고민 또는 패스</span></div>
 </div>
@@ -154,7 +156,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 </div>
 <div id="omap" role="region" aria-label="청도 전체 일정 지도"></div>
 <p class="maphint">휴대폰에서는 지도를 한 번 누르면 손가락으로 움직일 수 있습니다. 점을 누르면 장소 이름과 구글 지도 링크가 나옵니다.</p>
-<p class="small" style="margin-top:10px">구글 지도로 하루 동선 열기: <a class="mlink" id="r1" href="#">1일차</a> · <a class="mlink" id="r2" href="#">2일차</a> · <a class="mlink" id="r3" href="#">3일차</a> (한국 유심 로밍이면 중국에서도 구글 지도가 열립니다)</p>
+<p class="small" style="margin-top:10px">구글 지도로 하루 동선 열기: <a class="mlink" id="r1" href="#">1일차</a> · <a class="mlink" id="r2" href="#">2일차</a> · <a class="mlink" id="r3" href="#">3일차</a> (한국 유심 로밍이면 열리지만 위치가 조금 어긋날 수 있으니, 길 찾기는 고덕지도나 디디를 쓰세요)</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap" id="days"></div></section>
@@ -164,7 +166,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <p class="ds">가격 대비 볼거리와 겨울 날씨로 판단했습니다. 카드의 "자세히"를 누르면 모두투어 설명과 인터넷 확인 내용이 나옵니다.</p>
 <div class="legend"><span><span class="v ok">추천</span> 하는 게 좋음</span><span><span class="v hm">고민</span> 취향·날씨 따라</span><span><span class="v no">패스</span> 안 함</span></div>
 <div class="optgrid" id="optlist"></div>
-<details class="fold" open><summary>헷갈리는 선택관광 비교</summary>
+<details class="fold"><summary>헷갈리는 선택관광 비교</summary>
 <h3 class="h3s">노산 양구 vs 노산 거봉</h3>
 <p class="ds">둘 다 같은 노산(崂山) 안의 다른 구역이고, 가격($100)과 시간(3시간)이 같습니다. 양구는 바다와 바위산을 같이 보는 코스, 거봉은 최고봉 쪽 산 풍경 코스입니다.</p>
 <div class="scroll"><table class="cmp"><thead><tr><th></th><th>양구 (仰口)</th><th>거봉 (巨峰)</th></tr></thead><tbody>
@@ -203,7 +205,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <h3 class="h3s">갈 만한 곳</h3>
 <div id="nightlist"></div>
 <div class="box" style="margin-top:14px"><h3>밤 외출 요령</h3>
-<p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소를 중국어로 캡처해 두세요: 即墨希尔顿逸林酒店 (79 Xinxing Rd, Jimo, Qingdao). 이번 주 예보로는 밤 기온이 -5도 안팎이고 25일은 바람이 셉니다. 택시는 장거리·밤에 할증이 붙을 수 있으니 디디 앱의 예상 요금을 보고 타세요. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
+<p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소는 맨 위 호텔 칸에 중국어 큰 글씨로 있으니 캡처해 두세요(青岛市即墨区盛兴路79号). 이번 주 예보로는 밤 기온이 -5도 안팎이고 25일은 바람이 셉니다. 택시는 장거리·밤에 할증이 붙을 수 있으니 디디 앱의 예상 요금을 보고 타세요. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
 </div></section>
 
 <section class="band" id="nightmap" style="padding-top:clamp(24px,4vw,56px)"><div class="wrap">
@@ -224,7 +226,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <section class="band" id="taxi" style="padding-top:0"><div class="wrap">
 <h2>호텔에서 시내까지 택시로 40분, 약 90위안</h2>
 <p class="ds">호텔에서 각 장소까지 편도 거리·시간·택시 요금입니다. 시내처럼 먼 곳은 장거리·밤 할증으로 표보다 더 나올 수 있으니, 디디 앱의 예상 요금을 같이 보세요.</p>
-<details class="fold" open><summary>택시 거리표 (30곳)</summary><div class="scroll"><table class="taxi">
+<details class="fold"><summary>택시 거리표 (29곳)</summary><div class="scroll"><table class="taxi">
 <thead><tr><th>장소 (누르면 지도)</th><th>거리</th><th>시간</th><th>요금</th></tr></thead>
 <tbody>
 <tr class="grp"><td colspan="4">호텔 근처 (밤에 가기 좋음)</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F%20%E5%8D%B3%E5%A2%A8%E5%90%BE%E6%82%A6%E5%B9%BF%E5%9C%BA">허마셴성 (盒马鲜生)</a></td><td>1.7km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%A6%E5%8F%91%20%E5%8D%B3%E5%A2%A8%E5%BA%97">따룬파 즉묵점 (大润发)</a></td><td>1.3km</td><td>2분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%AE%9D%E9%BE%99%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA">바오룽 시티플라자 (宝龙城市广场)</a></td><td>1.3km</td><td>1분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E7%BE%A4%E9%9B%86%E5%9B%A2%E5%8D%B3%E5%A2%A8%E5%95%86%E5%8E%A6">리췬 즉묵상하 (利群)</a></td><td>2.2km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%8F%A4%E5%9F%8E">지묵고성 (재신묘·성황묘 먹자골목)</a></td><td>2.6km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%AE%B6%E4%BD%B3%E6%BA%90%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83">자쟈위엔 (家佳源)</a></td><td>2.8km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA">즉묵 완다광장 (万达广场)</a></td><td>4.3km</td><td>4분</td><td>15위안</td></tr>
@@ -247,7 +249,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <details class="fold"><summary>겨울에 뜨는 사진 명소 (일정에 없는 곳, 7곳)</summary><div class="optgrid" id="photolist"></div></details>
 <div class="box warn" style="margin-top:16px"><h3>한국에 가져오면 안 되는 것</h3>
 <p class="ds">고기가 들어간 가공품(소시지, 햄, 육포 등)은 반입 금지이고, 신고하지 않으면 과태료가 최대 1,000만 원입니다. 중국 노선은 집중 검사 대상입니다. 청도 대표 특산인 <b>류팅 족발(流亭猪蹄)</b>과 <b>돼지비계 튀김(脂渣)</b>도 돼지고기라 현지에서 먹기만 하세요. 훠궈 소스와 고추기름, 라면은 성분표에 牛油(소기름)·猪油(돼지기름)·牛肉(소고기)·肉(고기)가 있으면 사지 마세요. 생과일도 금지입니다. 헷갈리면 입국할 때 검역대에 신고하면 과태료가 없습니다.</p>
-<p class="ds">술은 1인당 합계 2L, $400 이하까지 면세입니다(병 수 제한은 자료마다 달라 확인하지 못했습니다). 맥주 500ml 캔 4개면 2L입니다. 전체 면세 한도는 1인 $800입니다.</p>
+<p class="ds">술은 1인당 합계 2L, $400 이하까지 면세입니다. 맥주 500ml 캔 4개면 2L입니다. 전체 면세 한도는 1인 $800입니다.</p>
 <p class="small">출처: <a href="https://www.mt.co.kr/economy/2026/07/23/2026072310090289375">머니투데이 검역 보도</a> · <a href="https://www.segye.com/view/20240515505508">세계일보</a> · <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/715/3-1-2-35/parsed/content.view.html">찾기쉬운 생활법령</a></p></div>
 <details class="small"><summary>사진 출처</summary><p id="credits"></p></details>
 </div></section>
@@ -301,8 +303,8 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <div class="contact">
 <div class="box"><h3>현지 가이드</h3><p class="ds">김동춘(남) JIN DONGCHUN<br><a href="tel:+8618627444000">186-2744-4000</a><br>현지 비상연락처 <a href="tel:+8616678784989">166-7878-4989</a><br><small>행사 인원 15명 · 33인승 차량</small></p></div>
 <div class="box"><h3>현지 여행사 (청도 철도 국제 여행사)</h3><p class="ds">이애련 과장 <a href="tel:+8617685540133">(86) 176-8554-0133</a><br>로밍폰에서 로컬 연결: <a href="tel:18500091004">185-0009-1004</a><br><small>가이드·여행사 둘 다 안 되면 아래 모두투어로 연락</small></p></div>
-<div class="box"><h3>모두투어 (한국)</h3><p class="ds">평일 (82) 2-743-3700<br>주말 (82) 2-728-8000</p></div>
-<div class="box"><h3>여행자보험 (한화손해보험)</h3><p class="ds">02-728-8008 (보험 문의만)</p></div>
+<div class="box"><h3>모두투어 (한국)</h3><p class="ds">평일 <a href="tel:+8227433700">(82) 2-743-3700</a><br>주말 <a href="tel:+8227288000">(82) 2-728-8000</a></p></div>
+<div class="box"><h3>여행자보험 (한화손해보험)</h3><p class="ds"><a href="tel:+8227288008">(82) 2-728-8008</a> (보험 문의만)</p></div>
 <div class="box"><h3>긴급 상황</h3><p class="ds">중국 경찰 <a href="tel:110">110</a> · 구급차 <a href="tel:120">120</a> · 화재 <a href="tel:119">119</a><br>외교부 영사콜센터 (24시간) <a href="tel:+82232100404">+82-2-3210-0404</a><br><a href="https://overseas.mofa.go.kr/cn-qingdao-ko/index.do">주칭다오 총영사관 누리집</a></p></div>
 </div>
 <footer style="margin-top:20px">출처: 모두투어 상품 CDP101SCSKP076 일정표(2026-12-21 기준). 호텔은 출발 1일 전까지 확정 안내가 오며, 현지 사정으로 순서가 바뀔 수 있습니다. 일정표에 좌표가 없는 장소는 OpenStreetMap에서 위치를 찾아 찍었습니다.</footer>
@@ -347,7 +349,7 @@ opts:"찌모루 시장은 기본 일정에 포함 (선택관광 $15로 또 내�
 const OPTS=[
 ["ok","노산 양구풍경구",100,"3시간","신선마을에서 자유시간",
 "바다를 끼고 솟은 노산(1,133m)의 북동쪽 코스. 왕복 케이블카로 올라가 바위 봉우리와 바다 풍경을 봅니다. 도교 사원이 많은 산입니다.",
-"12월~2월 경내 운영은 대략 07:30~16:30~17:00이고, 케이블카는 큰 바람이 불면 멈춥니다. 입장은 15:30까지입니다. 직접 가면 입장료 약 60~90위안에 케이블카 왕복 약 70위안이 더 듭니다. 호텔에서 차로 30분대(35km)지만, 낮에는 단체 일정이라 따로 갈 수 없습니다. 12월 13일 결빙 때 거봉만 닫았고 양구 폐쇄 공지는 없었습니다. 26일(토)은 맑고 바람이 약하다는 예보라 케이블카에 좋습니다. 문의 0532-96616.",
+"12월~2월 경내 운영은 대략 07:30~16:30~17:00이고, 케이블카는 큰 바람이 불면 멈춥니다. 입장은 15:30까지입니다. 2일차 오전 일정이 많으니 첫날 가이드에게 노산 도착 시간을 물어보세요. 직접 가면 입장료 약 60~90위안에 케이블카 왕복 약 70위안이 더 듭니다. 호텔에서 차로 30분대(35km)지만, 낮에는 단체 일정이라 따로 갈 수 없습니다. 12월 13일 결빙 때 거봉만 닫았고 양구 폐쇄 공지는 없었습니다. 26일(토)은 맑고 바람이 약하다는 예보라 케이블카에 좋습니다. 문의 0532-96616.",
 "이번 여행에서 가장 볼거리가 큰 코스이고, 따로 갈 방법이 없습니다. 26일은 맑음 예보라 추천합니다. 전날 눈이 와서 당일 아침 케이블카 운행을 가이드에게 확인하세요.",
 [["崂山 겨울 운영(본지보)","https://m.qd.bendibao.com/news/68427.shtm"],["崂山 운영 공지(2026.4)","https://finance.sina.com.cn/wm/2026-04-29/doc-inhwcqxn6780112.shtml"]]],
 ["no","노산 거봉풍경구",100,"3시간","양구 해수욕장 자유시간",
@@ -425,7 +427,9 @@ const CHK=[
 "앱 설치: 알리페이, 고덕지도(AMap), 파파고, 디엔핑",
 "멀티 어댑터, 휴지·물티슈, 상비약(감기약·소화제·진통제)",
 "예약 확인서에서 수하물 허용량 확인 (술·소스를 사 올 거면 무게 계산)",
-"여권 사진면을 휴대폰에 저장"
+"여권 사진면을 휴대폰에 저장",
+"출발 1일 전 모두투어 확정 안내에서 호텔이 더블트리 지모인지 확인 (바뀌면 이 페이지의 밤 계획·택시표는 맞지 않음)",
+"이 페이지와 맨 위 호텔 주소 칸을 화면 캡처 (중국 호텔 와이파이에서는 페이지가 늦게 뜰 수 있음)"
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const won=d=>Math.round(d*1349.9/500)*500;
@@ -437,7 +441,7 @@ document.getElementById("optlist").innerHTML=OS.filter(o=>o[0]!=="no").map(ocard
 const ONO=OS.filter(o=>o[0]==="no");document.getElementById("optno").innerHTML=ONO.map(ocard).join("");document.getElementById("optnosum").textContent="패스한 선택관광 "+ONO.length+"개 보기";
 let saved={};try{saved=JSON.parse(localStorage.getItem("qd-chk")||"{}")}catch(e){}
 const ul=document.getElementById("chk");
-ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c)+'</span></label></li>').join("");
+ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c).replace(/s\.nia\.gov\.cn\/\S+\//,u=>'<a href="https://'+u+'">'+u+'</a>')+'</span></label></li>').join("");
 ul.addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("qd-chk",JSON.stringify(saved))}catch(x){}});
 DAYS.forEach((d,i)=>{const r=d.route.map(k=>ZH[k]);document.getElementById("r"+(i+1)).href="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(r[0])+"&destination="+encodeURIComponent(r[r.length-1])+"&waypoints="+encodeURIComponent(r.slice(1,-1).join("|"))});
 
@@ -492,7 +496,7 @@ const OP={"air":{"n":"청도 공항","ll":[36.362,120.088],"d":[1,3],"zh":"青�
 const OG={"1":[[36.36238,120.08971],[36.36009,120.09643],[36.34652,120.10171],[36.34565,120.0981],[36.3423,120.09961],[36.34132,120.09575],[36.28746,120.11667],[36.27381,120.13449],[36.24524,120.14576],[36.24069,120.15062],[36.23959,120.15642],[36.24531,120.20378],[36.24322,120.21888],[36.23475,120.2416],[36.23266,120.25386],[36.2398,120.34028],[36.23894,120.34606],[36.23555,120.35041],[36.18198,120.36666],[36.17251,120.36594],[36.13893,120.34257],[36.12571,120.32943],[36.112,120.32448],[36.10218,120.33522],[36.09223,120.33181],[36.07995,120.31463],[36.07394,120.31358],[36.07154,120.31048],[36.06271,120.31255],[36.06235,120.31494],[36.06319,120.31645],[36.06363,120.31255],[36.07065,120.31083],[36.07272,120.31371],[36.07121,120.31904],[36.06886,120.31869],[36.06819,120.31529],[36.06886,120.31869],[36.07241,120.31937],[36.07695,120.34838],[36.08047,120.34638],[36.07876,120.34267],[36.07618,120.34312],[36.0769,120.34834],[36.08067,120.34647],[36.09417,120.35617],[36.0951,120.37144],[36.10459,120.37902],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.15073,120.4278],[36.16877,120.42798],[36.17827,120.42197],[36.19387,120.4233],[36.19658,120.42424],[36.19678,120.42911],[36.206,120.42858],[36.21776,120.43194],[36.23071,120.43154],[36.24045,120.42803],[36.26263,120.42997],[36.27573,120.42666],[36.29994,120.42565],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]],"2":[[36.39022,120.43926],[36.39281,120.45808],[36.39054,120.46428],[36.39245,120.46695],[36.38798,120.49368],[36.35527,120.4916],[36.32456,120.48346],[36.31077,120.48373],[36.30774,120.47378],[36.29223,120.46577],[36.25893,120.45479],[36.24856,120.44304],[36.22905,120.43859],[36.22099,120.43116],[36.19099,120.42272],[36.1773,120.42192],[36.17015,120.42738],[36.15586,120.42847],[36.14182,120.42394],[36.12566,120.40304],[36.10892,120.38744],[36.10469,120.37889],[36.09559,120.37163],[36.09518,120.36818],[36.07089,120.37203],[36.06449,120.3754],[36.06538,120.38562],[36.05689,120.39414],[36.05563,120.39102],[36.05694,120.39419],[36.06313,120.38646],[36.0624,120.37837],[36.05446,120.3624],[36.05339,120.35264],[36.05885,120.34619],[36.05326,120.34239],[36.05341,120.34561],[36.05435,120.36234],[36.06193,120.37727],[36.06945,120.3726],[36.08421,120.36917],[36.1059,120.36789],[36.14526,120.40323],[36.15778,120.4011],[36.17422,120.40249],[36.1949,120.39731],[36.19709,120.40256],[36.1975,120.42838],[36.21958,120.43203],[36.24045,120.42803],[36.2652,120.42978],[36.27573,120.42666],[36.29994,120.42565],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]],"3":[[36.39022,120.43926],[36.38237,120.43997],[36.3815,120.44609],[36.36834,120.44215],[36.35149,120.43088],[36.34403,120.42981],[36.34521,120.42102],[36.32069,120.38582],[36.28939,120.38411],[36.28898,120.39235],[36.287,120.39221],[36.28898,120.39235],[36.28885,120.39559],[36.28455,120.39529],[36.28105,120.39148],[36.27148,120.40728],[36.24762,120.42195],[36.22992,120.42078],[36.20787,120.42766],[36.19348,120.42306],[36.17764,120.42188],[36.16923,120.42766],[36.15076,120.42766],[36.13816,120.42082],[36.12566,120.40304],[36.10892,120.38744],[36.10354,120.37786],[36.09744,120.37331],[36.08266,120.37519],[36.07758,120.35757],[36.07246,120.3216],[36.07444,120.31889],[36.07224,120.3215],[36.08255,120.38014],[36.07938,120.40032],[36.06605,120.41873],[36.06808,120.423],[36.06573,120.41778],[36.07431,120.4083],[36.0804,120.39683],[36.08962,120.39262],[36.10272,120.39359],[36.10884,120.38793],[36.12561,120.40318],[36.13392,120.416],[36.13692,120.40204],[36.15237,120.39325],[36.15422,120.38744],[36.15306,120.36833],[36.16649,120.34852],[36.1702,120.33892],[36.17258,120.32243],[36.17185,120.30114],[36.17593,120.29801],[36.19461,120.29524],[36.20745,120.28516],[36.20106,120.26842],[36.21626,120.25935],[36.23584,120.25392],[36.23303,120.25428],[36.23356,120.24765],[36.24284,120.22142],[36.24547,120.20523],[36.24117,120.16033],[36.24309,120.1479],[36.27366,120.13486],[36.28386,120.11988],[36.28928,120.11605],[36.3445,120.09502],[36.34652,120.10171],[36.36009,120.09643],[36.36238,120.08971]],"opt":[[36.05341,120.34561],[36.05435,120.36234],[36.06244,120.37872],[36.06319,120.38983],[36.07994,120.39605],[36.08373,120.40558],[36.09429,120.41466],[36.09776,120.43192],[36.11004,120.46878],[36.10948,120.47538],[36.1172,120.48012],[36.14003,120.48108],[36.16046,120.48628],[36.17079,120.49728],[36.21429,120.53102],[36.22917,120.54667],[36.23541,120.55012],[36.24303,120.5621],[36.26963,120.58415],[36.2668,120.58402],[36.2738,120.59597],[36.27914,120.61482],[36.27223,120.62831],[36.26989,120.64496],[36.26739,120.64863],[36.23904,120.66525]]};
 const dc={1:"#c8442f",2:"#1f86ad",3:"#c98a1c"};
 if(window.L){
-const om=L.map("omap",{scrollWheelZoom:false,dragging:!L.Browser.mobile});om.on("click",()=>om.dragging.enable());
+const om=L.map("omap",{scrollWheelZoom:false,dragging:!L.Browser.mobile});om.on("click",()=>om.dragging.enable());addEventListener("scroll",()=>om.dragging.disable(),{passive:true});
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(om);
 const lines={},marks={};
 for(const d of ["1","2","3"])lines[d]=L.polyline(OG[d],{color:dc[d],weight:5,opacity:.85}).addTo(om);
@@ -521,7 +525,7 @@ const col={h:"#14212a",near:"#c8442f",mid:"#c98a1c",city:"#1f86ad"};
 const rcol={n1:"#c8442f",n2a:"#c98a1c",n2b:"#1f86ad"};
 const fare=km=>Math.round((10+Math.max(0,km-3)*2)/5)*5;
 if(window.L){
-const map=L.map("lmap",{scrollWheelZoom:false,dragging:!L.Browser.mobile});map.on("click",()=>map.dragging.enable());
+const map=L.map("lmap",{scrollWheelZoom:false,dragging:!L.Browser.mobile});map.on("click",()=>map.dragging.enable());addEventListener("scroll",()=>map.dragging.disable(),{passive:true});
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);
 const mk={};
 for(const k in S){const s=S[k];const m=L.circleMarker(s.ll,{radius:k==="htl"?10:7,color:"#fff",weight:2,fillColor:col[s.a],fillOpacity:1}).addTo(map);
@@ -545,7 +549,6 @@ const R=RT[r];layer=L.layerGroup().addTo(map);
 R.legs.forEach((l,i)=>{L.polyline(l.g,{color:rcol[r],weight:6,opacity:.85,dashArray:l.b==="htl"?"8 10":null}).addTo(layer)});
 label(R.seq.filter(k=>k!=="htl"));
 map.fitBounds(L.latLngBounds(R.legs.flatMap(l=>l.g)),{padding:[40,40]});
-const tot=R.legs.reduce((a,l)=>a+fare(l.km),0);
 info.innerHTML="<h3>"+esc2(R.name)+"</h3><p class='ds'>"+esc2(NOTE[r])+"</p><ol class='legs'>"+R.legs.map(l=>"<li>"+esc2(S[l.a].n)+" → "+esc2(S[l.b].n)+" · "+l.km+"km · 약 "+l.min+"분 · "+(l.km<2.5?"걸어가도 됨":"택시 약 "+fare(l.km)+"위안")+"</li>").join("")+"</ol><p class='small'>점선은 호텔로 돌아오는 길입니다.</p>"}
 const nmt=document.getElementById("nmt");
 nmt.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;nmt.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));show(b.dataset.r)});
