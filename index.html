@@ -30,7 +30,7 @@ nav a{flex:none;text-decoration:none;font-size:15px;font-weight:700;padding:9px 
 @media(min-width:900px){.maps{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
 figure{margin:0;background:var(--card);border-radius:16px;padding:10px}
 figcaption{font-size:14px;color:var(--mute);padding:4px 6px 2px}
-svg{display:block;width:100%;height:auto}
+figure svg{display:block;width:100%;height:auto}
 svg text{font-family:"Noto Sans KR",sans-serif;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;fill:var(--ink)}
 .toggles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .toggles button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
@@ -96,7 +96,12 @@ ul.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
 .contact{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .small{font-size:14px;color:var(--mute)}
 footer{font-size:14px;color:var(--mute)}
-</style></head><body>
+#lmap{height:min(70vh,560px);border-radius:16px;overflow:hidden;background:var(--card)}
+.lbl{font:700 13px "Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);border:0;box-shadow:0 1px 4px rgba(0,0,0,.3);padding:2px 6px}
+.leaflet-popup-content{font:14px/1.5 "Noto Sans KR",sans-serif}
+ol.legs{margin:6px 0 0;padding-left:20px}ol.legs li{margin-bottom:6px}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""></head><body>
 
 <header class="band hero"><div class="wrap">
 <h1>청도 2박 3일</h1>
@@ -112,7 +117,7 @@ footer{font-size:14px;color:var(--mute)}
 </div></header>
 
 <nav class="scroll" aria-label="섹션">
-<a href="#map">지도</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#taxi">택시 거리</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#check">준비물</a><a href="#contact">연락처</a>
+<a href="#map">지도</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#nightmap">밤 동선 지도</a><a href="#taxi">택시 거리</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#check">준비물</a><a href="#contact">연락처</a>
 </nav>
 
 <section class="band" id="map"><div class="wrap">
@@ -155,6 +160,21 @@ footer{font-size:14px;color:var(--mute)}
 <div class="optgrid" id="nightlist"></div>
 <div class="box" style="margin-top:14px"><h3>밤 외출 요령</h3>
 <p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소를 중국어로 캡처해 두세요: 即墨希尔顿逸林酒店 (79 Xinxing Rd, Jimo, Qingdao). 12월 말 청도 밤은 보통 영하이고 바닷바람이 셉니다. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
+</div></section>
+
+<section class="band" id="nightmap" style="padding-top:clamp(24px,4vw,56px)"><div class="wrap">
+<h2>밤 동선 지도: 호텔 중심으로 보기</h2>
+<p class="ds">버튼을 누르면 그날 밤 추천 동선이 실제 도로 위에 그려지고, 아래에 구간별 거리·시간·택시비가 나옵니다. 점을 누르면 장소 이름과 구글 지도 링크가 뜹니다. 빨간 점은 호텔 근처, 노란 점은 청양, 파란 점은 시내입니다.</p>
+<div class="toggles" id="nmt">
+<button data-r="all" aria-pressed="true">전체</button>
+<button data-r="near" aria-pressed="false">호텔 근처 확대</button>
+<button data-r="n1" aria-pressed="false">1일차 밤</button>
+<button data-r="n2a" aria-pressed="false">2일차 밤 A</button>
+<button data-r="n2b" aria-pressed="false">2일차 밤 B</button>
+</div>
+<div id="lmap" role="region" aria-label="호텔 중심 밤 동선 지도"></div>
+<div id="nminfo" class="box" style="margin-top:12px"></div>
+<p class="small">지도: © OpenStreetMap 기여자. 도로 경로와 시간은 OSRM으로 계산했고 막히지 않을 때 기준입니다. 택시비는 기본 10위안 + 1km당 2위안으로 어림했습니다.</p>
 </div></section>
 <section class="band" id="taxi" style="padding-top:0"><div class="wrap">
 <h2>호텔에서 시내까지 택시로 40분, 약 90위안</h2>
@@ -438,31 +458,48 @@ document.querySelectorAll("#m1 [data-d],#m2 [data-d]").forEach(l=>l.style.opacit
 document.querySelectorAll("#m1 [data-ds],#m2 [data-ds]").forEach(g=>g.style.opacity=d==="0"||g.dataset.ds.split(",").includes(d)?"1":".15")});
 }
 </script>
-</body></html>+o[2]+'</div></div><div class="meta">'+o[3]+' · 약 '+won(o[2]).toLocaleString()+'원 · 안 하면: '+esc(o[4])+'</div><div class="why"><b>판단</b> '+esc(o[7])+'</div><div class="sec"><b>상품 설명</b>'+esc(o[5])+'</div><div class="sec"><b>인터넷 확인</b>'+esc(o[6])+(o[8].length?'<span class="src">출처: '+o[8].map(x=>'<a href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join(" · ")+'</span>':'')+'</div></div>').join("");
-let saved={};try{saved=JSON.parse(localStorage.getItem("qd-chk")||"{}")}catch(e){}
-const ul=document.getElementById("chk");
-ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c)+'</span></label></li>').join("");
-ul.addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("qd-chk",JSON.stringify(saved))}catch(x){}});
-const proj=(b,W,H,pad)=>{const k=Math.cos(36.2*Math.PI/180),sx=(W-2*pad)/((b[1]-b[0])*k),sy=(H-2*pad)/(b[3]-b[2]),s=Math.min(sx,sy),ox=(W-(b[1]-b[0])*k*s)/2,oy=(H-(b[3]-b[2])*s)/2;return p=>[ox+(p.o-b[0])*k*s,oy+(b[3]-p.a)*s]};
-const col=["","var(--d1)","var(--d2)","var(--d3)"];
-function draw(svg,b,W,H,lines,pts,extra){const f=proj(b,W,H,26);let s=extra?extra(f):"";
-lines.forEach(([d,keys,dash])=>{s+='<polyline data-d="'+d+'" points="'+keys.map(k=>f(P[k]).join(",")).join(" ")+'" fill="none" stroke="'+col[d]+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'+(dash?' stroke-dasharray="6 6"':'')+' opacity=".85"/>'});
-pts.forEach(([k,ds,pos,opt])=>{const[x,y]=f(P[k]);const c=ds.length===1?col[ds[0]]:"var(--ink)";const dy=pos==="b"?20:-10,anc=pos==="l"?"end":pos==="r"?"start":"middle",dx=pos==="l"?-9:pos==="r"?9:0;
-s+='<g data-ds="'+ds.join(",")+'"><circle cx="'+x+'" cy="'+y+'" r="6" fill="'+(opt?"var(--card)":c)+'" stroke="'+c+'" stroke-width="2.5"'+(opt?' stroke-dasharray="3 2"':'')+'/><text x="'+(x+dx)+'" y="'+(y+(pos==="l"||pos==="r"?4:dy))+'" font-size="12.5" text-anchor="'+anc+'">'+P[k].n+'</text></g>'});
-svg.innerHTML=s}
-P.city={n:"시내 (오른쪽 확대 지도)",a:36.064,o:120.36};
-draw(document.getElementById("m1"),[120.06,120.67,36.03,36.42],400,330,
-[[1,["air","city","htl"]],[2,["htl","jm","city","htl"]],[3,["htl","sg","city","air"]],[2,["city","lao"],1]],
-[["air",[1,3],"r"],["htl",[1,2,3],"l"],["jm",[2],"r"],["sg",[3],"l"],["city",[1,2,3],"b"],["lao",[2],"l",1]],
-f=>{const[x,y]=f({o:120.36,a:36.035});return '<text x="'+x+'" y="'+(y+14)+'" font-size="12" text-anchor="middle" style="fill:var(--mute)">바다 (청도만 · 황해)</text>'});
-draw(document.getElementById("m2"),[120.312,120.436,36.048,36.08],400,230,
-[[1,["zq","db","ch","beer"]],[2,["sq","yt","bd"]],[3,["mk","md"]]],
-[["zq",[1],"b"],["db",[1],"l"],["ch",[1],"b"],["beer",[1],"b"],["sq",[2],"t"],["yt",[2],"b"],["bd",[2],"b"],["mk",[3],"t"],["md",[3],"b"]]);
-const tg=document.getElementById("tg");
-tg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset.d;
-tg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
-document.querySelectorAll("#m1 [data-d],#m2 [data-d]").forEach(l=>l.style.opacity=d==="0"||l.dataset.d===d?".85":".08");
-document.querySelectorAll("#m1 [data-ds],#m2 [data-ds]").forEach(g=>g.style.opacity=d==="0"||g.dataset.ds.split(",").includes(d)?"1":".15")});
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+{
+const S={"htl":{"n":"호텔 (더블트리 지모)","a":"h","ll":[36.3902,120.439],"zh":"青岛即墨希尔顿逸林酒店","tx":null},"jm":{"n":"지묵고성 (재신묘·성황묘 먹자골목)","a":"near","ll":[36.3889,120.4641],"zh":"即墨古城","tx":[2.6,3,10]},"bl":{"n":"바오룽 시티플라자 (宝龙城市广场)","a":"near","ll":[36.3912,120.4523],"zh":"即墨宝龙城市广场","tx":[1.3,1,10]},"lq":{"n":"리췬 즉묵상하 (利群)","a":"near","ll":[36.3992,120.4454],"zh":"利群集团即墨商厦","tx":[2.2,3,10]},"jjy":{"n":"자쟈위엔 (家佳源)","a":"near","ll":[36.3984,120.4167],"zh":"即墨家佳源购物中心","tx":[2.8,3,10]},"wd":{"n":"즉묵 완다광장 (万达广场)","a":"near","ll":[36.3918,120.3969],"zh":"即墨万达广场","tx":[4.3,4,15]},"shj":{"n":"명월·산해간 불야성","a":"mid","ll":[36.2505,120.1931],"zh":"明月山海间不夜城","tx":[33.8,32,70]},"dm":{"n":"동모 반도원 불야성","a":"mid","ll":[36.3833,120.2399],"zh":"青岛蟠桃园 城阳 东毛","tx":[22,21,50]},"sq":{"n":"5·4광장","a":"city","ll":[36.0645,120.3754],"zh":"青岛五四广场","tx":[40.9,35,85]},"mixc":{"n":"완샹청 (万象城, 5·4광장 옆)","a":"city","ll":[36.0671,120.3724],"zh":"青岛万象城","tx":[40.7,35,85]},"yx":{"n":"윈샤오루 먹자거리 (云霄路)","a":"city","ll":[36.0697,120.3878],"zh":"青岛云霄路美食街","tx":[40.2,35,85]},"yr":{"n":"옌얼다오 (燕儿岛) 해안길","a":"city","ll":[36.0527,120.3924],"zh":"青岛燕儿岛公园","tx":[42,37,90]},"td":{"n":"타이둥 보행거리·허싱루 야시장","a":"city","ll":[36.0858,120.3529],"zh":"青岛台东步行街","tx":[39.7,34,85]},"pcy":{"n":"피차이위엔 (劈柴院)","a":"city","ll":[36.0711,120.3129],"zh":"青岛劈柴院","tx":[44.7,39,95]},"zq":{"n":"잔교","a":"city","ll":[36.0607,120.3146],"zh":"青岛栈桥","tx":[45.5,40,95]}};
+const RT={"n1":{"name":"1일차 밤 · 호텔 근처","seq":["htl","jm","lq","htl"],"legs":[{"a":"htl","b":"jm","km":2.6,"min":3,"g":[[36.39022,120.43926],[36.3904,120.43923],[36.39042,120.43945],[36.39125,120.43934],[36.39205,120.44892],[36.392,120.44955],[36.39222,120.4509],[36.39281,120.45808],[36.39265,120.4614],[36.39076,120.46124],[36.39054,120.46428]]},{"a":"jm","b":"lq","km":2.6,"min":3,"g":[[36.39054,120.46428],[36.3909,120.45903],[36.3929,120.45921],[36.394,120.45942],[36.39505,120.45933],[36.39734,120.45936],[36.39719,120.45874],[36.39736,120.45119],[36.39725,120.45059],[36.39744,120.44976],[36.39756,120.44587],[36.39912,120.4461]]},{"a":"lq","b":"htl","km":1.7,"min":2,"g":[[36.39912,120.4461],[36.39756,120.44587],[36.39776,120.43846],[36.39042,120.43945],[36.3904,120.43923],[36.39022,120.43926]]}]},"n2a":{"name":"2일차 밤 A · 산해간 불야성","seq":["htl","shj","htl"],"legs":[{"a":"htl","b":"shj","km":33.8,"min":32,"g":[[36.39022,120.43926],[36.39131,120.43933],[36.39039,120.40809],[36.39142,120.37842],[36.38916,120.35976],[36.3824,120.33531],[36.38127,120.30495],[36.37444,120.28147],[36.37049,120.26331],[36.36814,120.25966],[36.36585,120.25913],[36.3616,120.26228],[36.33689,120.26604],[36.33282,120.26394],[36.32637,120.25795],[36.31485,120.25514],[36.30502,120.24738],[36.29552,120.24528],[36.28327,120.23771],[36.27312,120.23591],[36.27108,120.21785],[36.26675,120.2044],[36.261,120.19542],[36.24816,120.19623],[36.2486,120.19253]]},{"a":"shj","b":"htl","km":34.4,"min":33,"g":[[36.2486,120.19253],[36.24899,120.18988],[36.24801,120.19635],[36.26713,120.1942],[36.27498,120.20998],[36.282,120.21524],[36.28395,120.21849],[36.28576,120.2396],[36.28769,120.24127],[36.29552,120.24528],[36.30502,120.24738],[36.31544,120.25544],[36.32637,120.25795],[36.33282,120.26394],[36.33689,120.26604],[36.3616,120.26228],[36.36585,120.25913],[36.36814,120.25966],[36.37049,120.26331],[36.3743,120.28151],[36.38116,120.30496],[36.38227,120.3353],[36.38907,120.35979],[36.39133,120.37845],[36.39029,120.40787],[36.39125,120.43934],[36.39022,120.43926]]}]},"n2b":{"name":"2일차 밤 B · 시내 야경","seq":["sq","yx","td","htl"],"legs":[{"a":"sq","b":"yx","km":1.7,"min":3,"g":[[36.06449,120.3754],[36.06551,120.37785],[36.06576,120.37878],[36.0659,120.37995],[36.06537,120.38574],[36.06822,120.3849],[36.06862,120.38655],[36.06844,120.38809],[36.0697,120.38779]]},{"a":"yx","b":"td","km":5,"min":6,"g":[[36.0697,120.38779],[36.07148,120.38726],[36.07109,120.38565],[36.07042,120.38418],[36.07399,120.38301],[36.074,120.37573],[36.07332,120.37242],[36.07351,120.37201],[36.07369,120.37184],[36.07889,120.37116],[36.08399,120.36922],[36.08679,120.36895],[36.08677,120.36556],[36.08586,120.36156],[36.08515,120.35733],[36.08524,120.35629],[36.08549,120.35561],[36.08666,120.35375],[36.08579,120.35291]]},{"a":"td","b":"htl","km":39.5,"min":34,"g":[[36.08579,120.35291],[36.09417,120.35617],[36.0951,120.37144],[36.10459,120.37902],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.15179,120.42811],[36.16877,120.42798],[36.17827,120.42197],[36.19387,120.4233],[36.19658,120.42424],[36.19678,120.42911],[36.206,120.42858],[36.21776,120.43194],[36.23071,120.43154],[36.24045,120.42803],[36.26263,120.42997],[36.27573,120.42666],[36.29994,120.42565],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]]}]}};
+const esc2=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const gmz=k=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(S[k].zh);
+const col={h:"#14212a",near:"#c8442f",mid:"#c98a1c",city:"#1f86ad"};
+const rcol={n1:"#c8442f",n2a:"#c98a1c",n2b:"#1f86ad"};
+const fare=km=>Math.round((10+Math.max(0,km-3)*2)/5)*5;
+if(window.L){
+const map=L.map("lmap",{scrollWheelZoom:false});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);
+const mk={};
+for(const k in S){const s=S[k];const m=L.circleMarker(s.ll,{radius:k==="htl"?10:7,color:"#fff",weight:2,fillColor:col[s.a],fillOpacity:1}).addTo(map);
+m.bindPopup("<b>"+esc2(s.n)+"</b>"+(s.tx?"<br>호텔에서 택시 "+s.tx[0]+"km · "+s.tx[1]+"분 · 약 "+s.tx[2]+"위안":"")+'<br><a href="'+gmz(k)+'" target="_blank" rel="noopener">구글 지도에서 열기 ↗</a>');
+m.bindTooltip(esc2(s.n.replace(/ \(.*\)/,"")),{permanent:false,direction:"top",className:"lbl",offset:[0,-6]});mk[k]=m;}
+mk.htl.bindTooltip("호텔",{permanent:true,direction:"right",className:"lbl",offset:[8,0]}).openTooltip();
+let layer=null;const info=document.getElementById("nminfo");
+const allB=L.latLngBounds(Object.values(S).map(s=>s.ll));
+const nearB=L.latLngBounds(["htl","jm","bl","lq","jjy","wd"].map(k=>S[k].ll));
+const label=(ks)=>{for(const k in mk){if(k==="htl")continue;mk[k].unbindTooltip();mk[k].bindTooltip(esc2(S[k].n.replace(/ \(.*\)/,"")),{permanent:ks.includes(k),direction:"top",className:"lbl",offset:[0,-6]});if(ks.includes(k))mk[k].openTooltip()}};
+const TXT={
+all:"<h3>한눈에 보기</h3><p class='ds'>호텔은 북쪽 지모구에 있고, 시내(파란 점)까지는 40km, 택시 약 40분·85~95위안입니다. 청양의 불야성(노란 점)은 그 중간쯤입니다. 그래서 밤 외출은 호텔 근처(빨간 점)를 기본으로 하고, 멀리는 하루만 나가는 동선을 추천합니다.</p>",
+near:"<h3>호텔 근처 (택시 1~4분, 약 10~15위안)</h3><p class='ds'>지묵고성(먹자골목·조명쇼), 바오룽 시티플라자(걸어서도 가능), 리췬·자쟈위엔 마트, 완다광장이 모두 반경 5km 안에 있습니다. 추운 밤에는 쇼핑몰 안에서 저녁·쇼핑을 하고, 마지막에 마트에서 맥주와 간식을 사서 돌아오면 됩니다.</p>"
+};
+const NOTE={n1:"삼겹살 저녁 뒤 출발 → 지묵고성 야경·먹자골목(21시 전 도착 권장, 금 20:00 조명쇼) → 리췬 마트에서 맥주·간식 → 호텔. 전체 택시비 약 30위안.",
+n2a:"양꼬치 저녁 뒤 호텔에서 바로 출발 → 산해간 불야성(무료, 토요일 대략 23시까지, 18~21시가 퍼레이드·조명 좋음) → 택시로 호텔. 왕복 약 140위안.",
+n2b:"시내에서 저녁이 끝나고 가이드에게 이탈 허락을 받은 경우: 5·4광장 조명쇼(19시 전 도착) → 윈샤오루 해산물 골목(걸어서 약 20분) → 택시로 타이둥 야시장 → 택시로 호텔(약 85위안). 버스가 호텔로 먼저 가면 이 동선은 쓰지 마세요."};
+function show(r){if(layer){map.removeLayer(layer);layer=null}
+if(r==="all"||r==="near"){label(r==="near"?["jm","bl","lq","jjy","wd"]:["jm","shj","td","sq","zq"]);map.fitBounds(r==="near"?nearB:allB,{padding:[30,30]});info.innerHTML=TXT[r];return}
+const R=RT[r];layer=L.layerGroup().addTo(map);
+R.legs.forEach((l,i)=>{L.polyline(l.g,{color:rcol[r],weight:6,opacity:.85,dashArray:l.b==="htl"?"8 10":null}).addTo(layer)});
+label(R.seq.filter(k=>k!=="htl"));
+map.fitBounds(L.latLngBounds(R.legs.flatMap(l=>l.g)),{padding:[40,40]});
+const tot=R.legs.reduce((a,l)=>a+fare(l.km),0);
+info.innerHTML="<h3>"+esc2(R.name)+"</h3><p class='ds'>"+esc2(NOTE[r])+"</p><ol class='legs'>"+R.legs.map(l=>"<li>"+esc2(S[l.a].n)+" → "+esc2(S[l.b].n)+" · "+l.km+"km · 약 "+l.min+"분 · "+(l.km<2.5?"걸어가도 됨":"택시 약 "+fare(l.km)+"위안")+"</li>").join("")+"</ol><p class='small'>점선은 호텔로 돌아오는 길입니다.</p>"}
+const nmt=document.getElementById("nmt");
+nmt.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;nmt.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));show(b.dataset.r)});
+show("all");
+}else{document.getElementById("lmap").innerHTML="<p class='ds' style='padding:16px'>지도를 불러오지 못했습니다. 인터넷 연결을 확인하세요.</p>"}
 }
 </script>
 </body></html>
