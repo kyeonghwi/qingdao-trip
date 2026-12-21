@@ -4,38 +4,40 @@
 <title>청도 2박 3일 여행 일정</title>
 <meta name="claude:search" content="패키지 여행 일정을 한눈에 정리한 모바일용 여행 안내 페이지. 일차별 동선, 실제 좌표로 그린 위치 지도, 식사와 호텔, 선택관광별 추천·패스 판정, 저녁 자유시간 계획, 준비물 체크리스트를 담았다. 여행 일정표, 트립 플래너, 여행 가이드북과 비슷하다.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1f);--ink:light-dark(#14212a,#e8eef1);--mute:light-dark(#5a6a73,#9fb0b8);--sea:light-dark(#0f5e73,#0b4252);--seaink:#eaf6f9;--roof:#c8442f;--roofT:light-dark(#c8442f,#ff8a6e);--card:light-dark(#f3f6f7,#17262d);--line:light-dark(#dde5e8,#284049);--d1:#c8442f;--d2:light-dark(#0f6b8a,#3fa9cc);--d3:light-dark(#a86a12,#e0a640);--ok:light-dark(#1f7a4d,#4cc58a);--no:light-dark(#6b757b,#7d8a91);--hm:light-dark(#a86a12,#e0a640)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 @supports not (color:light-dark(#fff,#000)){:root{--bg:#ffffff;--ink:#14212a;--mute:#5a6a73;--sea:#0f5e73;--roofT:#c8442f;--card:#f3f6f7;--line:#dde5e8;--d2:#0f6b8a;--d3:#a86a12;--ok:#1f7a4d;--no:#6b757b;--hm:#a86a12}.v.ok,.v.hm{color:#fff}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:92px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,summary{text-wrap:balance}
+.opt .pr,.opt .meta,.sum,.facts,.wx,table.taxi,table.cmp,ol.legs{font-variant-numeric:tabular-nums}
 .band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1100px;margin:0 auto}
-h1{font-size:clamp(32px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:900;letter-spacing:-.02em}
-h2{font-size:clamp(24px,4.5vw,34px);line-height:1.15;margin:0 0 6px;font-weight:900;letter-spacing:-.01em}
-h3{font-size:19px;margin:0 0 4px}
-p{margin:0 0 10px}
+h1{font-size:clamp(32px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4.5vw,34px);line-height:1.2;margin:0 0 8px;font-weight:700;letter-spacing:-.01em}
+h3{font-size:18px;font-weight:700;margin:0 0 4px}
+p{margin:0 0 12px}
 a{color:inherit}
 .hero{background:var(--sea);color:var(--seaink)}
-.hero .sub{font-size:17px;opacity:.9;margin-bottom:18px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:14px;overflow:hidden}
-.facts div{background:var(--sea);padding:12px 14px}
+.hero .sub{font-size:16px;opacity:.9;margin-bottom:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden}
+.facts div{background:var(--sea);padding:12px 16px}
 .facts b{display:block;font-size:13px;opacity:.75;font-weight:500}
 .facts span{font-size:16px;font-weight:700}
 .facts .zh{color:inherit;display:block;font-size:22px;line-height:1.35;margin:6px 0 4px;font-weight:700}.facts a{font-weight:700}
-nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-nav a{flex:none;text-decoration:none;font-size:15px;font-weight:700;padding:9px 14px;border-radius:99px;background:var(--card);min-height:44px;display:flex;align-items:center}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:8px 16px;border-radius:10px;background:var(--card);min-height:44px;display:flex;align-items:center}
 .toggles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.toggles button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.toggles button[aria-pressed=true]{border-color:currentColor}
+.toggles button{font:inherit;font-weight:500;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.toggles button[aria-pressed=true]{border-color:currentColor;font-weight:700}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--roof);outline-offset:2px}
-.day{border-top:6px solid var(--c);padding-top:18px;margin-top:28px}
-.dayhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:12px}
-.dayhead .n{font-size:44px;font-weight:900;color:var(--c);line-height:1}
-.dayhead .t{font-size:20px;font-weight:900}
+.day{border-top:6px solid var(--c);padding-top:20px;margin-top:28px}
+.dayhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:12px}
+.dayhead .n{font-size:40px;font-weight:700;color:var(--c);line-height:1}
+.dayhead .t{font-size:18px;font-weight:700}
 .dayhead .d{color:var(--mute)}
 .cols{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.cols{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
@@ -47,76 +49,76 @@ ol.steps i{position:absolute;left:0;top:2px;width:22px;height:22px;border-radius
 ol.steps li.s-opt i{background:var(--bg);border:2px dashed var(--c);color:var(--c);line-height:18px}
 ol.steps li.s-fly i{background:var(--ink);color:var(--bg)}
 .st{font-weight:700}
-.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--card);color:var(--mute);margin-left:4px;vertical-align:1px}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:1px 8px;border-radius:6px;background:var(--card);color:var(--mute);margin-left:4px;vertical-align:1px}
 .ds{font-size:15px;color:var(--mute)}
-.mlink{font-size:14px;font-weight:700;color:var(--d2);text-decoration:none;white-space:nowrap}
-.box{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.mlink{font-size:15px;font-weight:700;color:var(--d2);text-decoration:none;white-space:nowrap}
+.box{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px}
 .box h3{font-size:16px}
-.meal{display:grid;grid-template-columns:3em minmax(0,1fr);gap:2px 8px;font-size:15px}
+.meal{display:grid;grid-template-columns:3em minmax(0,1fr);gap:4px 8px;font-size:15px}
 .meal b{color:var(--mute);font-weight:500}
-.meal .sp{font-weight:700;color:var(--roofT)}
-.v{display:inline-block;font-size:13px;font-weight:900;padding:2px 9px;border-radius:99px;color:#fff;white-space:nowrap}
+.meal .sp{font-weight:700}
+.v{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;color:#fff;white-space:nowrap}
 .v.ok{background:var(--ok)}.v.hm{background:var(--hm)}.v.ok,.v.hm{color:light-dark(#fff,#10201a)}.v.no{background:var(--no)}
 .optgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
-.opt{background:var(--card);border-radius:14px;padding:14px 16px;border-left:6px solid var(--vc)}
+.opt{background:var(--card);border-radius:16px;padding:16px}
 .opt .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
-.opt .nm{font-weight:900;font-size:17px;line-height:1.3}
-.opt .pr{font-size:22px;font-weight:900;white-space:nowrap}
-.opt .meta{font-size:14px;color:var(--mute);margin:4px 0 6px}
+.opt .nm{font-weight:700;font-size:18px;line-height:1.35}
+.opt .pr{font-size:22px;font-weight:700;white-space:nowrap}
+.opt .meta{font-size:13px;color:var(--mute);margin:4px 0 8px}
 .opt .why{font-size:15px;margin-bottom:8px}
-.opt .why b,.opt .sec b{display:block;font-size:13px;color:var(--mute);font-weight:700}
-.opt .sec{font-size:14.5px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.opt .why b,.opt .sec b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.opt .sec{font-size:15px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
 .opt .src{display:block;font-size:13px;color:var(--mute);margin-top:4px}
 .opt .src a{color:var(--d2)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0 16px;font-size:15px}
-.sum{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin:14px 0}
-.sum div{background:var(--card);border-radius:14px;padding:14px 16px}
-.sum b{display:block;font-size:14px;color:var(--mute);font-weight:500}
-.sum span{font-size:26px;font-weight:900}
-.sum small{display:block;font-size:14px;color:var(--mute)}
+.sum{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin:16px 0}
+.sum div{background:var(--card);border-radius:16px;padding:16px}
+.sum b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.sum span{font-size:28px;font-weight:700}
+.sum small{display:block;font-size:13px;color:var(--mute)}
 table.taxi{width:100%;border-collapse:collapse;font-size:15px}
 table.taxi th{text-align:start;font-size:13px;color:var(--mute);font-weight:500;padding:6px 8px;border-bottom:2px solid var(--line)}
 table.taxi td{padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
 table.taxi td:first-child{white-space:normal}
 table.taxi td a{color:var(--d2);font-weight:700;text-decoration:none}
-table.taxi tr.grp td{font-weight:900;padding-top:18px;color:var(--roofT);border-bottom:2px solid var(--line)}
-.warn{border-left:6px solid var(--roof)}
+table.taxi tr.grp td{font-weight:700;padding-top:20px;color:var(--ink);border-bottom:2px solid var(--line)}
+.warn{border-left:4px solid var(--roof)}
 ul.chk{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-ul.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
-ul.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--roof)}
+ul.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:44px}
+ul.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--d2)}
 ul.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
 .contact{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.small{font-size:14px;color:var(--mute)}
-footer{font-size:14px;color:var(--mute)}
+.small{font-size:13px;color:var(--mute)}
+footer{font-size:13px;color:var(--mute)}
 #omap{height:min(55vh,420px);border-radius:16px;overflow:hidden;background:var(--card)}
 #lmap{height:min(55vh,420px);border-radius:16px;overflow:hidden;background:var(--card)}
 .lbl{font:700 13px "Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);border:0;box-shadow:0 1px 4px rgba(0,0,0,.3);padding:2px 6px}
-.leaflet-popup-content{font:14px/1.5 "Noto Sans KR",sans-serif}
+.leaflet-popup-content{font:15px/1.5 "Noto Sans KR",sans-serif}
 ol.legs{margin:6px 0 0;padding-left:20px}ol.legs li{margin-bottom:6px}
 .pgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
-.pc{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pc{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .pc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#fff}
 .noimg{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--sea);color:var(--seaink);text-align:center;padding:10px}
-.noimg span{font-size:26px;font-weight:900}.noimg small{font-size:13px;opacity:.8}
-.pb{padding:12px 14px 14px}.pc .nm{font-weight:900;font-size:17px}.zh{font-size:15px;color:var(--roofT);font-weight:700;margin:2px 0 4px}
+.noimg span{font-size:22px;font-weight:700}.noimg small{font-size:13px;opacity:.8}
+.pb{padding:12px 16px 16px}.pc .nm{font-weight:700;font-size:18px}.zh{font-size:15px;font-weight:500;margin:4px 0}
 .pl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:8px;font-size:13px}.pl a{color:var(--d2)}
-.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:99px;border:2px solid var(--line);font-weight:700;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:10px;border:2px solid var(--line);font-weight:700;text-decoration:none}
 div.scroll{overflow-x:auto}
 .mlink,.src a,.pl a{display:inline-block;padding:4px 2px;min-height:24px}
 details>summary{list-style:none;cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}
 details>summary::-webkit-details-marker{display:none}
 details>summary::after{content:"▾";margin-left:auto;transition:rotate .2s}
 details[open]>summary::after{rotate:180deg}
-details.fold{margin-top:14px;border-top:1px solid var(--line)}
-details.fold>summary{font-size:18px;font-weight:900;padding:6px 0}
+details.fold{margin-top:16px;border-top:1px solid var(--line)}
+details.fold>summary{font-size:18px;font-weight:700;padding:4px 0}
 details.fold[open]>summary{margin-bottom:10px}
-.opt details{margin-top:6px}.opt details>summary{min-height:40px;font-size:14px;color:var(--d2)}
-.h3s{margin:22px 0 8px;font-size:20px}
+.opt details{margin-top:6px}.opt details>summary{min-height:40px;font-size:15px;color:var(--d2)}
+.h3s{margin:24px 0 8px;font-size:18px}
 .maphint{font-size:13px;color:var(--mute);margin:6px 0 0}
 .wx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
-.wx div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 10px;font-size:14px}.wx b{display:block;font-size:15px}
-@media(max-width:600px){.pc{flex-direction:row}.pc img,.noimg{width:120px;aspect-ratio:3/4;object-fit:contain;background:#fff;flex:none;align-self:flex-start;margin:12px 0 0 12px;border-radius:10px}.noimg span{font-size:15px}.noimg small{display:none}.pb{padding:10px 12px 12px}}
-table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}table.cmp th,table.cmp td{text-align:start;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}table.cmp thead th{font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--line)}table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--mute)}table.cmp td.zh{font-size:17px;white-space:nowrap}.tipgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.tipgrid .box{margin:0}
+.wx div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 12px;font-size:13px}.wx b{display:block;font-size:15px}
+@media(max-width:600px){.pc{flex-direction:row}.pc img,.noimg{width:120px;aspect-ratio:3/4;object-fit:contain;background:#fff;flex:none;align-self:flex-start;margin:12px 0 0 12px;border-radius:8px}.noimg span{font-size:15px}.noimg small{display:none}.pb{padding:12px}}
+table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}table.cmp th,table.cmp td{text-align:start;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}table.cmp thead th{font-size:13px;color:var(--mute);font-weight:500;border-bottom:2px solid var(--line)}table.cmp tbody th{font-weight:700;white-space:nowrap;color:var(--mute)}table.cmp td.zh{font-size:17px;white-space:nowrap}.tipgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.tipgrid .box{margin:0}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" media="print" onload="this.media='all'"></head><body>
 
@@ -132,7 +134,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <div><b>선택관광 결론</b><span>노산 양구 추천(맑으면), 나머지는 고민 또는 패스</span></div>
 </div>
 <div class="wx" aria-label="날씨 예보 (12월 21일 발표)"><div><b>25일 금</b>눈 뒤 흐림<br>1° / -5° · 바람 셈</div><div><b>26일 토</b>맑음<br>-1° / -5°</div><div><b>27일 일</b>맑음<br>4° / -2°</div></div>
-<p class="sub" style="font-size:13px;margin:6px 0 0">중국 기상대 12월 21일 예보. 지모는 시내보다 조금 더 춥습니다. 24일에 다시 확인하세요.</p>
+<p class="sub" style="font-size:13px;margin:8px 0 0">중국 기상대 12월 21일 예보. 지모는 시내보다 조금 더 춥습니다. 24일에 다시 확인하세요.</p>
 </div></header>
 
 <nav class="scroll" aria-label="섹션">
@@ -150,7 +152,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 </div>
 <div id="omap" role="region" aria-label="청도 전체 일정 지도"></div>
 <p class="maphint">휴대폰에서는 지도를 한 번 누르면 손가락으로 움직일 수 있습니다. 점을 누르면 장소 이름과 구글 지도 링크가 나옵니다.</p>
-<p class="small" style="margin-top:10px">구글 지도로 하루 동선 열기: <a class="mlink" id="r1" href="#">1일차</a> · <a class="mlink" id="r2" href="#">2일차</a> · <a class="mlink" id="r3" href="#">3일차</a> (한국 유심 로밍이면 열리지만 위치가 조금 어긋날 수 있으니, 길 찾기는 고덕지도나 디디를 쓰세요)</p>
+<p class="small" style="margin-top:12px">구글 지도로 하루 동선 열기: <a class="mlink" id="r1" href="#">1일차</a> · <a class="mlink" id="r2" href="#">2일차</a> · <a class="mlink" id="r3" href="#">3일차</a> (한국 유심 로밍이면 열리지만 위치가 조금 어긋날 수 있으니, 길 찾기는 고덕지도나 디디를 쓰세요)</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap" id="days"></div></section>
@@ -189,7 +191,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <section class="band" id="evening"><div class="wrap">
 <h2>밤에 갈 곳: 두 밤에 하나씩 고르기</h2>
 <p class="ds">자유 시간이 있는 밤은 25일(금)과 26일(토) 두 번입니다. 아래 다섯 곳 중에서 밤마다 하나씩 고르세요. 호텔이 시내에서 40km 떨어져 있어서, 멀리 가는 곳(산해간·잔교·시내)은 한 밤만 고르는 것을 추천합니다. 26일은 노산까지 다녀와서 더 피곤하고 저녁에 맥주가 나오니, 멀리 가는 밤은 25일이 낫습니다.</p>
-<div class="cols" style="margin-top:14px"><div class="box">
+<div class="cols" style="margin-top:16px"><div class="box">
 <p class="ds"><b>지묵고성 (호텔 근처, 택시 3분·약 10위안):</b> 성안 재신묘·성황묘 먹자골목에서 꼬치와 군것질을 합니다. 금요일 20:00 남문 성벽 조명쇼(15분)는 봄 기준 정보라 겨울에도 하는지 확인이 필요합니다. 돌아오는 길에 허마셴성이나 리췬에서 칭다오 맥주와 간식을 삽니다. 26일 아침에 단체로도 가니, 밤에는 조명쇼와 먹자골목만 봅니다. 가장 가볍게 다녀오는 곳입니다.</p>
 <p class="ds"><b>명월·산해간 불야성 (추천, 택시 약 32분·편도 약 70위안):</b> 『산해경』 신화를 주제로 한 야경 거리입니다. 18~21시에 퍼레이드와 공연이 몰려 있습니다. 예전에는 무료였지만 2026년 5월부터 유료(성인 약 60위안, 10:00~22:00)로 바뀌었다는 블로그가 있어, 가기 전에 디엔핑에서 확인하세요. 25일은 바람이 센 예보라 옷을 두껍게 입으세요.</p>
 <p class="ds"><b>잔교·피차이위엔 (택시 약 40분·편도 약 95위안):</b> 1일차 낮에 차 안에서만 본 잔교를 밤에 걸으며 바다 야경을 보고, 걸어서 15~20분 거리인 피차이위엔(劈柴院) 옛 골목에서 군것질을 합니다. 다섯 곳 중 가장 비쌉니다. 25일은 성탄절이라 중산루 쪽이 붐비니 소지품을 조심하세요.</p>
@@ -198,7 +200,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <p class="small">저녁 식사가 시내에서 끝나는 날에는 가이드에게 이탈해도 되는지 먼저 물으세요. 허락을 받으면 잔교나 시내 야경을 편도 택시비만으로 갈 수 있습니다. 이탈할 때 확인서를 쓰게 할 수 있습니다.</p></div>
 </div>
 <h3 class="h3s" id="nightmap">밤 동선 지도</h3>
-<p class="ds">버튼을 누르면 그곳에 다녀오는 동선과 구간별 택시비가 나옵니다. 빨간 점은 호텔 근처, 노란 점은 청양, 파란 점은 시내입니다.</p>
+<p class="ds">버튼을 누르면 그날 밤 동선과 구간별 택시비가 나옵니다. 빨간 점은 호텔 근처, 노란 점은 청양, 파란 점은 시내입니다.</p>
 <div class="toggles" id="nmt">
 <button data-r="all" aria-pressed="true">전체</button>
 <button data-r="near" aria-pressed="false">호텔 근처 확대</button>
@@ -222,7 +224,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}t
 <tr class="grp"><td colspan="4">선택관광 장소</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E8%9F%A0%E6%A1%83%E5%9B%AD%20%E5%9F%8E%E9%98%B3%20%E4%B8%9C%E6%AF%9B">동모 반도원 불야성</a></td><td>22km</td><td>21분</td><td>50위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%B4%82%E5%B1%B1%E4%BB%B0%E5%8F%A3%E6%99%AF%E5%8C%BA">노산 양구풍경구</a></td><td>35km</td><td>31분</td><td>75위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E6%B5%B7%E5%A4%A9%E4%B8%AD%E5%BF%83%E5%9F%8E%E5%B8%82%E8%A7%82%E5%85%89%E5%8E%85">해천뷰 전망대 (해천중심)</a></td><td>42.7km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E8%91%A1%E8%90%84%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86">와인박물관</a></td><td>41.6km</td><td>36분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%B4%82%E5%B1%B1%E5%B7%A8%E5%B3%B0%E6%99%AF%E5%8C%BA">노산 거봉풍경구</a></td><td>48.5km</td><td>61분</td><td>100위안</td></tr>
 <tr class="grp"><td colspan="4">일정에 없는 시내·청양 명소</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%9C%88%E5%B1%B1%E6%B5%B7%E9%97%B4%E4%B8%8D%E5%A4%9C%E5%9F%8E">명월·산해간 불야성</a></td><td>33.8km</td><td>32분</td><td>70위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8F%B0%E4%B8%9C%E6%AD%A5%E8%A1%8C%E8%A1%97">타이둥 보행거리·허싱루 야시장</a></td><td>39.7km</td><td>34분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%B8%87%E8%B1%A1%E5%9F%8E">완샹청 (万象城, 5·4광장 옆)</a></td><td>40.7km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%BA%91%E9%9C%84%E8%B7%AF%E7%BE%8E%E9%A3%9F%E8%A1%97">윈샤오루 먹자거리 (云霄路)</a></td><td>40.2km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E7%87%95%E5%84%BF%E5%B2%9B%E5%85%AC%E5%9B%AD">옌얼다오 (燕儿岛) 해안길</a></td><td>42km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8A%88%E6%9F%B4%E9%99%A2">피차이위엔 (劈柴院)</a></td><td>44.7km</td><td>39분</td><td>95위안</td></tr>
 </tbody></table></div></details>
-<div class="box" style="margin-top:14px"><h3>밤 외출 요령</h3>
+<div class="box" style="margin-top:16px"><h3>밤 외출 요령</h3>
 <p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소는 맨 위 호텔 칸에 중국어 큰 글씨로 있으니 캡처해 두세요(青岛市即墨区盛兴路79号). 이번 주 예보로는 밤 기온이 -5도 안팎이고 25일은 바람이 셉니다. 택시는 장거리·밤에 할증이 붙을 수 있으니 디디 앱의 예상 요금을 보고 타세요. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
 <p class="small" style="margin-top:8px">지도: © OpenStreetMap 기여자. 거리와 시간은 OSRM 도로 경로로, 막히지 않을 때 기준입니다(출퇴근 시간에는 20~30분 더). 택시비는 기본 10위안(3km) + 1km당 2위안, 1위안 ≈ 190원으로 어림했습니다. 천고정쇼 공연장은 위치를 정확히 찾지 못해 표에서 뺐습니다.</p>
 </div></section>
