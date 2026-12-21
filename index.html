@@ -88,6 +88,7 @@ table.taxi td:first-child{white-space:normal}
 table.taxi td a{color:var(--d2);font-weight:700;text-decoration:none}
 table.taxi tr.grp td{font-weight:900;padding-top:18px;color:var(--roof);border-bottom:2px solid var(--line)}
 .night .opt{background:rgba(255,255,255,.08)}.night .opt .meta,.night .opt .src{color:inherit;opacity:.8}.night .opt .src a{color:inherit}.night .nm{color:inherit}
+.warn{border-left:6px solid var(--roof)}
 ul.chk{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 ul.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
 ul.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--roof)}
@@ -111,7 +112,7 @@ footer{font-size:14px;color:var(--mute)}
 </div></header>
 
 <nav class="scroll" aria-label="섹션">
-<a href="#map">지도</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#taxi">택시 거리</a><a href="#money">비용</a><a href="#check">준비물</a><a href="#contact">연락처</a>
+<a href="#map">지도</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤에 갈 곳</a><a href="#taxi">택시 거리</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#check">준비물</a><a href="#contact">연락처</a>
 </nav>
 
 <section class="band" id="map"><div class="wrap">
@@ -170,6 +171,20 @@ footer{font-size:14px;color:var(--mute)}
 </div></section>
 
 
+
+<section class="band" id="shop"><div class="wrap">
+<h2>사진 명소와 사 올 것</h2>
+<p class="ds">인스타그램은 로그인 없이 검색되지 않아서, 트립닷컴 여행자 후기, 샤오홍슈(小红书) 인기글을 정리한 중국 기사, 한국 여행 블로그를 모아 정리했습니다(2026-12-21 검색).</p>
+<h3 style="margin:18px 0 10px;font-size:20px">겨울에 뜨는 사진 명소 (일정에 없는 곳)</h3>
+<div class="optgrid" id="photolist"></div>
+<h3 style="margin:26px 0 6px;font-size:20px">사 올 것</h3>
+<p class="ds">호텔 근처 리췬(利群)·자쟈위엔(家佳源) 마트에서 대부분 살 수 있습니다. 병과 캔은 깨지지 않게 싸서 부치는 짐에 넣으세요.</p>
+<div class="optgrid" id="buylist"></div>
+<div class="box warn" style="margin-top:16px"><h3>한국에 가져오면 안 되는 것</h3>
+<p class="ds">고기가 들어간 가공품(소시지, 햄, 육포 등)은 반입 금지이고, 신고하지 않으면 과태료가 최대 1,000만 원입니다. 중국 노선은 집중 검사 대상입니다. 청도 대표 특산인 <b>류팅 족발(流亭猪蹄)</b>과 <b>돼지비계 튀김(脂渣)</b>도 돼지고기라 현지에서 먹기만 하세요. 훠궈 소스와 고추기름, 라면은 성분표에 牛油(소기름)·猪油(돼지기름)·牛肉(소고기)·肉(고기)가 있으면 사지 마세요. 생과일도 금지입니다. 헷갈리면 입국할 때 검역대에 신고하면 과태료가 없습니다.</p>
+<p class="ds">술은 1인당 합계 2L, $400 이하까지 면세입니다(병 수 제한은 자료마다 달라 확인하지 못했습니다). 맥주 500ml 캔 4개면 2L입니다. 전체 면세 한도는 1인 $800입니다.</p>
+<p class="small">출처: <a href="https://www.mt.co.kr/economy/2026/07/23/2026072310090289375">머니투데이 검역 보도</a> · <a href="https://www.segye.com/view/20240515505508">세계일보</a> · <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/715/3-1-2-35/parsed/content.view.html">찾기쉬운 생활법령</a></p></div>
+</div></section>
 <section class="band" id="money"><div class="wrap">
 <h2>1인당 약 85만 원, 고민 3개를 다 하면 약 111만 원</h2>
 <p class="ds">상품가에 현지 필수 경비를 더한 값입니다. 매너팁, 개인 음료, 저녁 택시·마사지는 빠져 있습니다.</p>
@@ -372,6 +387,33 @@ const NIGHT=[
 const PLL={"jm":[36.3889,120.4641],"zq":[36.0607,120.3146],"db":[36.0728,120.3137],"ch":[36.068,120.3156],"beer":[36.079,120.3426],"sq":[36.0645,120.3754],"yt":[36.0557,120.3911],"bd":[36.0538,120.3456],"sg":[36.2849,120.391],"mk":[36.0744,120.3189],"md":[36.0661,120.4187],"air":[36.362,120.088],"yk":[36.2394,120.6657],"jf":[36.1689,120.6244],"ht":[36.0565,120.3646],"dm":[36.3833,120.2399],"wine":[36.072,120.3423],"bl":[36.3912,120.4523],"lq":[36.3992,120.4454],"wd":[36.3918,120.3969],"jjy":[36.3984,120.4167],"shj":[36.2505,120.1931],"td":[36.0858,120.3529],"pcy":[36.0711,120.3129],"mixc":[36.0671,120.3724],"yx":[36.0697,120.3878],"yr":[36.0527,120.3924]};
 const TX={"jm":[2.6,3,10],"zq":[45.5,40,95],"db":[44.5,38,95],"ch":[44.8,39,95],"beer":[40.7,35,85],"sq":[40.9,35,85],"yt":[41.8,37,90],"bd":[44.6,40,95],"sg":[15.5,16,35],"mk":[43.9,37,90],"md":[41.3,35,85],"air":[40.3,44,85],"yk":[35,31,75],"jf":[48.5,61,100],"ht":[42.7,37,90],"dm":[22,21,50],"wine":[41.6,36,85],"bl":[1.3,1,10],"lq":[2.2,3,10],"wd":[4.3,4,15],"jjy":[2.8,3,10],"shj":[33.8,32,70],"td":[39.7,34,85],"pcy":[44.7,39,95],"mixc":[40.7,35,85],"yx":[40.2,35,85],"yr":[42,37,90]};
 document.getElementById("nightlist").innerHTML=NIGHT.map(n=>{const t=n[2]&&TX[n[2]];return '<div class="opt" style="--vc:var(--roof)"><div class="meta" style="margin:0 0 2px">'+esc(n[0])+(t?' · 택시 '+t[1]+'분, 약 '+t[2]+'위안':'')+'</div><div class="nm">'+esc(n[1])+'</div><div class="sec" style="border:0;padding-top:4px;margin-top:2px">'+esc(n[3])+'</div><span class="src">'+(n[2]?'<a href="https://www.google.com/maps/search/?api=1&query='+PLL[n[2]].join(",")+'">지도 ↗</a>':'')+(n[4]?(n[2]?' · ':'')+'<a href="'+esc(n[4])+'">출처</a>':'')+'</span></div>'}).join("");
+
+const PHOTO=[
+["잔교 갈매기","12월~3월에는 잔교 주변에 갈매기 떼가 몰려와, 갈매기가 몸 주위를 나는 사진이 겨울 대표 장면입니다. 1일차에는 차 안에서만 보니, 시내에 나가는 날 들러 보세요.","https://news.qq.com/rain/a/20260331A06W1C00"],
+["샤오위산 공원 전망대 (小鱼山)","입장료 약 5위안. 빨간 지붕 구시가지와 바다, 잔교를 한눈에 보는 언덕입니다. 신호산보다 사람이 적다는 후기가 많습니다. 일몰 때 추천.","https://kr.trip.com/moments/destination-qingdao-5/"],
+["대학로 붉은 벽 (大学路)","구시가지의 붉은 담장 골목으로 가장 많이 올라오는 사진 명소입니다. 오전 8시 전에 가야 줄이 짧다는 후기가 있습니다.","https://kr.trip.com/moments/destination-qingdao-5/"],
+["샤오마이다오 일몰 (小麦岛)","최근 샤오홍슈에서 유행한 일몰 명소로, 오후 4시부터 해 질 때까지가 좋습니다. 3일차 '밀섬공원'이 이곳일 가능성이 높으니 시간이 맞으면 사진을 꼭 찍으세요.","http://sd.news.cn/20260401/f6d76450558d4d9c9435dc0a5b7948a8/c.html"],
+["5·4광장 조명쇼","가장 유명한 야경입니다. 겨울 시작 시간은 18:30 또는 18:40으로 자료마다 다르고, 끝나는 시간도 20:00~21:00으로 다르니 19:00 전에 도착하세요.","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],
+["해상 대관람차 (极地海洋世界)","라오산구 바닷가의 대관람차로, 사람이 적고 해 질 녘 사진이 잘 나온다는 샤오홍슈 후기가 있습니다.","https://m.thepaper.cn/newsDetail_forward_32383038"],
+["명월·산해간 불야성 겨울 등불","『산해경』 테마 거리의 무료 겨울 등불축제가 '올겨울 가장 핫한 곳'으로 소개됐습니다. 2일차 밤 추천 코스입니다.","https://news.qq.com/rain/a/20260114A04Q8A00"]
+];
+const BUY=[
+["청도 특산","칭다오 맥주 원장·순생·흑맥주","마트에 박물관 기념품보다 종류가 많습니다. 원액 맥주 6캔이 약 60~80위안이라는 후기가 있습니다. 술을 못 마시는 사람에게는 맥주 초콜릿.","https://www.tripstore.kr/blog/%EC%B9%AD%EB%8B%A4%EC%98%A4-%EA%B8%B0%EB%85%90%ED%92%88-%EC%87%BC%ED%95%91%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EC%B2%9C"],
+["청도 특산","즉묵 노주 (即墨老酒)","호텔이 있는 즉묵 동네의 전통 황주(쌀·누룩으로 빚은 술)로, 만드는 방법이 산동성 무형문화유산입니다. 꿀·구기자를 넣은 순한 '清爽型'도 있습니다. 술 면세 2L에 포함됩니다.","https://m.thepaper.cn/baijiahao_16591134"],
+["청도 특산","라오산 녹차 (崂山绿茶)","청도 대표 차로, 캔이나 선물 상자가 많아 어른 선물로 좋습니다. 가공한 찻잎은 보통 괜찮지만, 애매하면 입국 때 신고하세요.","https://news.qq.com/rain/a/20260427A03X0K00"],
+["청도 특산","라오산 콜라 · 백화사초수 (白花蛇草水)","청도 로컬 음료입니다. 백화사초수는 맛이 독특하기로 유명한 병당 약 4위안짜리 '재미 선물'입니다.","https://z.mafengwo.cn/pandian/1439874-1.html"],
+["청도 특산","칭스 칼슘 우유 비스킷 (青食钙奶饼干)","청도 사람들의 추억 과자로, 우유 맛이 진하고 싸서 나눠 주기 좋습니다.","https://news.qq.com/rain/a/20260427A03X0K00"],
+["청도 특산","건어물 (오징어채·생선포·새우칩)","타이둥 시장이나 마트에서 삽니다. 생물 해산물은 상하니 가공된 것만 사세요.","https://z.mafengwo.cn/pandian/1439874-1.html"],
+["중국 마트","오레오 중국 한정 맛","복숭아, 말차, 피스타치오, 코코넛처럼 한국에 없는 맛이 있습니다. 소포장 묶음은 나눠 주기 좋습니다.","https://www.trvlogue.com/zh-Hant/china-travel-souvenir-guide"],
+["중국 마트","웨이룽 라티아오 (卫龙辣条) · 마라 곤약","중국 국민 매운 간식입니다. 라티아오는 밀가루 반죽 과자, 곤약은 쫄깃하고 맵습니다.","https://www.trvlogue.com/zh-Hant/china-travel-souvenir-guide"],
+["중국 마트","레이즈 오이맛 감자칩 · 프란치 쿠키","오이맛 칩은 호불호가 갈리는 중국 한정 맛이고, 프란치(Franzzi)는 싸고 맛있는 크림 쿠키입니다.","https://www.trvlogue.com/zh-Hant/china-souvenirs-darunfa-mart"],
+["중국 마트","하이디라오 훠궈 소스 · 라오간마","한국보다 쌉니다. 단 소기름(牛油) 들어간 훠궈 소스, 소고기(牛肉) 들어간 라오간마는 반입 금지라 토마토·버섯 맛이나 기본 豆豉 맛만 고르세요. 유리병은 잘 싸서 부치세요.","https://www.tripstore.kr/blog/%EC%B9%AD%EB%8B%A4%EC%98%A4-%EA%B8%B0%EB%85%90%ED%92%88-%EC%87%BC%ED%95%91%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EC%B2%9C"],
+["중국 마트","다바이투 밀크캔디 (大白兔)","오래된 중국 대표 사탕이라 가볍게 돌리기 좋습니다.",""],
+["중국 마트","치약 (블랙·콜게이트)","한국보다 훨씬 싸다는 후기가 많습니다.","https://www.trvlogue.com/zh-Hant/china-travel-souvenir-guide"]
+];
+const card=(tag,nm,ds,src)=>'<div class="opt" style="--vc:var(--d2)">'+(tag?'<div class="meta" style="margin:0 0 2px">'+esc(tag)+'</div>':'')+'<div class="nm">'+esc(nm)+'</div><div class="sec" style="border:0;padding-top:4px;margin-top:2px">'+esc(ds)+'</div>'+(src?'<span class="src"><a href="'+esc(src)+'">출처</a></span>':'')+'</div>';
+document.getElementById("photolist").innerHTML=PHOTO.map(p=>card("",p[0],p[1],p[2])).join("");
+document.getElementById("buylist").innerHTML=BUY.map(b=>card(b[0],b[1],b[2],b[3])).join("");
 const tg=document.getElementById("tg");
 tg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset.d;
 tg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
