@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0f2a4a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a4a'/%3E%3Cpath d='M17 5v17h9zM15 10v12H8zM6 24h20l-3 4H9z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&text=%EC%B2%AD%EB%8F%84123%EB%B0%95%EC%9D%BC%EC%B0%A8%20&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&text=%EC%B2%AD%EB%8F%84123%EB%B0%95%EC%9D%BC%EC%B0%A8%20%EC%A7%80%EC%84%A0%ED%83%9D%EA%B4%80%EA%B4%91%EB%B0%A4%EA%B3%84%ED%9A%8D%EB%A8%B9%EA%B1%B0%EB%A6%AC%EC%87%BC%ED%95%91%C2%B7%EC%82%AC%EC%A7%84%EB%B9%84%EC%9A%A9%ED%98%84%ED%8C%81%EC%A4%80%EB%AC%BC%EC%97%B0%EB%9D%BD%EC%B2%98&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1f);--ink:light-dark(#14212a,#e8eef1);--mute:light-dark(#5a6a73,#9fb0b8);--sea:light-dark(#0f2a4a,#0c2340);--seaink:#eef4fc;--roof:#c8442f;--roofT:light-dark(#c8442f,#ff8a6e);--card:light-dark(#f3f6f7,#17262d);--line:light-dark(#dde5e8,#284049);--d1:light-dark(#c8442f,#ff8a6e);--d2:light-dark(#0f6b8a,#3fa9cc);--d3:light-dark(#9a6010,#e0a640);--ok:light-dark(#1f7a4d,#4cc58a);--no:light-dark(#5f6b72,#9aa8b0);--hm:light-dark(#9a6010,#e0a640)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -20,7 +20,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR"
 h1,h2,h3,summary{text-wrap:balance}
 .opt .pr,.opt .meta,.sum,.facts,.wx,table.taxi,table.cmp,ol.legs{font-variant-numeric:tabular-nums}
 .band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-section.band{padding-block:clamp(44px,6vw,76px) 0}section.band:last-of-type{padding-bottom:56px}
+section.band{padding-block:clamp(64px,7vw,88px) 0}section.band:last-of-type{padding-bottom:56px}
 .wrap{max-width:1100px;margin:0 auto}
 h1{font-size:clamp(32px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:700;letter-spacing:-.02em}
 h2{font-size:clamp(24px,4.5vw,34px);line-height:1.2;margin:0 0 8px;font-weight:700;letter-spacing:-.01em}
@@ -47,7 +47,7 @@ a{color:inherit}
 nav.scroll{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px,calc((100% - 1100px)/2));background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 nav a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:0 10px;min-height:48px;display:flex;align-items:center;color:var(--mute);border-block:3px solid transparent}
 nav a:first-child{margin-left:-10px}
-nav a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:currentColor}
+nav a[aria-current]{background:var(--c);color:var(--bg);font-weight:700}
 .toggles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .toggles button{font:inherit;font-weight:500;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .toggles button[aria-pressed=true]{border-color:currentColor;font-weight:700}
@@ -57,6 +57,12 @@ nav a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:current
 .dayhead h2{margin:0;font-size:inherit;display:contents}.dayhead .n{font:400 56px/1 "Black Han Sans","Noto Sans KR",sans-serif;color:var(--c);line-height:1}
 .dayhead .t{font-size:18px;font-weight:700}
 .dayhead .d{color:var(--mute)}
+/* 구역 색: 상단 탭과 구역 제목이 같은 색을 쓴다 */
+[href="#map"],#map{--c:light-dark(#0f2a4a,#a9c3ea)}[href="#day1"]{--c:var(--d1)}[href="#day2"]{--c:var(--d2)}[href="#day3"]{--c:var(--d3)}
+[href="#options"],#options{--c:light-dark(#1f7a4d,#4cc58a)}[href="#evening"],#evening{--c:light-dark(#3b3f8f,#ffc861)}[href="#food"],#food{--c:light-dark(#b03a5b,#f590ab)}[href="#shop"],#shop{--c:light-dark(#0b7472,#4fc9c4)}
+[href="#money"],#money{--c:light-dark(#5b6420,#c3cf73)}[href="#tips"],#tips{--c:light-dark(#2c5cb0,#8fb4f5)}[href="#check"],#check{--c:light-dark(#a8471a,#f5a06a)}[href="#contact"],#contact{--c:light-dark(#14212a,#e8eef1)}
+h2.sec{border-top:6px solid var(--c);padding-top:20px;margin-bottom:14px}h2.sec .n{display:block;font:400 56px/1 "Black Han Sans","Noto Sans KR",sans-serif;letter-spacing:0;color:var(--c)}h2.sec .t{display:block;font-size:20px;line-height:1.35;margin-top:10px;letter-spacing:0}
+#evening h2.sec{border:0;padding-top:0}
 .cols{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.cols{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
 ol.steps{list-style:none;margin:0;padding:0;position:relative}
@@ -139,7 +145,8 @@ details.fold[open]>summary{margin-bottom:10px}
 .wx div{font-size:14px;line-height:1.5}.wx b{display:block;font-size:17px}
 table.cmp.pick tbody th{width:15em;white-space:normal}
 @media(max-width:600px){table.cmp.pick,.pick tbody,.pick tr,table.cmp.pick tbody th,table.cmp.pick td{display:block;width:auto}.pick thead{display:none}.pick tr{padding:14px 0;border-bottom:1px solid var(--line)}table.cmp.pick tbody th,table.cmp.pick td{padding:0;border:0}table.cmp.pick tbody th small{display:inline;margin-left:8px}.dayhead .d{width:100%}.sum div:first-child{grid-column:1/-1}}
-#evening{scroll-margin-top:-23px;color-scheme:dark;background:var(--bg);color:var(--ink);margin-top:clamp(44px,6vw,76px);padding-block:0 48px}#evening .leaflet-tile-pane{filter:brightness(.78)}
+section.band[id]{scroll-margin-top:calc(16px - clamp(64px,7vw,88px))}#evening.band{scroll-margin-top:-23px}
+#evening{color-scheme:dark;background:var(--bg);color:var(--ink);margin-top:clamp(44px,6vw,76px);padding-block:0 48px}#evening .leaflet-tile-pane{filter:brightness(.78)}
 .night{display:block;width:100vw;max-width:none;margin:0 calc(50% - 50vw) 24px;height:clamp(220px,62vw,300px);object-fit:cover;object-position:60% 40%}
 @media(min-width:900px){#evening{padding-top:56px}.night{float:right;width:min(46%,520px);height:300px;margin:-56px 0 24px 40px}#evening .scroll{clear:both}}
 .fl{list-style:none;margin:0;padding:0;display:grid;gap:0 40px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
@@ -189,7 +196,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 </ul><p class="small" style="margin:10px 0 0">12월 22일에 확인한 내용입니다.</p></div></div></section>
 
 <section class="band" id="map"><div class="wrap">
-<h2>시내는 남쪽 바닷가, 호텔은 북쪽 지모</h2>
+<h2 class="sec"><span class="n">지도</span> <span class="t">시내는 남쪽 바닷가, 호텔은 북쪽 지모</span></h2>
 <p class="ds">호텔은 시내에서 북쪽으로 약 40km(차로 40분) 떨어진 지모(即墨)구에 있습니다. 일정표의 "지묵고성"은 이 지모의 옛 성입니다. 날짜를 누르면 그날 도로 경로가 보이고, 점선은 선택관광(노산)입니다.</p>
 <div class="toggles" id="tg">
 <button data-d="0" aria-pressed="true">전체</button>
@@ -205,7 +212,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <section class="band"><div class="wrap" id="days"></div></section>
 
 <section class="band" id="options"><div class="wrap">
-<h2>선택관광: 추천 1개, 고민 6개, 나머지 패스</h2>
+<h2 class="sec"><span class="n">선택관광</span> <span class="t">추천 1개, 고민 6개, 나머지 패스</span></h2>
 <p class="ds">가격 대비 볼거리와 겨울 날씨로 판단했습니다. 카드의 "자세히"를 누르면 모두투어 설명과 인터넷 확인 내용이 나옵니다.</p>
 <div class="optgrid" id="optlist"></div>
 <details class="fold"><summary>노산 양구와 거봉은 무엇이 다른가</summary>
@@ -225,7 +232,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 
 <section class="band" id="evening"><div class="wrap">
 <img class="night" src="img/p-sq2.jpg" width="800" height="533" alt="해 질 녘 붉게 불이 켜진 5·4광장 조형물" loading="lazy">
-<h2>밤에 갈 곳: 25일은 호텔 근처, 26일은 5·4광장</h2>
+<h2 class="sec"><span class="n">밤 계획</span> <span class="t">25일은 호텔 근처, 26일은 5·4광장</span></h2>
 <p class="ds">자유 시간이 있는 밤은 이틀입니다. 25일(금)은 눈과 강풍 예보라 호텔 근처가 편합니다. 26일(토)은 개고 바람도 약해지며, 5·4광장 근처에 조명쇼와 성탄절 행사가 모여 있습니다. 다만 호텔에서 40km라 택시로 왕복 약 170위안이 들고, 피곤하면 지묵고성이 가볍습니다.</p>
 <div class="scroll"><table class="cmp pick"><thead><tr><th>갈 곳 · 택시 편도</th><th>알아둘 것</th></tr></thead><tbody>
 <tr><th>쇼핑몰·마트<small>1~4분, 약 10위안</small></th><td>바오룽·완다에서 저녁이나 마사지, 허마셴성·따룬파에서 장보기. 실내라 25일에 좋음</td></tr>
@@ -281,7 +288,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 
 
 <section class="band" id="food"><div class="wrap">
-<h2>사 먹을 것: 동네별 19가지</h2>
+<h2 class="sec"><span class="n">먹거리</span> <span class="t">동네별로 사 먹을 것 19가지</span></h2>
 <p class="ds">밤 동선에서 들르기 좋은 순서로 묶었습니다. 가게에서는 이름 아래 중국어를 보여 주세요. 조개볶음, 삼치 만두, 개불 비빔밥 같은 청도 요리는 <a href="#eat">현지에서 먹을 것</a>에 따로 있습니다. 가격은 후기 기준이고, 영업 여부는 고덕지도(高德地图)에서 확인하세요.</p>
 <div data-media="food"></div>
 <div id="foodlist"></div>
@@ -289,7 +296,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 </div></section>
 
 <section class="band" id="shop"><div class="wrap">
-<h2>사 올 것과 사진 명소</h2>
+<h2 class="sec"><span class="n">쇼핑·사진</span> <span class="t">사 올 것과 사진 명소</span></h2>
 <p class="ds">호텔 근처 허마셴성(盒马鲜生)·따룬파(大润发)·리췬(利群) 마트에서 대부분 살 수 있습니다. 싸게 많이 사려면 따룬파, 자체 브랜드 간식과 즉석 해산물 요리는 허마셴성이 좋습니다. 병과 캔은 깨지지 않게 싸서 부치는 짐에 넣으세요.</p>
 <div class="box warn"><h3>한국에 가져오면 안 되는 것</h3><ul class="tl">
 <li><b>고기가 들어간 가공품</b>: 소시지, 햄, 육포, <b>류팅 족발(流亭猪蹄)</b>, <b>돼지비계 튀김(脂渣)</b>. 신고하지 않으면 과태료가 최대 1,000만 원이고, 중국 노선은 집중 검사 대상입니다.</li>
@@ -306,7 +313,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <details class="small"><summary>사진 출처</summary><p id="credits"></p></details>
 </div></section>
 <section class="band" id="money"><div class="wrap">
-<h2>1인당 약 85만 원, 노산을 하면 약 99만 원</h2>
+<h2 class="sec"><span class="n">비용</span> <span class="t">1인당 약 85만 원, 노산을 하면 약 99만 원</span></h2>
 <p class="ds">상품가에 현지 필수 경비를 더한 값입니다. 매너팁, 개인 음료, 저녁 택시·마사지는 빠져 있습니다.</p>
 <div class="sum">
 <div><b>상품가 (유류할증료 포함)</b><span>799,000원</span><small>1인실 쓰면 +150,000원</small></div>
@@ -319,7 +326,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 </div></section>
 
 <section class="band" id="tips"><div class="wrap">
-<h2>현지에서 알아둘 것</h2>
+<h2 class="sec"><span class="n">현지 팁</span> <span class="t">시간, 앱, 식당, 공항에서 알아둘 것</span></h2>
 <p class="ds">구글 지도가 잘 맞지 않고 결제는 휴대폰으로 하는 나라라 미리 알아두면 편한 것들입니다.</p>
 <div class="tipgrid">
 <div class="box"><h3>시간·돈</h3><ul class="tl"><li>중국은 한국보다 <b>1시간 늦습니다</b>. 비행기 시간표는 현지 시각입니다(청도 도착 07:20 = 한국 08:20).</li><li>1위안은 약 190~200원입니다.</li><li>대부분 알리페이로 내고, 노점·택시용으로 현금을 조금 챙깁니다.</li><li>식당 팁은 없습니다.</li></ul></div>
@@ -346,13 +353,13 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 </div></section>
 
 <section class="band" id="check"><div class="wrap">
-<h2>출발 전 꼭 할 일</h2>
+<h2 class="sec"><span class="n">준비물</span> <span class="t">출발 전 꼭 할 일</span></h2>
 <p class="ds"><span id="chkn" aria-live="polite"></span> 체크하면 이 기기에 저장됩니다.</p>
 <div class="chkg" id="chk"></div>
 </div></section>
 
 <section class="band" id="contact"><div class="wrap">
-<h2>현지 연락처</h2>
+<h2 class="sec"><span class="n">연락처</span> <span class="t">가이드, 여행사, 긴급 전화</span></h2>
 <div class="contact">
 <div class="box"><h3>현지 가이드</h3><p class="ds">김동춘(남) JIN DONGCHUN<br><a href="tel:+8618627444000">186-2744-4000</a><br>현지 비상연락처 <a href="tel:+8616678784989">166-7878-4989</a><br><small>행사 인원 15명 · 33인승 차량</small></p></div>
 <div class="box"><h3>현지 여행사 (청도 철도 국제 여행사)</h3><p class="ds">이애련 과장 <a href="tel:+8617685540133">(86) 176-8554-0133</a><br>로밍폰에서 로컬 연결: <a href="tel:18500091004">185-0009-1004</a><br><small>가이드·여행사 둘 다 안 되면 아래 모두투어로 연락</small></p></div>
@@ -518,8 +525,10 @@ cta.textContent=d?"오늘은 "+d+"일차, 일정 보기":n?"출발 전 할 일 "
 ul.addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("qd-chk",JSON.stringify(saved))}catch(x){}tally()});
 document.getElementById("big").addEventListener("click",()=>{dlg.querySelector("div").innerHTML='<div class="big" lang="zh-CN">青岛即墨<br>希尔顿逸林酒店<br>即墨区盛兴路79号</div>';dlg.querySelector("p").textContent="기사님, 이 호텔로 가 주세요. (请送我到这家酒店)";dlg.showModal()});
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]'),t=a&&a.hash&&document.querySelector(a.hash);if(t&&t.tagName==="DETAILS")t.open=true});
-const nav=document.querySelector("nav.scroll"),io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const a=nav.querySelector('[href="#'+e.target.id+'"]');nav.querySelector("[aria-current]")?.removeAttribute("aria-current");a.setAttribute("aria-current","true");nav.scrollTo({left:a.offsetLeft-60})}),{rootMargin:"-90px 0px -75% 0px"});
-nav.querySelectorAll("a").forEach(a=>io.observe(document.querySelector(a.hash)));
+// 화면 위쪽 30% 선에 걸린 구역의 탭을 켠다. 맨 아래에서는 마지막 탭
+const nav=document.querySelector("nav.scroll"),tabs=[...nav.querySelectorAll("a")].map(a=>[a,document.querySelector(a.hash)]);let cur;
+const spy=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-2,t=end?tabs.at(-1)[0]:tabs.findLast(x=>x[1].getBoundingClientRect().top<=innerHeight*.3)?.[0];if(t===cur)return;cur?.removeAttribute("aria-current");cur=t;t?.setAttribute("aria-current","true");nav.scrollTo({left:t?t.offsetLeft-60:0})};
+addEventListener("scroll",spy,{passive:true});addEventListener("resize",spy);spy();
 DAYS.forEach((d,i)=>{const r=d.route.map(k=>ZH[k]);document.getElementById("r"+(i+1)).href="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(r[0])+"&destination="+encodeURIComponent(r[r.length-1])+"&waypoints="+encodeURIComponent(r.slice(1,-1).join("|"))});
 
 const NIGHT=[
