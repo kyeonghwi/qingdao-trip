@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>청도 2박 3일 여행 일정</title>
-<meta name="claude:search" content="패키지 여행 일정을 한눈에 정리한 모바일용 여행 안내 페이지. 일차별 동선, 실제 좌표로 그린 위치 지도, 식사와 호텔, 선택관광별 추천·패스 판정, 저녁 자유시간 계획, 준비물 체크리스트를 담았다. 여행 일정표, 트립 플래너, 여행 가이드북과 비슷하다.">
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
@@ -28,7 +28,7 @@ a{color:inherit}
 .facts b{display:block;font-size:13px;opacity:.75;font-weight:500}
 .facts span{font-size:16px;font-weight:700}
 .facts .zh{color:inherit;display:block;font-size:22px;line-height:1.35;margin:6px 0 4px;font-weight:700}.facts a{font-weight:700}
-nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:8px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:8px max(5vw,16px,calc((100vw - 1100px)/2));background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 nav a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:8px 16px;border-radius:10px;background:var(--card);min-height:44px;display:flex;align-items:center}
 .toggles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .toggles button{font:inherit;font-weight:500;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
@@ -49,7 +49,7 @@ ol.steps i{position:absolute;left:0;top:2px;width:22px;height:22px;border-radius
 ol.steps li.s-opt i{background:var(--bg);border:2px dashed var(--c);color:var(--c);line-height:18px}
 ol.steps li.s-fly i{background:var(--ink);color:var(--bg)}
 .st{font-weight:700}
-.tag{display:inline-block;font-size:13px;font-weight:500;padding:1px 8px;border-radius:6px;background:var(--card);color:var(--mute);margin-left:4px;vertical-align:1px}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:1px 8px;border-radius:6px;background:var(--card);color:var(--mute);margin-right:4px;vertical-align:1px}
 .ds{font-size:15px;color:var(--mute)}
 .mlink{font-size:15px;font-weight:700;color:var(--d2);text-decoration:none;white-space:nowrap}
 .box{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px}
@@ -83,6 +83,8 @@ table.taxi td:first-child{white-space:normal}
 table.taxi td a{color:var(--d2);font-weight:700;text-decoration:none}
 table.taxi tr.grp td{font-weight:700;padding-top:20px;color:var(--ink);border-bottom:2px solid var(--line)}
 .warn{border-left:4px solid var(--roof)}
+.news ul{margin:0;padding-left:20px;font-size:15px}.news li{margin-top:6px}
+table.cmp.pick tbody th{color:var(--ink)}table.cmp.pick small{display:block;font-size:13px;font-weight:400;color:var(--mute)}
 ul.chk{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 ul.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:44px}
 ul.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--d2)}
@@ -131,22 +133,27 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <div><b>인천공항 집결</b><span>1터미널 03:55까지 (출발 3시간 전)</span></div>
 <div><b>호텔 (2박 같은 곳) · 택시 기사에게 이 칸을 보여주세요</b><span>더블트리 바이 힐튼 지모</span><span class="zh" lang="zh">青岛即墨希尔顿逸林酒店<br>青岛市即墨区盛兴路79号</span><a href="tel:+8653288508888">호텔 전화 +86 532-8850-8888</a></div>
 <div><b>현지에서 낼 돈 (필수)</b><span>가이드·기사 경비 $40/인</span></div>
-<div><b>선택관광 결론</b><span>노산 양구 추천(맑으면), 나머지는 고민 또는 패스</span></div>
+<div><b>선택관광 결론</b><span>노산 양구만 추천(케이블카가 운행하면), 나머지는 고민 또는 패스</span></div>
 </div>
-<div class="wx" aria-label="날씨 예보 (12월 21일 발표)"><div><b>25일 금</b>눈 뒤 흐림<br>1° / -5° · 바람 셈</div><div><b>26일 토</b>맑음<br>-1° / -5°</div><div><b>27일 일</b>맑음<br>4° / -2°</div></div>
-<p class="sub" style="font-size:13px;margin:8px 0 0">중국 기상대 12월 21일 예보. 지모는 시내보다 조금 더 춥습니다. 24일에 다시 확인하세요.</p>
+<div class="wx" role="group" aria-label="날씨 예보 (12월 22일 발표)"><div><b>25일 금</b>진눈깨비 뒤 눈, 강풍<br>시내 1° / -5°<br>지모 0° / -7°</div><div><b>26일 토</b>흐렸다 맑음<br>시내 -2° / -5°<br>지모 -3° / -10°</div><div><b>27일 일</b>맑음<br>시내 4° / -3°<br>지모 3° / -8°</div></div>
+<p class="sub" style="font-size:13px;margin:8px 0 0">중국 기상대 12월 22일 08시 예보. 호텔이 있는 지모는 밤에 시내보다 훨씬 춥습니다. 24일에 <a href="https://www.weather.com.cn/weather/101120204.shtml">지모 예보</a>를 다시 확인하세요.</p>
 </div></header>
 
 <nav class="scroll" aria-label="섹션">
-<a href="#map">지도</a><a href="#contact">연락처</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤 계획</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#tips">현지 팁</a><a href="#check">준비물</a>
+<a href="#contact">연락처</a><a href="#check">준비물</a><a href="#map">지도</a><a href="#day1">1일차</a><a href="#day2">2일차</a><a href="#day3">3일차</a><a href="#options">선택관광</a><a href="#evening">밤 계획</a><a href="#shop">사진·쇼핑</a><a href="#money">비용</a><a href="#tips">현지 팁</a>
 </nav>
 
 <section class="band" id="map"><div class="wrap">
+<div class="box warn news" style="margin-bottom:32px"><h3>12월 22일에 다시 확인해 바뀐 것</h3><ul>
+<li><b>입국신고서를 지금 쓸 수 있습니다.</b> 도착 72시간 전부터라는 안내가 많습니다. <a href="#check">준비물</a>에 링크가 있습니다.</li>
+<li><b>산해간 야경거리는 추천에서 뺐습니다.</b> 10월부터 휴업했고, 12월 20일 재개장 예고는 있지만 실제로 열었는지 확인되지 않습니다. <a href="#evening">밤 계획</a></li>
+<li><b>노산은 거봉도 다시 열렸습니다.</b> 12월 20일 기준 양구·거봉 케이블카가 모두 운행합니다. 26일은 바람이 불어 멈출 수 있습니다. <a href="#options">선택관광</a></li>
+</ul></div>
 <h2>시내는 남쪽 바닷가, 호텔은 북쪽 지모</h2>
 <p class="ds">호텔은 시내에서 북쪽으로 약 40km(차로 40분) 떨어진 지모구에 있습니다. 날짜를 누르면 그날 도로 경로가 보이고, 점선은 선택관광(노산)입니다.</p>
 <div class="toggles" id="tg">
 <button data-d="0" aria-pressed="true">전체</button>
-<button data-d="1" aria-pressed="false" style="color:var(--d1)">1일차</button>
+<button data-d="1" aria-pressed="false" style="color:var(--roofT)">1일차</button>
 <button data-d="2" aria-pressed="false" style="color:var(--d2)">2일차</button>
 <button data-d="3" aria-pressed="false" style="color:var(--d3)">3일차</button>
 </div>
@@ -162,43 +169,32 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <p class="ds">가격 대비 볼거리와 겨울 날씨로 판단했습니다. 카드의 "자세히"를 누르면 모두투어 설명과 인터넷 확인 내용이 나옵니다.</p>
 <div class="legend"><span><span class="v ok">추천</span> 하는 게 좋음</span><span><span class="v hm">고민</span> 취향·날씨 따라</span><span><span class="v no">패스</span> 안 함</span></div>
 <div class="optgrid" id="optlist"></div>
-<details class="fold"><summary>헷갈리는 선택관광 비교</summary>
-<h3 class="h3s">노산 양구 vs 노산 거봉</h3>
+<details class="fold"><summary>노산 양구와 거봉은 무엇이 다른가</summary>
 <p class="ds">둘 다 같은 노산(崂山) 안의 다른 구역이고, 가격($100)과 시간(3시간)이 같습니다. 양구는 바다와 바위산을 같이 보는 코스, 거봉은 최고봉 쪽 산 풍경 코스입니다.</p>
 <div class="scroll"><table class="cmp"><thead><tr><th></th><th>양구 (仰口)</th><th>거봉 (巨峰)</th></tr></thead><tbody>
 <tr><th>위치</th><td>노산 북동쪽 바닷가</td><td>노산 한가운데, 최고봉(약 1,133m) 쪽</td></tr>
 <tr><th>보는 것</th><td>바다를 끼고 솟은 바위 봉우리, 도교 사원</td><td>정상부에서 내려다보는 산 풍경</td></tr>
 <tr><th>안 하면</th><td>신선마을에서 자유시간</td><td>양구 해수욕장에서 자유시간</td></tr>
-<tr><th>지금 상태</th><td>운영 중 (폐쇄 공지 없음)</td><td><b>12월 13일부터 입장 중단</b> (길 결빙·케이블카 점검, 재개일 미정)</td></tr>
-<tr><th>판단</th><td><span class="v ok">추천</span> 26일 맑음 예보</td><td><span class="v no">패스</span> 열려도 겨울엔 양구가 덜 추움</td></tr>
+<tr><th>지금 상태</th><td>케이블카 정상 운행 (12월 20일 공지)</td><td>12월 13일에 결빙으로 닫았다가 다시 열림. 케이블카 정상 운행 (12월 20일 공지)</td></tr>
+<tr><th>판단</th><td><span class="v ok">추천</span> 바다까지 보임</td><td><span class="v no">패스</span> 더 높아서 춥고 눈길이 미끄러움</td></tr>
 </tbody></table></div>
-<h3 class="h3s">동모 반도원 불야성 vs 명월·산해간 불야성</h3>
-<p class="ds">서로 다른 곳입니다. 둘 다 조명·퍼레이드·먹거리가 있는 야경 테마거리라 성격이 비슷해서, 하룻밤에 하나만 고르면 됩니다.</p>
-<div class="scroll"><table class="cmp"><thead><tr><th></th><th>동모 반도원 (선택관광)</th><th>명월·산해간 (밤에 갈 곳)</th></tr></thead><tbody>
-<tr><th>가는 방법</th><td>가이드와 단체 이동, $35</td><td>우리끼리 택시</td></tr>
-<tr><th>호텔에서</th><td>22km, 택시 약 21분</td><td>33.8km, 택시 약 32분 (편도 약 70위안)</td></tr>
-<tr><th>주제</th><td>『서유기』: 손오공 퍼레이드, 전통 공연</td><td>『산해경』 신화: 18~21시에 퍼레이드·공연</td></tr>
-<tr><th>정보</th><td>2026년 8월 개장 예정 보도뿐, 후기·입장료 못 찾음</td><td>후기 많음. 2026년 5월부터 유료(약 60위안)라는 블로그 있음</td></tr>
-<tr><th>비용 (1인)</th><td>$35 (약 250위안)</td><td>택시 왕복 약 140위안을 인원수로 나눔 + 입장료 약 60위안(확인 필요)</td></tr>
-</tbody></table></div>
-<p class="small">가이드가 동모 반도원을 제안하면 "문을 열었는지", "$35에 입장료가 포함되는지"를 묻고 정하세요. 편하게 가려면 동모, 검증된 곳을 원하면 명월·산해간입니다.</p>
 </details>
 <details class="fold"><summary id="optnosum">패스한 선택관광 보기</summary><div class="optgrid" id="optno"></div></details>
 <p class="small" style="margin-top:12px">선택관광은 현지에서 가이드에게 신청하고 달러 현금으로 냅니다. 안 하는 사람은 각 카드의 "안 하면" 장소에서 기다립니다. 일정표에 날짜가 적힌 것은 1일차 맥주박물관(휴관), 2일차 마사지·노산 양구풍경구뿐이고, 나머지는 가이드가 현장에서 제안할 수 있는 목록입니다.</p>
-<details class="small"><summary>계산 기준</summary><p>2026-12-21 검색 기준입니다. 가격은 성인·아동 같고, 원화는 상품 페이지 환율($1 = 1,349.9원), 위안화는 1위안 ≈ 190원으로 계산했습니다. 현지 가격은 바뀔 수 있습니다.</p></details>
+<details class="small"><summary>계산 기준</summary><p>2026-12-22 검색 기준입니다. 가격은 성인·아동 같고, 원화는 상품 페이지 환율($1 = 1,349.9원), 위안화는 1위안 ≈ 190원으로 계산했습니다. 현지 가격은 바뀔 수 있습니다.</p></details>
 </div></section>
 
 <section class="band" id="evening"><div class="wrap">
-<h2>밤에 갈 곳: 두 밤에 하나씩 고르기</h2>
-<p class="ds">자유 시간이 있는 밤은 25일(금)과 26일(토) 두 번입니다. 아래 다섯 곳 중에서 밤마다 하나씩 고르세요. 호텔이 시내에서 40km 떨어져 있어서, 멀리 가는 곳(산해간·잔교·시내)은 한 밤만 고르는 것을 추천합니다. 26일은 노산까지 다녀와서 더 피곤하고 저녁에 맥주가 나오니, 멀리 가는 밤은 25일이 낫습니다.</p>
-<div class="cols" style="margin-top:16px"><div class="box">
-<p class="ds"><b>지묵고성 (호텔 근처, 택시 3분·약 10위안):</b> 성안 재신묘·성황묘 먹자골목에서 꼬치와 군것질을 합니다. 금요일 20:00 남문 성벽 조명쇼(15분)는 봄 기준 정보라 겨울에도 하는지 확인이 필요합니다. 돌아오는 길에 허마셴성이나 리췬에서 칭다오 맥주와 간식을 삽니다. 26일 아침에 단체로도 가니, 밤에는 조명쇼와 먹자골목만 봅니다. 가장 가볍게 다녀오는 곳입니다.</p>
-<p class="ds"><b>명월·산해간 불야성 (추천, 택시 약 32분·편도 약 70위안):</b> 『산해경』 신화를 주제로 한 야경 거리입니다. 18~21시에 퍼레이드와 공연이 몰려 있습니다. 예전에는 무료였지만 2026년 5월부터 유료(성인 약 60위안, 10:00~22:00)로 바뀌었다는 블로그가 있어, 가기 전에 디엔핑에서 확인하세요. 25일은 바람이 센 예보라 옷을 두껍게 입으세요.</p>
-<p class="ds"><b>잔교·피차이위엔 (택시 약 40분·편도 약 95위안):</b> 1일차 낮에 차 안에서만 본 잔교를 밤에 걸으며 바다 야경을 보고, 걸어서 15~20분 거리인 피차이위엔(劈柴院) 옛 골목에서 군것질을 합니다. 다섯 곳 중 가장 비쌉니다. 25일은 성탄절이라 중산루 쪽이 붐비니 소지품을 조심하세요.</p>
-<p class="ds"><b>시내 야경: 5·4광장·타이둥 (택시 약 40분·약 85위안):</b> 5·4광장 조명쇼(무료, 겨울 18:30 무렵부터)를 보고, 타이둥 야시장이나 완샹청에서 놀다가 택시로 돌아옵니다. 장거리·밤 할증으로 요금이 더 나올 수 있습니다.</p>
-<p class="ds"><b>쉬기 (호텔 근처 쇼핑몰):</b> 바오룽·완다 쇼핑몰에서 저녁을 먹거나 마사지 가게에 갑니다. 26일은 하루 종일 영하라 쉬는 것도 좋은 선택입니다.</p>
-<p class="small">저녁 식사가 시내에서 끝나는 날에는 가이드에게 이탈해도 되는지 먼저 물으세요. 허락을 받으면 잔교나 시내 야경을 편도 택시비만으로 갈 수 있습니다. 이탈할 때 확인서를 쓰게 할 수 있습니다.</p></div>
-</div>
+<h2>밤에 갈 곳: 25일은 호텔 근처, 26일은 지묵고성</h2>
+<p class="ds">자유 시간이 있는 밤은 이틀입니다. 25일(금)은 눈과 강풍 예보라 호텔 근처 쇼핑몰이 편하고, 26일(토)은 개고 바람도 약해져 지묵고성이 좋습니다. 시내는 호텔에서 40km라, 가고 싶으면 26일 하루만 고르세요.</p>
+<div class="scroll"><table class="cmp pick"><thead><tr><th>갈 곳 · 택시 편도</th><th>알아둘 것</th></tr></thead><tbody>
+<tr><th>쇼핑몰·마트<small>1~4분, 약 10위안</small></th><td>바오룽·완다에서 저녁이나 마사지, 허마셴성·따룬파에서 장보기. 실내라 25일에 좋음</td></tr>
+<tr><th>지묵고성<small>3분, 약 10위안</small></th><td>먹자골목은 21시쯤까지. 금·토·일 20:00 성벽 조명쇼는 겨울에도 하는지 확인 필요</td></tr>
+<tr><th>시내 야경<small>40분, 약 85위안</small></th><td>5·4광장 조명쇼와 타이둥 야시장. 겨울 운영 시간은 가이드에게 확인</td></tr>
+<tr><th>잔교·피차이위엔<small>40분, 약 95위안</small></th><td>바다 야경과 옛 골목 군것질. 바닷바람이 매서움</td></tr>
+<tr><th>산해간<small>32분, 약 70위안</small></th><td><b>열었는지 확인하기 전에는 가지 마세요.</b> 전화 <a href="tel:+864000657776">400-065-7776</a></td></tr>
+</tbody></table></div>
+<p class="small">저녁 식사가 시내에서 끝나는 날에는 가이드에게 이탈해도 되는지 먼저 물으세요. 허락을 받으면 편도 택시비만으로 시내 야경을 볼 수 있습니다. 이탈할 때 확인서를 쓰게 할 수 있습니다.</p>
 <h3 class="h3s" id="nightmap">밤 동선 지도</h3>
 <p class="ds">버튼을 누르면 그날 밤 동선과 구간별 택시비가 나옵니다. 빨간 점은 호텔 근처, 노란 점은 청양, 파란 점은 시내입니다.</p>
 <div class="toggles" id="nmt">
@@ -222,10 +218,10 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <tr class="grp"><td colspan="4">호텔 근처 (밤에 가기 좋음)</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F%20%E5%8D%B3%E5%A2%A8%E5%90%BE%E6%82%A6%E5%B9%BF%E5%9C%BA">허마셴성 (盒马鲜生)</a></td><td>1.7km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%A6%E5%8F%91%20%E5%8D%B3%E5%A2%A8%E5%BA%97">따룬파 즉묵점 (大润发)</a></td><td>1.3km</td><td>2분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%AE%9D%E9%BE%99%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA">바오룽 시티플라자 (宝龙城市广场)</a></td><td>1.3km</td><td>1분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E7%BE%A4%E9%9B%86%E5%9B%A2%E5%8D%B3%E5%A2%A8%E5%95%86%E5%8E%A6">리췬 즉묵상하 (利群)</a></td><td>2.2km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%8F%A4%E5%9F%8E">지묵고성 (재신묘·성황묘 먹자골목)</a></td><td>2.6km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E5%AE%B6%E4%BD%B3%E6%BA%90%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83">자쟈위엔 (家佳源)</a></td><td>2.8km</td><td>3분</td><td>10위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA">즉묵 완다광장 (万达广场)</a></td><td>4.3km</td><td>4분</td><td>15위안</td></tr>
 <tr class="grp"><td colspan="4">일정에 있는 곳</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E9%98%B3%E4%B8%96%E7%BA%AA%E5%85%AC%E5%9B%AD">세기공원 (청양)</a></td><td>15.5km</td><td>16분</td><td>35위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%BA%94%E5%9B%9B%E5%B9%BF%E5%9C%BA">5·4광장</a></td><td>40.9km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%A5%A5%E5%B8%86%E4%B8%AD%E5%BF%83">올림픽요트경기장</a></td><td>41.8km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%B0%8F%E9%BA%A6%E5%B2%9B%E5%85%AC%E5%9B%AD">밀섬공원 (麦岛)</a></td><td>41.3km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86">맥주박물관·덩저우루 맥주거리</a></td><td>40.7km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%B3%E5%A2%A8%E8%B7%AF%E5%B0%8F%E5%95%86%E5%93%81%E5%B8%82%E5%9C%BA">찌모루 시장</a></td><td>43.9km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%A4%A7%E9%B2%8D%E5%B2%9B%E6%96%87%E5%8C%96%E4%BC%91%E9%97%B2%E8%A1%97%E5%8C%BA">대복도</a></td><td>44.5km</td><td>38분</td><td>95위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82%20%E6%B5%99%E6%B1%9F%E8%B7%AF">천주교당</a></td><td>44.8km</td><td>39분</td><td>95위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3">팔대관</a></td><td>44.6km</td><td>40분</td><td>95위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5">잔교</a></td><td>45.5km</td><td>40분</td><td>95위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E8%83%B6%E4%B8%9C%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA">청도 자오둥 국제공항</a></td><td>40.3km</td><td>44분</td><td>85위안</td></tr>
 <tr class="grp"><td colspan="4">선택관광 장소</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E8%9F%A0%E6%A1%83%E5%9B%AD%20%E5%9F%8E%E9%98%B3%20%E4%B8%9C%E6%AF%9B">동모 반도원 불야성</a></td><td>22km</td><td>21분</td><td>50위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%B4%82%E5%B1%B1%E4%BB%B0%E5%8F%A3%E6%99%AF%E5%8C%BA">노산 양구풍경구</a></td><td>35km</td><td>31분</td><td>75위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E6%B5%B7%E5%A4%A9%E4%B8%AD%E5%BF%83%E5%9F%8E%E5%B8%82%E8%A7%82%E5%85%89%E5%8E%85">해천뷰 전망대 (해천중심)</a></td><td>42.7km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E8%91%A1%E8%90%84%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86">와인박물관</a></td><td>41.6km</td><td>36분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%B4%82%E5%B1%B1%E5%B7%A8%E5%B3%B0%E6%99%AF%E5%8C%BA">노산 거봉풍경구</a></td><td>48.5km</td><td>61분</td><td>100위안</td></tr>
-<tr class="grp"><td colspan="4">일정에 없는 시내·청양 명소</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%9C%88%E5%B1%B1%E6%B5%B7%E9%97%B4%E4%B8%8D%E5%A4%9C%E5%9F%8E">명월·산해간 불야성</a></td><td>33.8km</td><td>32분</td><td>70위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8F%B0%E4%B8%9C%E6%AD%A5%E8%A1%8C%E8%A1%97">타이둥 보행거리·허싱루 야시장</a></td><td>39.7km</td><td>34분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%B8%87%E8%B1%A1%E5%9F%8E">완샹청 (万象城, 5·4광장 옆)</a></td><td>40.7km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%BA%91%E9%9C%84%E8%B7%AF%E7%BE%8E%E9%A3%9F%E8%A1%97">윈샤오루 먹자거리 (云霄路)</a></td><td>40.2km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E7%87%95%E5%84%BF%E5%B2%9B%E5%85%AC%E5%9B%AD">옌얼다오 (燕儿岛) 해안길</a></td><td>42km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8A%88%E6%9F%B4%E9%99%A2">피차이위엔 (劈柴院)</a></td><td>44.7km</td><td>39분</td><td>95위안</td></tr>
+<tr class="grp"><td colspan="4">일정에 없는 시내·청양 명소</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E5%A5%87%E5%B9%BB%E5%B1%B1%E6%B5%B7%E9%97%B4">산해간 야경거리 (奇幻山海间)</a></td><td>33.8km</td><td>32분</td><td>70위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8F%B0%E4%B8%9C%E6%AD%A5%E8%A1%8C%E8%A1%97">타이둥 보행거리·허싱루 야시장</a></td><td>39.7km</td><td>34분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%B8%87%E8%B1%A1%E5%9F%8E">완샹청 (万象城, 5·4광장 옆)</a></td><td>40.7km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E4%BA%91%E9%9C%84%E8%B7%AF%E7%BE%8E%E9%A3%9F%E8%A1%97">윈샤오루 먹자거리 (云霄路)</a></td><td>40.2km</td><td>35분</td><td>85위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E7%87%95%E5%84%BF%E5%B2%9B%E5%85%AC%E5%9B%AD">옌얼다오 (燕儿岛) 해안길</a></td><td>42km</td><td>37분</td><td>90위안</td></tr><tr><td><a href="https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%9B%E5%8A%88%E6%9F%B4%E9%99%A2">피차이위엔 (劈柴院)</a></td><td>44.7km</td><td>39분</td><td>95위안</td></tr>
 </tbody></table></div></details>
 <div class="box" style="margin-top:16px"><h3>밤 외출 요령</h3>
-<p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소는 맨 위 호텔 칸에 중국어 큰 글씨로 있으니 캡처해 두세요(青岛市即墨区盛兴路79号). 이번 주 예보로는 밤 기온이 -5도 안팎이고 25일은 바람이 셉니다. 택시는 장거리·밤에 할증이 붙을 수 있으니 디디 앱의 예상 요금을 보고 타세요. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
+<p class="ds">택시는 디디(DiDi) 앱이나 알리페이 안의 디디를 쓰고, 결제는 알리페이·위챗페이에 한국 카드를 연결해 두면 편합니다. 호텔 주소는 맨 위 호텔 칸에 중국어 큰 글씨로 있으니 캡처해 두세요(青岛市即墨区盛兴路79号). 지모의 밤 기온은 25일 -7도, 26일 -10도 예보입니다. 택시는 장거리·밤에 할증이 붙을 수 있으니 디디 앱의 예상 요금을 보고 타세요. 영업 시간은 대부분 2023~2026년 현지 자료 기준이라, 가기 전에 디엔핑(大众点评)이나 고덕지도(高德地图)에서 한 번 더 확인하세요.</p></div>
 <p class="small" style="margin-top:8px">지도: © OpenStreetMap 기여자. 거리와 시간은 OSRM 도로 경로로, 막히지 않을 때 기준입니다(출퇴근 시간에는 20~30분 더). 택시비는 기본 10위안(3km) + 1km당 2위안, 1위안 ≈ 190원으로 어림했습니다. 천고정쇼 공연장은 위치를 정확히 찾지 못해 표에서 뺐습니다.</p>
 </div></section>
 
@@ -235,10 +231,12 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <h2>사진 명소, 현지 먹거리, 사 올 것</h2>
 <p class="ds">2025~2026년 네이버 블로그 후기 약 290개, 중국 커뮤니티(스마즈더마이·더우반·다중뎬핑 등)와 현지 기사, 일본·대만 블로그, 트립닷컴 외국인 후기를 모아 정리했습니다. 가격은 후기에 적힌 값이라 조금 다를 수 있습니다.</p>
 <h3 class="h3s">사 올 것</h3>
-<p class="ds">호텔 근처 허마셴성(盒马鲜生)·따룬파(大润发)·리췬(利群) 마트에서 대부분 살 수 있습니다. 싸게 많이 사려면 따룬파, 자체 브랜드 간식과 즉석 해산물 요리는 허마셴성이 좋습니다. 병과 캔은 깨지지 않게 싸서 부치는 짐에 넣으세요. 청도·즉묵 특산을 먼저, 한국인이 많이 사는 마트템을 다음에 놓았습니다.</p>
+<p class="ds">호텔 근처 허마셴성(盒马鲜生)·따룬파(大润发)·리췬(利群) 마트에서 대부분 살 수 있습니다. 싸게 많이 사려면 따룬파, 자체 브랜드 간식과 즉석 해산물 요리는 허마셴성이 좋습니다. 병과 캔은 깨지지 않게 싸서 부치는 짐에 넣으세요.</p>
+<h4 class="h3s">청도·즉묵 특산</h4>
 <div class="pgrid" id="buylist"></div>
+<details class="fold"><summary id="martsum">한국인이 많이 사는 마트템</summary><div class="pgrid" id="martlist"></div></details>
 <details class="fold"><summary>가져올 수 없으니 현지에서 먹을 것 (10개)</summary><p class="ds">고기와 생과일은 한국에 못 가져오지만 현지에서는 마음껏 먹어도 됩니다. 남은 것은 3일차 공항 가기 전에 다 먹거나 버리세요.</p><div class="pgrid" id="eatlist"></div></details>
-<details class="fold"><summary>겨울에 뜨는 사진 명소 (일정에 없는 곳, 7곳)</summary><div class="optgrid" id="photolist"></div></details>
+<details class="fold"><summary>겨울 사진 명소 5곳</summary><div class="optgrid" id="photolist"></div></details>
 <div class="box warn" style="margin-top:16px"><h3>한국에 가져오면 안 되는 것</h3>
 <p class="ds">고기가 들어간 가공품(소시지, 햄, 육포 등)은 반입 금지이고, 신고하지 않으면 과태료가 최대 1,000만 원입니다. 중국 노선은 집중 검사 대상입니다. 청도 대표 특산인 <b>류팅 족발(流亭猪蹄)</b>과 <b>돼지비계 튀김(脂渣)</b>도 돼지고기라 현지에서 먹기만 하세요. 훠궈 소스와 고추기름, 라면은 성분표에 牛油(소기름)·猪油(돼지기름)·牛肉(소고기)·肉(고기)가 있으면 사지 마세요. 생과일도 금지입니다. 헷갈리면 입국할 때 검역대에 신고하면 과태료가 없습니다.</p>
 <p class="ds">술은 1인당 합계 2L, $400 이하까지 면세입니다. 맥주 500ml 캔 4개면 2L입니다. 전체 면세 한도는 1인 $800입니다.</p>
@@ -267,7 +265,7 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <div class="box"><h3>전기</h3><p class="ds">220V라 충전기는 그대로 씁니다. 다만 콘센트가 11자 3핀(I형)만 있는 곳이 있어 <b>멀티 어댑터</b>를 챙기세요. 드라이기는 호텔 것을 쓰는 게 낫습니다.</p></div>
 <div class="box"><h3>물·화장실·식당</h3><p class="ds">수돗물은 마시지 말고 생수를 삽니다. 공중화장실은 휴지가 없는 곳이 많아 <b>휴지·물티슈</b>를 들고 다니세요. 식당에서는 찬물 대신 뜨거운 물이나 차가 나옵니다. 고수가 싫으면 주문할 때 말하세요(아래 표).</p></div>
 <div class="box"><h3>공항·짐</h3><p class="ds"><b>라이터·성냥은 중국 출발편에서 압수</b>되니 두고 오세요. 액체는 기내에 100ml까지라 술·소스·치약은 부치는 짐에 넣습니다. 수하물 허용량은 예약 확인서로 확인하세요(산동항공 국제선은 위탁 20~23kg, 기내 5kg이라는 비공식 자료가 있습니다). 3일차에는 짐을 하루 종일 버스에 둡니다.</p></div>
-<div class="box"><h3>한국 입국</h3><p class="ds">면세 한도($800, 술 2L)를 넘거나 신고할 물건이 있으면 '여행자 세관신고' 앱으로 미리 신고하면 빠릅니다. 건강상태질문서(Q-CODE)는 2026년 4분기 기준 중국 중점검역 지역이 광둥·광시뿐이라, 청도에서 오면 열·기침 같은 증상이 있을 때만 냅니다. 고기 가공품 반입 금지는 <a href="#shop">쇼핑</a> 아래 상자를 보세요.</p></div>
+<div class="box"><h3>한국 입국</h3><p class="ds">면세 한도($800, 술 2L)를 넘거나 신고할 물건이 있으면 '여행자 세관신고' 앱으로 미리 신고하면 빠릅니다. 건강상태질문서(Q-CODE)는 2026년 4분기 기준 중국 중점검역 지역(광둥·장쑤·톈진 등 10곳)에 산둥성이 없어, 청도에만 있다 오면 열·기침 같은 증상이 있을 때만 냅니다. 고기 가공품 반입 금지는 <a href="#shop">쇼핑</a> 아래 상자를 보세요.</p></div>
 <div class="box"><h3>성탄절 (25일)</h3><p class="ds">중국은 성탄절이 공휴일이 아니라 관공서·가게는 평소대로 엽니다. 다만 시내 쇼핑가와 천주교당은 사진 찍으러 온 사람으로 붐빕니다. 소지품을 조심하세요.</p></div>
 </div>
 <details class="fold"><summary>쓸 만한 중국어 한마디</summary><div class="scroll"><table class="cmp"><thead><tr><th>하고 싶은 말</th><th>중국어 (보여주기)</th><th>읽기</th></tr></thead><tbody>
@@ -299,12 +297,12 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}t
 <div class="box"><h3>여행자보험 (한화손해보험)</h3><p class="ds"><a href="tel:+8227288008">(82) 2-728-8008</a> (보험 문의만)</p></div>
 <div class="box"><h3>긴급 상황</h3><p class="ds">중국 경찰 <a href="tel:110">110</a> · 구급차 <a href="tel:120">120</a> · 화재 <a href="tel:119">119</a><br>외교부 영사콜센터 (24시간) <a href="tel:+82232100404">+82-2-3210-0404</a><br><a href="https://overseas.mofa.go.kr/cn-qingdao-ko/index.do">주칭다오 총영사관 누리집</a></p></div>
 </div>
-<footer style="margin-top:20px">출처: 모두투어 상품 CDP101SCSKP076 일정표(2026-12-21 기준). 호텔은 출발 1일 전까지 확정 안내가 오며, 현지 사정으로 순서가 바뀔 수 있습니다. 일정표에 좌표가 없는 장소는 OpenStreetMap에서 위치를 찾아 찍었습니다.</footer>
+<footer style="margin-top:20px">출처: 모두투어 상품 CDP101SCSKP076 일정표(2026-12-21 기준), 현지 정보는 2026-12-22 확인. 호텔은 출발 1일 전까지 확정 안내가 오며, 현지 사정으로 순서가 바뀔 수 있습니다. 일정표에 좌표가 없는 장소는 OpenStreetMap에서 위치를 찾아 찍었습니다.</footer>
 </div></section>
 
 <script>
 {
-const ZH={"hm":"盒马鲜生 即墨吾悦广场","rtm":"大润发 即墨店","air":"青岛胶东国际机场","htl":"青岛即墨希尔顿逸林酒店","jm":"即墨古城","zq":"青岛栈桥","db":"青岛大鲍岛文化休闲街区","ch":"青岛天主教堂 浙江路","beer":"青岛啤酒博物馆","sq":"青岛五四广场","yt":"青岛奥帆中心","bd":"青岛八大关","lao":"崂山仰口景区","yk":"崂山仰口景区","jf":"崂山巨峰景区","sg":"城阳世纪公园","mk":"即墨路小商品市场","md":"青岛小麦岛公园","ht":"青岛海天中心城市观光厅","dm":"青岛蟠桃园 城阳 东毛","wine":"青岛葡萄酒博物馆","bl":"即墨宝龙城市广场","lq":"利群集团即墨商厦","wd":"即墨万达广场","jjy":"即墨家佳源购物中心","shj":"明月山海间不夜城","td":"青岛台东步行街","pcy":"青岛劈柴院","mixc":"青岛万象城","yx":"青岛云霄路美食街","yr":"青岛燕儿岛公园"};
+const ZH={"hm":"盒马鲜生 即墨吾悦广场","rtm":"大润发 即墨店","air":"青岛胶东国际机场","htl":"青岛即墨希尔顿逸林酒店","jm":"即墨古城","zq":"青岛栈桥","db":"青岛大鲍岛文化休闲街区","ch":"青岛天主教堂 浙江路","beer":"青岛啤酒博物馆","sq":"青岛五四广场","yt":"青岛奥帆中心","bd":"青岛八大关","lao":"崂山仰口景区","yk":"崂山仰口景区","jf":"崂山巨峰景区","sg":"城阳世纪公园","mk":"即墨路小商品市场","md":"青岛小麦岛公园","ht":"青岛海天中心城市观光厅","dm":"青岛蟠桃园 城阳 东毛","wine":"青岛葡萄酒博物馆","bl":"即墨宝龙城市广场","lq":"利群集团即墨商厦","wd":"即墨万达广场","jjy":"即墨家佳源购物中心","shj":"奇幻山海间","td":"青岛台东步行街","pcy":"青岛劈柴院","mixc":"青岛万象城","yx":"青岛云霄路美食街","yr":"青岛燕儿岛公园"};
 const gm=k=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ZH[k]);
 const DAYS=[
 {c:"var(--d1)",t:"도착 + 구시가지",d:"12월 25일 (금)",route:["air","zq","db","ch","beer","htl"],
@@ -327,10 +325,10 @@ steps:[
 ["opt","노산 양구풍경구 · 선택 $100","바다와 산을 함께 보는 왕복 케이블카, 약 3시간. 안 하면 신선마을에서 자유시간","lao"],
 ["","호텔 (1일차와 같은 곳)","",null]],
 meals:[["아침","호텔식"],["점심","산동요리",1],["저녁","양꼬치 무제한 + 칭다오맥주 (성인 1인 3병)",1]],
-opts:"마사지 → <span class='v no'>패스</span> · 노산 양구 → <span class='v ok'>추천</span> (거봉 쪽은 12/13부터 입장 중단)"},
+opts:"마사지 → <span class='v no'>패스</span> · 노산 양구 → <span class='v ok'>추천</span> (아침에 케이블카 운행 확인)"},
 {c:"var(--d3)",t:"공원 + 시장, 밤 비행기",d:"12월 27일 (일)",route:["htl","sg","mk","md","air"],
 steps:[
-["","체크아웃 → 세기공원","청양구의 큰 도시공원. 체크아웃 뒤 짐은 하루 종일 버스에 둡니다",null],
+["","체크아웃 → 세기공원","청양구의 큰 도시공원. 체크아웃 뒤 짐은 하루 종일 버스에 둡니다","sg"],
 ["","찌모루 시장","청도 최대 재래시장. 옷·잡화·기념품, 흥정 필수","mk"],
 ["","밀섬공원","바닷가 공원 산책","md"],
 ["","저녁 식사 뒤 공항 이동","현지식 저녁. 출발 2시간 전(19:15쯤)까지 공항 도착",null],
@@ -341,14 +339,14 @@ opts:"찌모루 시장은 기본 일정에 포함 (선택관광 $15로 또 내�
 const OPTS=[
 ["ok","노산 양구풍경구",100,"3시간","신선마을에서 자유시간",
 "바다를 끼고 솟은 노산(1,133m)의 북동쪽 코스. 왕복 케이블카로 올라가 바위 봉우리와 바다 풍경을 봅니다. 도교 사원이 많은 산입니다.",
-"12월~2월 경내 운영은 대략 07:30~16:30~17:00이고, 케이블카는 큰 바람이 불면 멈춥니다. 입장은 15:30까지입니다. 2일차 오전 일정이 많으니 첫날 가이드에게 노산 도착 시간을 물어보세요. 직접 가면 입장료 약 60~90위안에 케이블카 왕복 약 70위안이 더 듭니다. 호텔에서 차로 30분대(35km)지만, 낮에는 단체 일정이라 따로 갈 수 없습니다. 12월 13일 결빙 때 거봉만 닫았고 양구 폐쇄 공지는 없었습니다. 26일(토)은 맑고 바람이 약하다는 예보라 케이블카에 좋습니다. 문의 0532-96616.",
-"이번 여행에서 가장 볼거리가 큰 코스이고, 따로 갈 방법이 없습니다. 26일은 맑음 예보라 추천합니다. 전날 눈이 와서 당일 아침 케이블카 운행을 가이드에게 확인하세요.",
-[["崂山 겨울 운영(본지보)","https://m.qd.bendibao.com/news/68427.shtm"],["崂山 운영 공지(2026.4)","https://finance.sina.com.cn/wm/2026-04-29/doc-inhwcqxn6780112.shtml"]]],
+"12월~2월 경내 운영은 대략 07:30~16:30~17:00이고, 케이블카는 큰 바람이 불면 멈춥니다. 입장은 15:30까지입니다. 2일차 오전 일정이 많으니 첫날 가이드에게 노산 도착 시간을 물어보세요. 직접 가면 입장료 약 60~90위안에 케이블카 왕복 약 70위안이 더 듭니다. 호텔에서 차로 30분대(35km)지만, 낮에는 단체 일정이라 따로 갈 수 없습니다. 12월 20일 공지로는 케이블카가 정상 운행합니다. 26일(토) 노산 예보는 -3도/-7도이고, 낮에 바람이 4~5급으로 불다가 밤에 약해집니다. 문의 0532-96616.",
+"이번 여행에서 가장 볼거리가 큰 코스이고, 따로 갈 방법이 없습니다. 다만 전날 눈이 오고 26일 낮에 바람이 불어 케이블카가 멈출 수 있습니다. 돈을 내기 전에 운행 여부와, 멈추면 환불되는지를 가이드에게 확인하세요.",
+[["崂山 겨울 운영(본지보)","https://m.qd.bendibao.com/news/68427.shtm"],["케이블카 운행 공지(2026.12.20)","https://www.sina.cn/weibo/detail/5378118032297701.html"],["崂山 운영 공지(2026.4)","https://finance.sina.com.cn/wm/2026-04-29/doc-inhwcqxn6780112.shtml"]]],
 ["no","노산 거봉풍경구",100,"3시간","양구 해수욕장 자유시간",
 "노산 최고봉 쪽 코스. 케이블카로 정상부 가까이 올라갑니다.",
-"2026년 12월 13일 정오부터 도로 결빙과 케이블카 점검으로 거봉 구역 입장이 중단됐습니다. 재개 날짜는 공지되지 않았습니다.",
-"현재 갈 수 없을 가능성이 큽니다. 노산을 한다면 양구 쪽으로.",
-[["광명망 보도(2026.12.13)","https://m.gmw.cn/2026-12/13/content_1304594526.htm"]]],
+"12월 13일에 도로 결빙과 케이블카 점검으로 닫았지만, 12월 14일에 노산이 다시 열렸고 12월 20일 공지로는 거봉 케이블카도 정상 운행합니다.",
+"값과 시간이 양구와 같은데 더 높아서 춥고 바다가 멉니다. 노산을 한다면 양구 쪽으로.",
+[["노산 재개방 안내(본지보)","https://m.qd.bendibao.com/xiuxian/103827.shtm"],["케이블카 운행 공지(2026.12.20)","https://www.sina.cn/weibo/detail/5378118032297701.html"]]],
 ["hm","갈매기 유람선 일주",30,"60분","해변 공원 자유시간",
 "올림픽요트경기장 등에서 배를 타고 잔교·소어산·신호산 같은 해안 명소를 바다에서 봅니다.",
 "겨울에도 운항합니다. 2026년 11월~2027년 3월은 '갈매기 시즌'이라 8개 선착장에서 갈매기 항로를 운영하고, 표를 사면 갈매기 먹이를 줍니다. 직접 사면 성인 약 59~85위안(약 1.1~1.6만 원)이고, 출항은 대략 10:00~18:00입니다. 바람이 세면 결항합니다.",
@@ -356,8 +354,8 @@ const OPTS=[
 [["갈매기 시즌 안내(웨이보)","https://weibo.com/2/detail/comos:nkeumtw3555381"]]],
 ["hm","실크로드 천고정쇼 (丝路千古情)",60,"120분","근처 자유시간",
 "모두투어 설명은 시안(西安)의 공연장으로 잘못 적혀 있습니다.",
-"실제로는 2026년 6월 26일 청도 상합시범구(자오저우, 새 공항 근처)에 문을 연 공연 테마파크입니다. 산동 역사와 해상 실크로드를 다룬 약 60분짜리 대형 공연이 핵심입니다. 12월 공연 시간표는 확인하지 못했습니다(낮 공연이 기본이라는 후기). 취날 기준 성인 좌석 138위안, 입장 포함 198위안이고 하루 전까지 예약해야 합니다.",
-"공항 근처라 3일차 공항 가기 전에 넣을 가능성이 높습니다. 그때 시간이 비면 할 만합니다. 겨울 비수기라 공연 횟수가 줄 수 있습니다.",
+"실제로는 2026년 6월 26일 청도 상합시범구(자오저우, 새 공항 근처)에 문을 연 공연 테마파크입니다. 산동 역사와 해상 실크로드를 다룬 약 60분짜리 대형 공연이 핵심입니다. 12월 공연 시간표는 확인하지 못했고, 11월 9일~12월 31일은 10:00~17:00에 연다는 예매 사이트 안내가 있습니다. 취날 기준 성인 좌석 138위안, 입장 포함 198위안이고 하루 전까지 예약해야 합니다.",
+"공항 근처라 3일차 공항 가기 전에 넣을 가능성이 높습니다. 17:00에 닫는다는 안내가 있으니, 공연 시작 시간을 듣고 정하세요.",
 [["개장 보도(소후)","https://www.sohu.com/a/1036680356_467117"],["씨트립","https://gs.ctrip.com/html5/you/sight/jiaozhou1836/155093120.html"]]],
 ["hm","해천뷰 전망대 (81층, 369m)",50,"60분","바닷가 자유시간",
 "청도 해안의 초고층 빌딩 꼭대기 전망대. 바다와 시내를 한눈에 봅니다.",
@@ -371,12 +369,12 @@ const OPTS=[
 [["마사지 가격대 참고(시나)","https://sina.cn/detail/nikmumm0116238"]]],
 ["hm","야경유람선",40,"30분","5·4광장 근처 자유시간",
 "5·4광장 건물 조명쇼를 보고 배를 타고 바다에서 야경을 봅니다.",
-"조명쇼는 무료이고 겨울에는 18:30 무렵부터 켭니다. 끝나는 시간과 회차는 자료마다 다릅니다(19:00·19:30에 15분씩이라는 자료도 있음). 5·4광장 선착장 배는 성인 약 59위안(약 1.1만 원, 예매가)이고 배 안에 난방이 됩니다.",
-"조명쇼는 무료지만 호텔이 40km 떨어져 있어, 밤에 우리끼리 가면 택시 왕복 약 180위안이 듭니다. 2명이면 1인 약 90위안(약 $13)이라 택시가 조금 싸지만, 단체로 가면 버스가 호텔까지 데려다줘서 편합니다. 밤에 시내 야경을 꼭 보고 싶으면 할 만합니다.",
+"조명쇼는 무료이고 지난 연말에는 18:30부터 켰습니다. 5~10월에만 한다는 자료도 있어 이번 주에 하는지는 확인하지 못했습니다. 5·4광장 선착장 배는 성인 약 59위안(약 1.1만 원, 예매가)이고 배 안에 난방이 됩니다.",
+"조명쇼는 무료지만 호텔이 40km 떨어져 있어, 밤에 우리끼리 가면 택시 왕복 약 180위안이 듭니다. 2명이면 1인 약 90위안(약 $13)이라 택시가 조금 싸지만, 단체로 가면 버스가 호텔까지 데려다줘서 편합니다. 조명쇼를 하는 날인지 묻고, 바람이 약하면 할 만합니다.",
 [["조명쇼 시간(본지보)","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],["유람선 예매가(텐센트)","https://view.inews.qq.com/k/20251231A07FMI00"]]],
 ["hm","야시장 투어",15,"60분","근처 마트·쇼핑몰 자유시간",
 "해산물 꼬치, 양꼬치, 만두 같은 길거리 음식과 생맥주, 잡화 쇼핑을 즐기는 밤 시장.",
-"타이둥(台东) 허싱루(和兴路) 야시장은 지하철 2호선 타이둥역 E출구에서 걸어서 3분이고, 입장료가 없습니다. 겨울 영업 시간은 확인하지 못했습니다.",
+"타이둥(台东) 허싱루(和兴路) 야시장은 지하철 2호선 타이둥역 E출구에서 걸어서 3분이고, 입장료가 없습니다. 청도시 안내로는 16:30~22:00에 열지만, 올겨울 영업은 확인하지 못했습니다.",
 "야시장은 무료지만 단체로 가면 교통이 해결됩니다. 야경유람선과 같은 날 묶어서 하면 할 만하고, 따로라면 패스.",
 [["씨트립 허싱루 야시장","https://gs.ctrip.com/html5/you/sight/5/108956.html"]]],
 ["no","서커스",35,"70분","주변 자유시간 또는 호텔 휴식",
@@ -386,9 +384,9 @@ const OPTS=[
 [["산해간 서커스(본지보)","http://qd.bendibao.com/xiuxian/2025523/97767.shtm"]]],
 ["hm","동모 반도원 불야성",35,"60분","주변 자유시간 또는 호텔 휴식",
 "서유기를 주제로 한 야경 테마거리. 손오공 같은 캐릭터 퍼레이드와 전통 공연, 먹거리가 있습니다. 청양구에 있습니다.",
-"2026년 8월 1일 개장 예정 보도는 있지만, 개장 뒤 입장료나 후기는 찾지 못했습니다. 근처 명월·산해간 불야성은 2026년 5월부터 유료(약 60위안)로 바뀌었다는 블로그가 있습니다.",
-"새로 연 곳이라 정보가 적고 입장료도 확인되지 않았습니다. 가이드 설명을 듣고 정하세요. 밤 추천인 명월·산해간 불야성과 성격이 비슷해서 둘 중 하나만 하면 됩니다.",
-[["개장 예정 보도(인민망)","http://sd.people.com.cn/n2/2026/0501/c414425-41569754.html"]]],
+"2026년 8월 1일에 문을 열었고 8월 중순 산동TV가 새 명소로 소개했습니다. 입장료와 겨울 운영 시간은 찾지 못했습니다. 큰 공연은 야외라 추운 날에는 쉴 수 있습니다.",
+"야경거리를 보고 싶으면 지금은 휴업 여부가 불확실한 산해간보다 이쪽이 낫습니다. 야외라 추우니, 오늘 여는지와 $35에 입장료·공연이 들어 있는지를 가이드에게 묻고 정하세요.",
+[["개장 보도(신망)","https://www.qdxin.cn/qingdao/2026/389910.html"],["산동TV 소개(2026.8)","https://sdxw.iqilu.com/share/YS0yMS0xNzM1MTQwOA.html"]]],
 ["no","찌모루시장",15,"40분","피차이위엔 골목 자유시간",
 "청도 구시가지의 큰 재래시장. 옷, 가방, 시계, 진주, 기념품을 흥정해서 삽니다.",
 "후기는 대부분 2014~2020년 것으로, 물건이 많고 관광지보다 싸다는 평이 많습니다.",
@@ -405,18 +403,19 @@ const OPTS=[
 "갈 수 없습니다. 대체 코스를 가이드에게 확인하세요.",
 [["휴관 공지(제몐)","https://www.jiemian.com/article/15337250.html"]]]
 ];
+// 체크 상태를 순번으로 저장하므로, 지울 항목은 null로 두고 새 항목은 끝에 붙인다
 const CHK=[
-"중국 온라인 입국신고서 작성 (2025.12.6부터 의무). 대표 1명이 최대 10명까지 함께 작성 가능. QR은 72시간만 유효하니 출발 1~2일 전에 작성: s.nia.gov.cn/ArrivalCardFillingPhone/ · 도착 도시 qingdao, 주소 DoubleTree by Hilton Qingdao-Jimo",
+"중국 온라인 입국신고서 작성 (2025.11.20부터 시행). 도착 72시간 전부터라는 안내가 많으니 22일 아침 이후 24일까지 작성. 무료이고, 못 하면 청도 공항에서도 쓸 수 있음: s.nia.gov.cn/ArrivalCardFillingPhone/ · 도착 도시 qingdao, 주소 DoubleTree by Hilton Qingdao-Jimo",
 "여권 유효기간 6개월 이상 남았는지 확인 (한국 여권 무비자 최대 30일, 2028.12.31까지 연장 발표)",
 "인천공항 1터미널 03:55까지 도착할 교통 (새벽이라 택시·자가용·공항 근처 숙박 중 미리 정하기)",
 "귀국 23:35 도착 후 집에 갈 교통 정하기",
 "모두투어에 맥주박물관(휴관) 대신 1일차에 무엇을 하는지 문의",
 "달러 소액권 준비: 필수 경비 $40 + 선택관광분",
 "알리페이 또는 위챗페이에 한국 카드 연결, 디디(DiDi) 설치",
-"데이터 로밍 또는 홍콩 기반 eSIM (중국 현지 유심은 구글·카카오톡이 막힘)", "보조배터리는 3C 인증 표시가 있는 것만, 기내 반입만 가능(기내 사용 금지)", "위안화 현금 조금 (알리페이 외국 카드는 200위안 넘는 결제에 약 3% 수수료)",
-"패딩·장갑·목도리·핫팩 (예보: 25일 눈·바람 1/-5도, 26일 하루 종일 영하 -1/-5도, 27일 4/-2도. 24일에 예보 다시 확인)",
-"호텔 중국어 주소 캡처: 即墨希尔顿逸林酒店",
-"앱 설치: 알리페이, 고덕지도(AMap), 파파고, 디엔핑",
+"데이터 로밍 또는 홍콩 기반 eSIM (중국 현지 유심은 구글·카카오톡이 막힘)", "보조배터리는 부치는 짐 말고 들고 타고, 기내에서는 쓰지 않기. 중국발 국제선에 1인 2개 제한과 3C 인증 표시를 요구하는 규정이 준비 중이라, 3C 표시가 있는 것으로 2개까지만", "위안화 현금 조금 (알리페이 외국 카드는 200위안 넘는 결제에 약 3% 수수료)",
+"패딩·장갑·목도리·핫팩 (지모 예보: 25일 눈·강풍 0/-7도, 26일 -3/-10도, 27일 3/-8도), 눈길에 미끄럽지 않은 신발",
+null,
+"앱 설치: 고덕지도(AMap), 파파고, 디엔핑",
 "멀티 어댑터, 휴지·물티슈, 상비약(감기약·소화제·진통제)",
 "예약 확인서에서 수하물 허용량 확인 (술·소스를 사 올 거면 무게 계산)",
 "여권 사진면을 휴대폰에 저장",
@@ -433,21 +432,21 @@ document.getElementById("optlist").innerHTML=OS.filter(o=>o[0]!=="no").map(ocard
 const ONO=OS.filter(o=>o[0]==="no");document.getElementById("optno").innerHTML=ONO.map(ocard).join("");document.getElementById("optnosum").textContent="패스한 선택관광 "+ONO.length+"개 보기";
 let saved={};try{saved=JSON.parse(localStorage.getItem("qd-chk")||"{}")}catch(e){}
 const ul=document.getElementById("chk");
-ul.innerHTML=CHK.map((c,i)=>'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c).replace(/s\.nia\.gov\.cn\/\S+\//,u=>'<a href="https://'+u+'">'+u+'</a>')+'</span></label></li>').join("");
+ul.innerHTML=CHK.map((c,i)=>c&&'<li><label><input type="checkbox" id="c'+i+'"'+(saved[i]?" checked":"")+'><span>'+esc(c).replace(/s\.nia\.gov\.cn\/\S+\//,u=>'<a href="https://'+u+'">'+u+'</a>')+'</span></label></li>').join("");
 ul.addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("qd-chk",JSON.stringify(saved))}catch(x){}});
 DAYS.forEach((d,i)=>{const r=d.route.map(k=>ZH[k]);document.getElementById("r"+(i+1)).href="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(r[0])+"&destination="+encodeURIComponent(r[r.length-1])+"&waypoints="+encodeURIComponent(r.slice(1,-1).join("|"))});
 
 const NIGHT=[
-["호텔 근처","지묵고성 + 먹자골목","jm","1,400년 된 성곽 마을. 24시간 무료로 들어갈 수 있습니다. 성안 재신묘·성황묘 먹자골목에 해산물, 꼬치, 군고구마 같은 군것질이 모여 있습니다(먹자골목은 대략 21:00까지). 금·토·일 20:00 남문 성벽 조명쇼(15분)는 2026년 봄 기준 정보라 겨울에도 하는지는 확인하지 못했습니다.","https://news.qq.com/rain/a/20260501A070QZ00"],
+["호텔 근처","지묵고성 + 먹자골목","jm","1,400년 된 성곽 마을. 24시간 무료로 들어갈 수 있습니다. 성안 재신묘·성황묘 먹자골목에 해산물, 꼬치, 군고구마 같은 군것질이 모여 있습니다(먹자골목은 대략 21:00까지). 금·토·일 20:00 남문 성벽 조명쇼(15분)는 2026년 봄 기준 정보입니다. 2026년 1월 1~3일에도 했지만 이번 주에 하는지는 확인하지 못했습니다.","https://news.qq.com/rain/a/20260501A070QZ00"],
 ["호텔 근처","바오룽 시티플라자 (宝龙城市广场)","bl","호텔에서 1.3km라 걸어서도 갈 수 있는 즉묵 중심 쇼핑몰입니다. 식당가가 있고, 밤 늦게까지 여는 '18시간 생활권'으로 개편하고 있습니다.","https://m.winshang.com/news713311.html"],
 ["호텔 근처","허마셴성 (盒马鲜生)","hm","알리바바의 신선식품 마트로, 호텔 북쪽 우웨광장(吾悦广场) 안에 있습니다. 호텔에서 약 1.7km(걸어서 20분 안팎, 택시 약 10위안). 수조의 해산물을 고르면 매장에서 바로 요리해 줘서 저녁·야식으로도 좋고, 허마 자체 브랜드 과자·간식이 기념품으로 인기입니다. 청도 다른 지점은 09:30~22:00 영업이라 비슷할 것으로 보입니다.",""],
 ["호텔 근처","따룬파 즉묵점 (大润发)","rtm","중국 대형 할인마트 체인으로, 과자·라면·소스류 기념품을 가장 싸게 사기 좋은 곳입니다. 호텔 남서쪽 약 1.3km, 진화북가(振华北街)와 뎬쯔산1로(店子山一路) 근처, 중의원(中医医院) 남쪽입니다. 영업 08:00~22:00(몇 년 전 자료). 택시 기사에게 '大润发 即墨店'을 보여 주세요.","https://m.map.360.cn/m/search/detail/pid=c5db4998c58dac35"],
 ["호텔 근처","리췬 즉묵상하 (利群)","lq","청도 지역 유통 체인 리췬의 즉묵 매장입니다. 칭다오 맥주, 과자, 차 같은 기념품을 마트 가격에 삽니다.",""],
 ["호텔 근처","자쟈위엔 (家佳源) · 완다광장","jjy","즉묵의 대형 쇼핑몰 두 곳입니다(택시 3~4분). 식당과 마트가 있어 비 오거나 추운 밤에 실내에서 보내기 좋습니다.",""],
 ["호텔 근처","치싱제(七星街) 야시장","","즉묵 시내 먹자거리 안쪽의 야시장으로, 노점이 100개쯤 있고 구운 족발이 유명하다는 현지 보도가 있습니다. 정확한 위치는 확인하지 못했으니 택시 기사에게 七星街夜市라고 보여 주세요.","https://news.qq.com/rain/a/20240106A069JJ00"],
-["청양 (중간)","명월·산해간 불야성","shj","『산해경』 신화를 주제로 한 야경 거리입니다. 예전에는 무료(평일 14:00~22:00, 주말 23:00까지)였지만, 2026년 5월부터 성인 약 60위안 유료로 바뀌었다는 블로그가 있습니다. 확인되지 않았으니 디엔핑에서 보고 가세요. 18~21시가 퍼레이드와 조명이 가장 좋습니다.","http://qd.bendibao.com/xiuxian/2023811/89319.shtm"],
-["시내","타이둥 보행거리 + 허싱루 야시장","td","청도 대표 번화가와 2016년에 생긴 먹자골목입니다. 리췬·완다 같은 대형 쇼핑몰이 가운데 있습니다. 야시장 겨울 영업 시간은 확인하지 못했습니다.","https://gs.ctrip.com/html5/you/sight/5/108956.html"],
-["시내","5·4광장 조명쇼 + 완샹청","mixc","바닷가 고층 건물 조명쇼를 무료로 봅니다(겨울 18:30 무렵부터, 끝나는 시간은 자료마다 다름). 바로 옆 완샹청(万象城)은 큰 쇼핑몰이라 추위를 피하기 좋습니다.","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],
+["청양 (중간)","산해간 야경거리 (奇幻山海间)","shj","『산해경』 신화를 주제로 한 야경거리로, 2026년 5월에 이름을 바꾸고 60위안 유료가 됐습니다. 9월 말부터 시설 정비로 휴업했습니다. 12월 20일에 다시 연다는 예고가 있었지만, 12월 22일에도 씨트립에는 '휴업, 재개일 미정'으로 나옵니다. 가려면 400-065-7776으로 먼저 확인하세요.","https://gs.ctrip.com/html5/you/sight/qingdao5/140206489.html"],
+["시내","타이둥 보행거리 + 허싱루 야시장","td","청도 대표 번화가와 2016년에 생긴 먹자골목입니다. 리췬·완다 같은 대형 쇼핑몰이 가운데 있습니다. 야시장은 청도시 안내로 16:30~22:00이지만 올겨울 영업은 확인하지 못했습니다.","https://gs.ctrip.com/html5/you/sight/5/108956.html"],
+["시내","5·4광장 조명쇼 + 완샹청","mixc","바닷가 고층 건물 조명쇼를 무료로 봅니다(지난 연말에는 18:30부터. 5~10월에만 한다는 자료도 있으니 가이드에게 확인). 바로 옆 완샹청(万象城)은 큰 쇼핑몰이라 추위를 피하기 좋습니다.","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],
 ["시내","윈샤오루 먹자거리 (云霄路)","yx","5·4광장 북쪽의 해산물 식당 골목입니다. 조명쇼를 본 뒤 저녁이나 야식을 먹기 좋습니다.",""],
 ["시내","잔교 · 피차이위엔 야경","pcy","1일차에는 차 안에서만 본 잔교를 밤에 걸으며 소청도 쪽 야경을 봅니다. 근처 피차이위엔(劈柴院)은 중산루의 옛 골목 먹자거리로 하루 종일 열려 있습니다.","https://zhuanlan.zhihu.com/p/20032068181"],
 ["시내","옌얼다오 해안길 (燕儿岛)","yr","해안 산책로에 밤이면 가로등이 켜지는 조용한 산책 코스입니다. 5·4광장에서 가깝습니다. 바람이 세니 따뜻하게 입으세요.","https://zhuanlan.zhihu.com/p/20032068181"]
@@ -461,9 +460,7 @@ const PHOTO=[
 ["샤오위산 공원 전망대 (小鱼山)","입장료 약 5위안. 빨간 지붕 구시가지와 바다, 잔교를 한눈에 보는 언덕입니다. 신호산보다 사람이 적다는 후기가 많습니다. 일몰 때 추천.","https://kr.trip.com/moments/destination-qingdao-5/"],
 ["대학로 붉은 벽 (大学路)","구시가지의 붉은 담장 골목으로 가장 많이 올라오는 사진 명소입니다. 오전 8시 전에 가야 줄이 짧다는 후기가 있습니다.","https://kr.trip.com/moments/destination-qingdao-5/"],
 ["샤오마이다오 일몰 (小麦岛)","최근 샤오홍슈에서 유행한 일몰 명소로, 오후 4시부터 해 질 때까지가 좋습니다. 3일차 '밀섬공원'이 이곳일 가능성이 높으니 시간이 맞으면 사진을 꼭 찍으세요.","http://sd.news.cn/20260401/f6d76450558d4d9c9435dc0a5b7948a8/c.html"],
-["5·4광장 조명쇼","가장 유명한 야경입니다. 겨울 시작 시간은 18:30 또는 18:40으로 자료마다 다르고, 끝나는 시간도 20:00~21:00으로 다르니 19:00 전에 도착하세요.","http://qd.bendibao.com/xiuxian/202284/80681.shtm"],
-["해상 대관람차 (极地海洋世界)","라오산구 바닷가의 대관람차로, 사람이 적고 해 질 녘 사진이 잘 나온다는 샤오홍슈 후기가 있습니다.","https://m.thepaper.cn/newsDetail_forward_32383038"],
-["명월·산해간 불야성 겨울 등불","『산해경』 테마 거리의 겨울 등불축제가 지난겨울(2025~26) '가장 핫한 곳'으로 소개됐습니다. 올해 운영은 확인하지 못했습니다. 밤 추천 코스입니다.","https://news.qq.com/rain/a/20260114A04Q8A00"]
+["5·4광장 조명쇼","가장 유명한 야경입니다. 지난 연말에는 18:30에 시작했습니다. 이번 주에 하는지 가이드에게 확인하고 19:00 전에 도착하세요.","http://qd.bendibao.com/xiuxian/202284/80681.shtm"]
 ];
 const card=(tag,nm,ds,src)=>'<div class="opt" style="--vc:var(--d2)">'+(tag?'<div class="meta" style="margin:0 0 2px">'+esc(tag)+'</div>':'')+'<div class="nm">'+esc(nm)+'</div><div class="sec" style="border:0;padding-top:4px;margin-top:2px">'+esc(ds)+'</div>'+(src?'<span class="src"><a href="'+esc(src)+'">출처</a></span>':'')+'</div>';
 document.getElementById("photolist").innerHTML=PHOTO.map(p=>card("",p[0],p[1],p[2])).join("");
@@ -473,8 +470,10 @@ const IMGS={"cola":{"f":"img/cola.jpg","c":"Monaroboy5431 · CC BY-SA 4.0","p":"
 const BUY=[["청도·즉묵 특산","칭다오 원장맥주 1L","青岛啤酒 原浆","yuanjiang","살균·여과를 덜 한 생맥주로, 블로그 후기에서 가장 많이 사 오는 품목입니다. 따룬파 약 60위안, 맥주박물관 68위안, 공항 면세 약 100위안. 유통기한이 7일이고 냉장 보관이라 26일 밤에 사세요. 1L 두 병이면 술 면세 2L가 찹니다. 한국에 없는 칭다오 백맥주(青岛白啤) 캔도 있습니다. 1일차 중산로의 칭다오 맥주 매장에는 한정판 캔·잔·병따개 같은 굿즈가 있습니다.","https://m.blog.naver.com/happy_haya/224523276092","네이버 블로그"],["청도·즉묵 특산","칭다오 맥주 땅콩","青岛啤酒 啤酒豆","beerbean","칭다오 맥주 캔 모양 통에 든 땅콩입니다. 빨강은 마라맛, 노랑은 꿀맛이고 개별 포장이라 나눠 주기 좋습니다. 따룬파 10봉 29위안으로 맥주박물관과 값이 같아서, 박물관이 휴관이어도 마트에서 삽니다.","https://m.blog.naver.com/bnhs/224521830991","네이버 블로그"],["청도·즉묵 특산","즉묵 노주","即墨老酒","jimo","호텔이 있는 즉묵 동네의 전통 황주(쌀·누룩으로 빚은 술)로, 만드는 방법이 산동성 무형문화유산입니다. 꿀·구기자를 넣은 순한 '清爽型'도 있습니다. 술 면세 2L에 포함됩니다. 작은 병 선물 세트(国潮便携小酒礼盒)를 고르면 면세 한도가 덜 찹니다.","https://m.thepaper.cn/baijiahao_16591134","펑파이 신문"],["청도·즉묵 특산","즉묵 마편","即墨麻片","mapian","종이처럼 얇은 깨 과자로, 즉묵 노포 馥郁斋에서 200년 가까이 만든 즉묵 특산입니다. 2일차 지묵고성 안 노포 가게에서 찾아보세요. 가격 정보는 못 찾았습니다.","https://www.maigoo.com/top/433823.html","마이구(중국 순위 사이트)"],["청도·즉묵 특산","포타오 고량이 (수수엿 사탕)","佛桃牌 高粱饴","gaoliang","쫀득한 수수엿 사탕으로, 2026년에 산동 노포 브랜드(老字号)로 지정됐습니다. 딸기·산사·녹두 맛과 모둠 봉지가 있습니다. 1일차 대복도 근처 즉묵로(即墨路) 노포 거리에 매장이 있습니다.","https://www.news.cn/local/20260830/5272924291dc4de182a63964bf82af31/c.html","신화망"],["청도·즉묵 특산","라오산 녹차","崂山绿茶","tea","청도 대표 차로, 캔이나 선물 상자가 많아 어른 선물로 좋습니다. 가공한 찻잎은 보통 괜찮지만, 애매하면 입국 때 신고하세요.","https://news.qq.com/rain/a/20260427A03X0K00","텐센트 뉴스"],["청도·즉묵 특산","라오산 콜라","崂山可乐","cola","청도 로컬 콜라입니다. 빨간 병에 'Laoshan'이라고 적혀 있습니다.","https://z.mafengwo.cn/pandian/1439874-1.html","마펑워(여행 커뮤니티)"],["청도·즉묵 특산","백화사초수","白花蛇草水","snake","맛이 독특하기로 유명한 라오산 음료로, 병당 약 4위안짜리 '재미 선물'입니다.","https://z.mafengwo.cn/pandian/1439874-1.html","마펑워(여행 커뮤니티)"],["청도·즉묵 특산","칭스 칼슘 우유 비스킷","青食 钙奶饼干","biscuit","청도 사람들의 추억 과자로, 우유 맛이 진하고 싸서 나눠 주기 좋습니다. 같은 칭스(青食) 칸의 파인애플콩(菠萝豆)도 청도 사람들이 꼽는 추억 과자입니다.","https://news.qq.com/rain/a/20260427A03X0K00","텐센트 뉴스"],["청도·즉묵 특산","금구 해미 (말린 새우)","金钩海米","haimi","햇볕에 말린 작은 새우로, 청도 사자구(沙子口) 것이 유명합니다. 50g 약 25위안. 국·볶음·만두에 넣습니다. 관광지 가게보다 리췬(利群) 같은 마트에서 사라는 현지 안내가 있습니다. 건어물이라 입국 때 신고하세요.","https://m.sohu.com/a/1015115387_120435520","소후"],["청도·즉묵 특산","구운 쥐치포·오징어채","烤鱼片 / 碳烤鱿鱼丝 / 烤虾干","fishsnack","중국 커뮤니티와 영어권 여행 후기에서 '청도에서 사 갈 것'으로 가장 자주 나옵니다. 쥐치포 한 봉지 20~60위안이고, 구운 새우(烤虾干)도 많이 삽니다. 관광지와 선물 상자는 비싸니 마트 건어물 코너나 타이둥·중산로의 시식 가게에서 사라는 조언이 많습니다. 건어물이라 입국 때 신고하세요.","https://k.sina.com.cn/article_7857141524_1d452771401901r0a2.html","시나(중국 포털)"],["청도·즉묵 특산","삼치 장 (빠위장)","鲅鱼酱","bayu","청도 사람들이 밥·국수·찐빵에 얹어 먹는 삼치 양념 장입니다. 러시아 여행 블로거는 선물로 줬더니 중국 친구들이 한 병을 바로 비웠다고 썼습니다. 동네 마트와 타이둥·중산로 해산물 가게에서 팝니다. 유리병이라 부치는 짐에 넣으세요.","https://www.trip.com/moments/theme/destination-qingdao-5-souvenirs-1005652/","트립닷컴 여행자 후기"],["청도·즉묵 특산","맥주 과자 (피지우쑤)","啤酒酥","pjs","칭다오 맥주로 반죽한 바삭한 과자로, 맥주 향이 은은하고 개별 포장입니다. 일본 여행 블로거는 공항에서 기대 없이 샀는데 맛있었다고 썼습니다. 타이둥 특산품 가게와 공항에서 팝니다.","https://aigensha.com/archives/13987","일본 여행 블로그"],["한국인이 많이 사는 마트템","카만 에그롤","KAMAN 咔啰卡曼 蛋卷","kaman","짭짤한 달걀노른자(咸蛋黄)·치즈·코코넛 맛 에그롤로, 블로그에서 '계속 생각난다'는 평이 많습니다. 따룬파 10개입 15.8위안. 잘 부서지니 기내 가방에 넣으세요.","https://m.blog.naver.com/happy_haya/224523276092","네이버 블로그"],["한국인이 많이 사는 마트템","세 마리 다람쥐 마카다미아","三只松鼠 夏威夷果","macad","100g 11.8위안으로 한국의 절반쯤입니다. 한국인이 몇 봉지씩 사 가서 품절이 잦습니다. 와사비맛도 추천합니다.","https://m.blog.naver.com/357daydream/224297114140","네이버 블로그"],["한국인이 많이 사는 마트템","루이싱 커피액","瑞幸 咖啡液","luckin","중국 1위 커피 체인의 농축 커피로, 물이나 우유에 타 마십니다. 따룬파 9개입 32.9위안. 코코넛(生椰)은 호불호가 있고 아메리카노 평이 더 좋습니다. 낱개로 먼저 맛보라는 후기가 있습니다. 액체라 부치는 짐에 넣으세요.","https://m.blog.naver.com/bnhs/224521830991","네이버 블로그"],["한국인이 많이 사는 마트템","허마 대추 누가 간식","盒马 奶芙腰果枣","naifu","씨를 뺀 대추에 누가·캐슈넛을 채운 허마 자체 상품입니다. 11개입 19.8위안. 달지 않아 어른 선물로 좋고 '더 살걸' 하는 후기가 있습니다. 호텔 앞 즉묵 허마(지하 1층)에서 삽니다.","https://m.blog.naver.com/smupe0214/224476216630","네이버 블로그"],["한국인이 많이 사는 마트템","허마 생맥주 28","盒马 全麦精酿 28天","hmbeer","허마 자체 맥주로 유통기한이 28일이라 원장맥주보다 오래갑니다. 13.9~19.9위안. 구아바·복숭아 맛과 무알콜 맥주도 있습니다. 술 면세 2L에 포함됩니다.","https://m.blog.naver.com/90note/224477146329","네이버 블로그"],["한국인이 많이 사는 마트템","장샤오바이 과일술","江小白 果立方","jxb","168ml 작은 병의 과일맛 술(15~23도)입니다. 복숭아·유자·백포도 맛이 있고, 한국에 없는 키위맛도 있습니다. 따룬파 15~19위안. '그냥 과일 소주 맛'이라는 평도 있습니다.","https://m.blog.naver.com/dkdksk44/224504483861","네이버 블로그"],["한국인이 많이 사는 마트템","간위안 마늘 완두콩","甘源 蒜香青豌豆","ganyuan","맵지 않고 마늘 향만 나는 맥주 안주입니다. 따룬파 7개입 5.9위안. 같은 회사의 게알맛 해바라기씨(蟹黄味瓜子仁)도 인기입니다.","https://m.blog.naver.com/chr1504/224493554225","네이버 블로그"],["한국인이 많이 사는 마트템","페이조이 중국 한정맛","格力高 百醇 红酒巧克力味","pejoy","속을 채운 초콜릿 스틱(Pejoy)의 중국판입니다. 대만·일본 블로거가 레드와인 초콜릿맛을 '10상자라도 사 오고 싶다'고 했고, 자스민차(茉莉花茶)·장미 라즈베리 맛도 재구매 대상으로 꼽았습니다. 계화 우롱맛은 비추천. 편의점과 따룬파에 있습니다.","https://note.com/harukatze132/n/nb19459016d5e","일본 블로그(note)"],["한국인이 많이 사는 마트템","오레오 중국 한정 맛","奥利奥","oreo","블로그 평이 좋은 맛은 복숭아+청포도, 라즈베리+블루베리(사진), 백도 우롱차입니다. 청포도만 든 것은 별로라는 평이 있습니다. 한 통 약 8위안, 20개 묶음 19.9위안.","https://m.blog.naver.com/357daydream/224297114140","네이버 블로그"],["한국인이 많이 사는 마트템","레이즈 토마토맛","乐事 番茄味","lays","오이맛(黄瓜味)은 호불호가 크고, 토마토맛이 무난하다는 후기가 많습니다. 큰 봉지 7.9위안. 원통형이 캐리어에서 덜 부서집니다. 사진은 중국판 원통형 레이즈입니다.","https://m.blog.naver.com/357daydream/224297114140","네이버 블로그"],["한국인이 많이 사는 마트템","달리 차향 치약","好来 茶倍健 牙膏","darlie","흑인치약 브랜드가 好来(Darlie)로 이름을 바꿨습니다. 백도 우롱(복숭아 차향) 13.9위안이 인기이고 녹차·자스민 향도 있습니다. 100ml가 넘으면 부치는 짐에 넣으세요.","https://m.blog.naver.com/tocm1120/224503910054","네이버 블로그"],["한국인이 많이 사는 마트템","차지 티백","霸王茶姬 原叶茶包","chagee","중국 인기 밀크티 체인의 찻잎 티백으로, 포장이 예뻐 선물용으로 삽니다. 대표 메뉴 백아절현(伯牙绝弦)이 무난합니다. 공항은 비싸니 매장에서 사세요. 지묵고성 안에 매장이 있다는 후기가 있습니다.","https://m.blog.naver.com/wjddls8425/224481945609","네이버 블로그"]];
 const EAT=[["고기 (반입 금지)","류팅 족발","流亭猪蹄","","150년 넘은 청도 명물 족발로 산동성 무형문화유산입니다. 차갑게 먹는 냉채 스타일이고 짭짤하고 쫄깃합니다. 정품 브랜드는 '周钦公流亭猪蹄'라는 안내가 있습니다.","https://caijing.iqilu.com/cjzx/2026/0626/5924646.shtml","제로망(齐鲁网)"],["고기 (반입 금지)","돼지비계 튀김","脂渣","","돼지비계를 바삭하게 졸여 튀긴 청도 리춘(李村) 명물입니다. 마트 계산대 근처에서 진공 포장이나 무게로 파는 곳이 있습니다.","https://m.dzplus.dzng.com/share/general/1/DZHN925300DCIQYKYLDT","대중일보"],["고기 (반입 금지)","오리목","鸭脖","duck","쥐에웨이(绝味), 저우헤이야(周黑鸭) 같은 체인 가게가 어디에나 있습니다. 사진은 쥐에웨이 가게입니다. 맵고 짭짤한 맥주 안주.","",""],["청도 요리","하이창라오판 (개불 비빔밥)","海肠捞饭","","개불을 볶아 밥에 비벼 먹는 청도 대표 요리입니다. 호텔이 있는 즉묵의 '即墨老公社'가 자주 추천되고, 밥때는 줄을 섭니다. 1인 약 80~120위안.","https://cj.sina.com.cn/articles/view/7879922979/1d5ae152306801s868","시나 뉴스"],["청도 요리","매운 조개볶음","辣炒蛤蜊","clam","청도 사람들이 맥주와 꼭 같이 먹는 요리입니다. 해산물 식당 어디에나 있습니다.","https://cj.sina.com.cn/articles/view/7879922979/1d5ae152306801s868","시나 뉴스"],["청도 요리","삼치 물만두","鲅鱼水饺","dumpling","교동 지역의 일상 음식입니다. 촨거(船歌)와 솽허위안(双合园)이 자주 추천됩니다.","https://cj.sina.com.cn/articles/view/7879922979/1d5ae152306801s868","시나 뉴스"],["청도 요리","구운 오징어","烤鱿鱼","squid","오징어를 잘라 고추 양념을 발라 굽는 길거리 음식입니다. 야시장에서 쉽게 봅니다.","https://m.tuniu.com/g3623964/around-restaurant/","투뉴(여행사)"],["과일 (반입 금지)","옌타이 사과","烟台苹果","apple","산동 옌타이 사과는 겨울이 제철입니다. 부사 말고도 여러 품종이 있고, 늦게 따는 '눈 사과(雪苹果)'도 있습니다.","https://subsites.chinadaily.com.cn/shandong/2025-12/09/c_1146534.htm","차이나데일리"],["과일 (반입 금지)","겨울 딸기 · 체리","草莓 / 车厘子","strawberry","청도 핑두(平度) 첫물 딸기가 초겨울에 나옵니다(비쌀 때 근당 약 80위안). 칠레산 체리는 겨울 인기 과일이고 올해 값이 20%쯤 내렸다는 현지 보도가 있습니다.","https://epaper.guanhai.com.cn/conpaper/qdwb/resfile/2025-11-12/A07/A07.pdf","관해신문(청도 지역지)"],["마트 간식 (반입 어려움)","나이피즈 요거트","奶皮子酸奶","yog","위에 꾸덕한 우유막(카이막 같은 맛)이 덮인 요거트로, 2026년 겨울 블로그에서 '요즘 유행'이라는 말이 많습니다. 따룬파 약 6위안. 냉장 유제품이라 호텔에서 드세요. 푸딩 같은 식감이라 호불호가 있습니다.","https://m.blog.naver.com/jallive0/224523338655","네이버 블로그"]];
 const bd=q=>"https://image.baidu.com/search/index?tn=baiduimage&word="+encodeURIComponent(q.split(" / ")[0]);
-const pcard=b=>{const im=b[3]&&IMGS[b[3]];return '<div class="pc">'+(im?'<img src="'+im.f+'" alt="'+esc(b[1])+'" loading="lazy">':'<div class="noimg"><span>'+esc(b[2].split(" / ")[0])+'</span><small>아래 사진 검색을 누르세요</small></div>')+'<div class="pb"><div class="meta" style="margin:0">'+esc(b[0])+'</div><div class="nm">'+esc(b[1])+'</div><div class="zh">'+esc(b[2])+'</div><div class="sec" style="border:0;padding-top:2px;margin-top:2px">'+esc(b[4])+'</div><div class="pl"><a class="btn" href="'+bd(b[2])+'">사진 검색 ↗</a>'+(b[5]?'<a href="'+esc(b[5])+'">참고: '+esc(b[6])+'</a>':'')+'</div></div></div>'};
-document.getElementById("buylist").innerHTML=BUY.map(pcard).join("");
+const pcard=b=>{const im=b[3]&&IMGS[b[3]];return '<div class="pc">'+(im?'<img src="'+im.f+'" alt="'+esc(b[1])+'" loading="lazy">':'<div class="noimg"><span>'+esc(b[2].split(" / ")[0])+'</span><small>아래 사진 검색을 누르세요</small></div>')+'<div class="pb">'+(BUY.includes(b)?'':'<div class="meta" style="margin:0">'+esc(b[0])+'</div>')+'<div class="nm">'+esc(b[1])+'</div><div class="zh">'+esc(b[2])+'</div><div class="sec" style="border:0;padding-top:2px;margin-top:2px">'+esc(b[4])+'</div><div class="pl"><a class="btn" href="'+bd(b[2])+'">사진 검색 ↗</a>'+(b[5]?'<a href="'+esc(b[5])+'">참고: '+esc(b[6])+'</a>':'')+'</div></div></div>'};
+const MART=BUY.filter(b=>b[0]!=="청도·즉묵 특산");
+document.getElementById("buylist").innerHTML=BUY.filter(b=>!MART.includes(b)).map(pcard).join("");
+document.getElementById("martlist").innerHTML=MART.map(pcard).join("");document.getElementById("martsum").textContent="한국인이 많이 사는 마트템 ("+MART.length+"개)";
 document.getElementById("eatlist").innerHTML=EAT.map(pcard).join("");
 document.getElementById("credits").innerHTML="사진 출처: "+Object.values(IMGS).map(i=>'<a href="'+esc(i.p)+'">'+esc(i.c)+'</a>').join(" · ");
 
@@ -496,21 +495,21 @@ lines.opt=L.polyline(OG.opt,{color:dc[2],weight:4,opacity:.8,dashArray:"6 8"}).a
 for(const k in OP){const p=OP[k];const c=p.d.length>1?"#14212a":dc[p.d[0]];
 const m=L.circleMarker(p.ll,{radius:k==="htl"?10:7,color:"#fff",weight:2,fillColor:c,fillOpacity:1}).addTo(om);
 m.bindPopup("<b>"+p.n+"</b><br>"+p.d.map(x=>x+"일차").join(", ")+'<br><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.zh)+'" target="_blank" rel="noopener">구글 지도에서 열기 ↗</a>');
-const dir={htl:"left",jm:"right",sg:"left",air:"top",lao:"top"}[k]||"top";m.bindTooltip(p.n,{permanent:["htl","air","jm","sg","lao"].includes(k),direction:dir,className:"lbl",offset:dir==="left"?[-8,0]:dir==="right"?[8,0]:[0,-6]});marks[k]=m}
+const dir={htl:"left",jm:"right",sg:"left",air:"top",lao:"top"}[k]||"top";m.bindTooltip(k==="htl"?"호텔":p.n,{permanent:["htl","air","jm","sg","lao"].includes(k),direction:dir,className:"lbl",offset:dir==="left"?[-8,0]:dir==="right"?[8,0]:[0,-6]});marks[k]=m}
 const allB=L.latLngBounds(Object.values(OP).map(p=>p.ll));
 om.fitBounds(allB,{padding:[24,24]});
 const tg=document.getElementById("tg");
 tg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset.d;
 tg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
 for(const k in lines){const on=d==="0"||k===d||(k==="opt"&&d==="2");lines[k].setStyle({opacity:on?.85:.08})}
-for(const k in marks){const on=d==="0"||OP[k].d.includes(+d);marks[k].setStyle({fillOpacity:on?1:.15,opacity:on?1:.15});if(on&&d!=="0"){marks[k].openTooltip()}}
-om.fitBounds(d==="0"?allB:L.latLngBounds(lines[d].getLatLngs()),{padding:[24,24]})});
+for(const k in marks){const on=d==="0"||OP[k].d.includes(+d);marks[k].setStyle({fillOpacity:on?1:.15,opacity:on?1:.15});if(on&&d!=="0")marks[k].openTooltip();else if(!marks[k].getTooltip().options.permanent)marks[k].closeTooltip()}
+om.fitBounds(d==="0"?allB:L.latLngBounds(lines[d].getLatLngs()),{padding:[24,24],animate:false})});
 }else{document.getElementById("omap").innerHTML="<p class='ds' style='padding:16px'>지도를 불러오지 못했습니다.</p>"}
 }
 
 {
-const S={"rtm":{"n":"따룬파 (大润发)","a":"near","ll":[36.3871,120.4313],"zh":"大润发 即墨店","tx":[1.3,2,10]},"hm":{"n":"허마셴성 (盒马鲜生)","a":"near","ll":[36.399,120.4433],"zh":"盒马鲜生 即墨吾悦广场","tx":[1.7,3,10]},"htl":{"n":"호텔 (더블트리 지모)","a":"h","ll":[36.3902,120.439],"zh":"青岛即墨希尔顿逸林酒店","tx":null},"jm":{"n":"지묵고성 (재신묘·성황묘 먹자골목)","a":"near","ll":[36.3889,120.4641],"zh":"即墨古城","tx":[2.6,3,10]},"bl":{"n":"바오룽 시티플라자 (宝龙城市广场)","a":"near","ll":[36.3912,120.4523],"zh":"即墨宝龙城市广场","tx":[1.3,1,10]},"lq":{"n":"리췬 즉묵상하 (利群)","a":"near","ll":[36.3992,120.4454],"zh":"利群集团即墨商厦","tx":[2.2,3,10]},"jjy":{"n":"자쟈위엔 (家佳源)","a":"near","ll":[36.3984,120.4167],"zh":"即墨家佳源购物中心","tx":[2.8,3,10]},"wd":{"n":"즉묵 완다광장 (万达广场)","a":"near","ll":[36.3918,120.3969],"zh":"即墨万达广场","tx":[4.3,4,15]},"shj":{"n":"명월·산해간 불야성","a":"mid","ll":[36.2505,120.1931],"zh":"明月山海间不夜城","tx":[33.8,32,70]},"dm":{"n":"동모 반도원 불야성","a":"mid","ll":[36.3833,120.2399],"zh":"青岛蟠桃园 城阳 东毛","tx":[22,21,50]},"sq":{"n":"5·4광장","a":"city","ll":[36.0645,120.3754],"zh":"青岛五四广场","tx":[40.9,35,85]},"mixc":{"n":"완샹청 (万象城, 5·4광장 옆)","a":"city","ll":[36.0671,120.3724],"zh":"青岛万象城","tx":[40.7,35,85]},"yx":{"n":"윈샤오루 먹자거리 (云霄路)","a":"city","ll":[36.0697,120.3878],"zh":"青岛云霄路美食街","tx":[40.2,35,85]},"yr":{"n":"옌얼다오 (燕儿岛) 해안길","a":"city","ll":[36.0527,120.3924],"zh":"青岛燕儿岛公园","tx":[42,37,90]},"td":{"n":"타이둥 보행거리·허싱루 야시장","a":"city","ll":[36.0858,120.3529],"zh":"青岛台东步行街","tx":[39.7,34,85]},"pcy":{"n":"피차이위엔 (劈柴院)","a":"city","ll":[36.0711,120.3129],"zh":"青岛劈柴院","tx":[44.7,39,95]},"zq":{"n":"잔교","a":"city","ll":[36.0607,120.3146],"zh":"青岛栈桥","tx":[45.5,40,95]}};
-const RT={"n1":{"name":"지묵고성 (호텔 근처)","seq":["htl","jm","lq","htl"],"legs":[{"a":"htl","b":"jm","km":2.6,"min":3,"g":[[36.39022,120.43926],[36.3904,120.43923],[36.39042,120.43945],[36.39125,120.43934],[36.39205,120.44892],[36.392,120.44955],[36.39222,120.4509],[36.39281,120.45808],[36.39265,120.4614],[36.39076,120.46124],[36.39054,120.46428]]},{"a":"jm","b":"lq","km":2.6,"min":3,"g":[[36.39054,120.46428],[36.3909,120.45903],[36.3929,120.45921],[36.394,120.45942],[36.39505,120.45933],[36.39734,120.45936],[36.39719,120.45874],[36.39736,120.45119],[36.39725,120.45059],[36.39744,120.44976],[36.39756,120.44587],[36.39912,120.4461]]},{"a":"lq","b":"htl","km":1.7,"min":2,"g":[[36.39912,120.4461],[36.39756,120.44587],[36.39776,120.43846],[36.39042,120.43945],[36.3904,120.43923],[36.39022,120.43926]]}]},"n2a":{"name":"명월·산해간 불야성","seq":["htl","shj","htl"],"legs":[{"a":"htl","b":"shj","km":33.8,"min":32,"g":[[36.39022,120.43926],[36.39131,120.43933],[36.39039,120.40809],[36.39142,120.37842],[36.38916,120.35976],[36.3824,120.33531],[36.38127,120.30495],[36.37444,120.28147],[36.37049,120.26331],[36.36814,120.25966],[36.36585,120.25913],[36.3616,120.26228],[36.33689,120.26604],[36.33282,120.26394],[36.32637,120.25795],[36.31485,120.25514],[36.30502,120.24738],[36.29552,120.24528],[36.28327,120.23771],[36.27312,120.23591],[36.27108,120.21785],[36.26675,120.2044],[36.261,120.19542],[36.24816,120.19623],[36.2486,120.19253]]},{"a":"shj","b":"htl","km":34.4,"min":33,"g":[[36.2486,120.19253],[36.24899,120.18988],[36.24801,120.19635],[36.26713,120.1942],[36.27498,120.20998],[36.282,120.21524],[36.28395,120.21849],[36.28576,120.2396],[36.28769,120.24127],[36.29552,120.24528],[36.30502,120.24738],[36.31544,120.25544],[36.32637,120.25795],[36.33282,120.26394],[36.33689,120.26604],[36.3616,120.26228],[36.36585,120.25913],[36.36814,120.25966],[36.37049,120.26331],[36.3743,120.28151],[36.38116,120.30496],[36.38227,120.3353],[36.38907,120.35979],[36.39133,120.37845],[36.39029,120.40787],[36.39125,120.43934],[36.39022,120.43926]]}]},"n1c":{"name":"잔교·피차이위엔","seq":["htl","zq","pcy","htl"],"legs":[{"a":"htl","b":"zq","km":45.5,"min":40,"g":[[36.39022,120.43926],[36.3815,120.44609],[36.35149,120.43088],[36.32463,120.42069],[36.29988,120.42554],[36.26519,120.42963],[36.23047,120.43139],[36.19698,120.42757],[36.19425,120.42315],[36.16923,120.42766],[36.13816,120.42082],[36.10892,120.38744],[36.09744,120.37331],[36.07767,120.35805],[36.06225,120.32133],[36.06235,120.31494]]},{"a":"zq","b":"pcy","km":1.6,"min":3,"g":[[36.06235,120.31494],[36.06215,120.31624],[36.06319,120.31645],[36.06367,120.31391],[36.06363,120.31255],[36.06636,120.31256],[36.07065,120.31083],[36.07159,120.31245]]},{"a":"pcy","b":"htl","km":44.7,"min":38,"g":[[36.07159,120.31245],[36.08241,120.38034],[36.10031,120.38039],[36.10362,120.37815],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.14512,120.42559],[36.15427,120.42856],[36.16863,120.428],[36.17827,120.42197],[36.19658,120.42424],[36.19678,120.42911],[36.22931,120.4317],[36.23947,120.4281],[36.25737,120.43023],[36.29783,120.426],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]]}]},"n2b":{"name":"시내 야경: 5·4광장·타이둥","seq":["sq","yx","td","htl"],"legs":[{"a":"sq","b":"yx","km":1.7,"min":3,"g":[[36.06449,120.3754],[36.06551,120.37785],[36.06576,120.37878],[36.0659,120.37995],[36.06537,120.38574],[36.06822,120.3849],[36.06862,120.38655],[36.06844,120.38809],[36.0697,120.38779]]},{"a":"yx","b":"td","km":5,"min":6,"g":[[36.0697,120.38779],[36.07148,120.38726],[36.07109,120.38565],[36.07042,120.38418],[36.07399,120.38301],[36.074,120.37573],[36.07332,120.37242],[36.07351,120.37201],[36.07369,120.37184],[36.07889,120.37116],[36.08399,120.36922],[36.08679,120.36895],[36.08677,120.36556],[36.08586,120.36156],[36.08515,120.35733],[36.08524,120.35629],[36.08549,120.35561],[36.08666,120.35375],[36.08579,120.35291]]},{"a":"td","b":"htl","km":39.5,"min":34,"g":[[36.08579,120.35291],[36.09417,120.35617],[36.0951,120.37144],[36.10459,120.37902],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.15179,120.42811],[36.16877,120.42798],[36.17827,120.42197],[36.19387,120.4233],[36.19658,120.42424],[36.19678,120.42911],[36.206,120.42858],[36.21776,120.43194],[36.23071,120.43154],[36.24045,120.42803],[36.26263,120.42997],[36.27573,120.42666],[36.29994,120.42565],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]]}]}};
+const S={"rtm":{"n":"따룬파 (大润发)","a":"near","ll":[36.3871,120.4313],"zh":"大润发 即墨店","tx":[1.3,2,10]},"hm":{"n":"허마셴성 (盒马鲜生)","a":"near","ll":[36.399,120.4433],"zh":"盒马鲜生 即墨吾悦广场","tx":[1.7,3,10]},"htl":{"n":"호텔 (더블트리 지모)","a":"h","ll":[36.3902,120.439],"zh":"青岛即墨希尔顿逸林酒店","tx":null},"jm":{"n":"지묵고성 (재신묘·성황묘 먹자골목)","a":"near","ll":[36.3889,120.4641],"zh":"即墨古城","tx":[2.6,3,10]},"bl":{"n":"바오룽 시티플라자 (宝龙城市广场)","a":"near","ll":[36.3912,120.4523],"zh":"即墨宝龙城市广场","tx":[1.3,1,10]},"lq":{"n":"리췬 즉묵상하 (利群)","a":"near","ll":[36.3992,120.4454],"zh":"利群集团即墨商厦","tx":[2.2,3,10]},"jjy":{"n":"자쟈위엔 (家佳源)","a":"near","ll":[36.3984,120.4167],"zh":"即墨家佳源购物中心","tx":[2.8,3,10]},"wd":{"n":"즉묵 완다광장 (万达广场)","a":"near","ll":[36.3918,120.3969],"zh":"即墨万达广场","tx":[4.3,4,15]},"shj":{"n":"산해간 야경거리 (奇幻山海间)","a":"mid","ll":[36.2505,120.1931],"zh":"奇幻山海间","tx":[33.8,32,70]},"dm":{"n":"동모 반도원 불야성","a":"mid","ll":[36.3833,120.2399],"zh":"青岛蟠桃园 城阳 东毛","tx":[22,21,50]},"sq":{"n":"5·4광장","a":"city","ll":[36.0645,120.3754],"zh":"青岛五四广场","tx":[40.9,35,85]},"mixc":{"n":"완샹청 (万象城, 5·4광장 옆)","a":"city","ll":[36.0671,120.3724],"zh":"青岛万象城","tx":[40.7,35,85]},"yx":{"n":"윈샤오루 먹자거리 (云霄路)","a":"city","ll":[36.0697,120.3878],"zh":"青岛云霄路美食街","tx":[40.2,35,85]},"yr":{"n":"옌얼다오 (燕儿岛) 해안길","a":"city","ll":[36.0527,120.3924],"zh":"青岛燕儿岛公园","tx":[42,37,90]},"td":{"n":"타이둥 보행거리·허싱루 야시장","a":"city","ll":[36.0858,120.3529],"zh":"青岛台东步行街","tx":[39.7,34,85]},"pcy":{"n":"피차이위엔 (劈柴院)","a":"city","ll":[36.0711,120.3129],"zh":"青岛劈柴院","tx":[44.7,39,95]},"zq":{"n":"잔교","a":"city","ll":[36.0607,120.3146],"zh":"青岛栈桥","tx":[45.5,40,95]}};
+const RT={"n1":{"name":"지묵고성 (호텔 근처)","seq":["htl","jm","lq","htl"],"legs":[{"a":"htl","b":"jm","km":2.6,"min":3,"g":[[36.39022,120.43926],[36.3904,120.43923],[36.39042,120.43945],[36.39125,120.43934],[36.39205,120.44892],[36.392,120.44955],[36.39222,120.4509],[36.39281,120.45808],[36.39265,120.4614],[36.39076,120.46124],[36.39054,120.46428]]},{"a":"jm","b":"lq","km":2.6,"min":3,"g":[[36.39054,120.46428],[36.3909,120.45903],[36.3929,120.45921],[36.394,120.45942],[36.39505,120.45933],[36.39734,120.45936],[36.39719,120.45874],[36.39736,120.45119],[36.39725,120.45059],[36.39744,120.44976],[36.39756,120.44587],[36.39912,120.4461]]},{"a":"lq","b":"htl","km":1.7,"min":2,"g":[[36.39912,120.4461],[36.39756,120.44587],[36.39776,120.43846],[36.39042,120.43945],[36.3904,120.43923],[36.39022,120.43926]]}]},"n2a":{"name":"산해간 야경거리 (奇幻山海间)","seq":["htl","shj","htl"],"legs":[{"a":"htl","b":"shj","km":33.8,"min":32,"g":[[36.39022,120.43926],[36.39131,120.43933],[36.39039,120.40809],[36.39142,120.37842],[36.38916,120.35976],[36.3824,120.33531],[36.38127,120.30495],[36.37444,120.28147],[36.37049,120.26331],[36.36814,120.25966],[36.36585,120.25913],[36.3616,120.26228],[36.33689,120.26604],[36.33282,120.26394],[36.32637,120.25795],[36.31485,120.25514],[36.30502,120.24738],[36.29552,120.24528],[36.28327,120.23771],[36.27312,120.23591],[36.27108,120.21785],[36.26675,120.2044],[36.261,120.19542],[36.24816,120.19623],[36.2486,120.19253]]},{"a":"shj","b":"htl","km":34.4,"min":33,"g":[[36.2486,120.19253],[36.24899,120.18988],[36.24801,120.19635],[36.26713,120.1942],[36.27498,120.20998],[36.282,120.21524],[36.28395,120.21849],[36.28576,120.2396],[36.28769,120.24127],[36.29552,120.24528],[36.30502,120.24738],[36.31544,120.25544],[36.32637,120.25795],[36.33282,120.26394],[36.33689,120.26604],[36.3616,120.26228],[36.36585,120.25913],[36.36814,120.25966],[36.37049,120.26331],[36.3743,120.28151],[36.38116,120.30496],[36.38227,120.3353],[36.38907,120.35979],[36.39133,120.37845],[36.39029,120.40787],[36.39125,120.43934],[36.39022,120.43926]]}]},"n1c":{"name":"잔교·피차이위엔","seq":["htl","zq","pcy","htl"],"legs":[{"a":"htl","b":"zq","km":45.5,"min":40,"g":[[36.39022,120.43926],[36.3815,120.44609],[36.35149,120.43088],[36.32463,120.42069],[36.29988,120.42554],[36.26519,120.42963],[36.23047,120.43139],[36.19698,120.42757],[36.19425,120.42315],[36.16923,120.42766],[36.13816,120.42082],[36.10892,120.38744],[36.09744,120.37331],[36.07767,120.35805],[36.06225,120.32133],[36.06235,120.31494]]},{"a":"zq","b":"pcy","km":1.6,"min":3,"g":[[36.06235,120.31494],[36.06215,120.31624],[36.06319,120.31645],[36.06367,120.31391],[36.06363,120.31255],[36.06636,120.31256],[36.07065,120.31083],[36.07159,120.31245]]},{"a":"pcy","b":"htl","km":44.7,"min":38,"g":[[36.07159,120.31245],[36.08241,120.38034],[36.10031,120.38039],[36.10362,120.37815],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.14512,120.42559],[36.15427,120.42856],[36.16863,120.428],[36.17827,120.42197],[36.19658,120.42424],[36.19678,120.42911],[36.22931,120.4317],[36.23947,120.4281],[36.25737,120.43023],[36.29783,120.426],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]]}]},"n2b":{"name":"시내 야경: 5·4광장·타이둥","seq":["sq","yx","td","htl"],"legs":[{"a":"sq","b":"yx","km":1.7,"min":3,"g":[[36.06449,120.3754],[36.06551,120.37785],[36.06576,120.37878],[36.0659,120.37995],[36.06537,120.38574],[36.06822,120.3849],[36.06862,120.38655],[36.06844,120.38809],[36.0697,120.38779]]},{"a":"yx","b":"td","km":5,"min":6,"g":[[36.0697,120.38779],[36.07148,120.38726],[36.07109,120.38565],[36.07042,120.38418],[36.07399,120.38301],[36.074,120.37573],[36.07332,120.37242],[36.07351,120.37201],[36.07369,120.37184],[36.07889,120.37116],[36.08399,120.36922],[36.08679,120.36895],[36.08677,120.36556],[36.08586,120.36156],[36.08515,120.35733],[36.08524,120.35629],[36.08549,120.35561],[36.08666,120.35375],[36.08579,120.35291]]},{"a":"td","b":"htl","km":39.5,"min":34,"g":[[36.08579,120.35291],[36.09417,120.35617],[36.0951,120.37144],[36.10459,120.37902],[36.10901,120.38824],[36.12561,120.40318],[36.13924,120.42213],[36.15179,120.42811],[36.16877,120.42798],[36.17827,120.42197],[36.19387,120.4233],[36.19658,120.42424],[36.19678,120.42911],[36.206,120.42858],[36.21776,120.43194],[36.23071,120.43154],[36.24045,120.42803],[36.26263,120.42997],[36.27573,120.42666],[36.29994,120.42565],[36.32369,120.41683],[36.32453,120.42083],[36.34017,120.4288],[36.35155,120.4312],[36.36919,120.44274],[36.38157,120.44627],[36.38244,120.43999],[36.39022,120.43926]]}]}};
 const esc2=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gmz=k=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(S[k].zh);
 const col={h:"#14212a",near:"#c8442f",mid:"#c98a1c",city:"#1f86ad"};
@@ -527,21 +526,22 @@ mk.htl.bindTooltip("호텔",{permanent:true,direction:"right",className:"lbl",of
 let layer=null;const info=document.getElementById("nminfo");
 const allB=L.latLngBounds(Object.values(S).map(s=>s.ll));
 const nearB=L.latLngBounds(["htl","jm","bl","lq","jjy","wd","hm","rtm"].map(k=>S[k].ll));
-const label=(ks)=>{for(const k in mk){if(k==="htl")continue;mk[k].unbindTooltip();mk[k].bindTooltip(esc2(S[k].n.replace(/ \(.*\)/,"")),{permanent:ks.includes(k),direction:k==="hm"?"left":k==="lq"?"right":"top",className:"lbl",offset:k==="hm"?[-8,0]:k==="lq"?[8,0]:[0,-6]});if(ks.includes(k))mk[k].openTooltip()}};
+const side=k=>{const d={hm:"left",lq:"right",zq:"left",pcy:"left",sq:"bottom"}[k]||"top";return {direction:d,offset:{left:[-8,0],right:[8,0],bottom:[0,6],top:[0,-6]}[d]}};
+const label=(ks)=>{for(const k in mk){if(k==="htl")continue;mk[k].unbindTooltip();mk[k].bindTooltip(esc2(S[k].n.replace(/ \(.*\)/,"")),{permanent:ks.includes(k),...side(k),className:"lbl"});if(ks.includes(k))mk[k].openTooltip()}};
 const TXT={
-all:"<h3>한눈에 보기</h3><p class='ds'>호텔은 북쪽 지모구에 있고, 시내(파란 점)까지는 40km, 택시 약 40분·85~95위안입니다. 청양의 불야성(노란 점)은 그 중간쯤입니다. 그래서 밤 외출은 호텔 근처(빨간 점)를 기본으로 하고, 멀리는 하루만 나가는 동선을 추천합니다.</p>",
+all:"<h3>한눈에 보기</h3><p class='ds'>호텔은 북쪽 지모구에 있고, 시내(파란 점)까지는 40km, 택시 약 40분·85~95위안입니다. 밤 외출은 호텔 근처(빨간 점)를 기본으로 하고, 멀리는 하루만 나가는 것을 추천합니다.</p>",
 near:"<h3>호텔 근처 (택시 1~4분, 약 10~15위안)</h3><p class='ds'>지묵고성(먹자골목·조명쇼), 바오룽 시티플라자(걸어서도 가능), 허마셴성·리췬·자쟈위엔 마트, 완다광장이 모두 반경 5km 안에 있습니다. 따룬파 즉묵점은 호텔 남서쪽 약 1.3km입니다. 추운 밤에는 쇼핑몰 안에서 저녁·쇼핑을 하고, 마지막에 마트에서 맥주와 간식을 사서 돌아오면 됩니다.</p>"
 };
-const NOTE={n1:"저녁 뒤 출발 → 지묵고성 야경·먹자골목(21시 전 도착 권장, 금 20:00 조명쇼는 겨울 운영 미확인) → 리췬이나 허마셴성에서 맥주·간식 → 호텔. 전체 택시비 약 30위안.",
-n2a:"저녁 뒤 호텔에서 바로 출발 → 산해간 불야성(유료 약 60위안일 수 있음, 18~21시가 퍼레이드·조명 좋음) → 택시로 호텔. 왕복 약 140위안.",
+const NOTE={n1:"저녁 뒤 출발 → 지묵고성 야경·먹자골목(21시 전 도착 권장, 금·토·일 20:00 조명쇼는 겨울 운영 미확인) → 리췬이나 허마셴성에서 맥주·간식 → 호텔. 전체 택시비 약 30위안.",
+n2a:"열었는지 전화(400-065-7776)로 확인한 뒤에만 가세요. 입장료 60위안, 택시 왕복 약 140위안입니다.",
 n1c:"호텔에서 택시로 잔교(약 40분) → 잔교를 걸으며 바다 야경 → 걸어서 피차이위엔 옛 골목 먹자거리(15~20분) → 택시로 호텔. 왕복 약 190위안을 인원수로 나눕니다. 저녁이 시내에서 끝나면 가이드에게 이탈 허락을 받고 바로 갑니다.",
 n2b:"시내에서 저녁이 끝나고 가이드에게 이탈 허락을 받은 경우: 5·4광장 조명쇼(19시 전 도착) → 윈샤오루 해산물 골목(걸어서 약 20분) → 택시로 타이둥 야시장 → 택시로 호텔(약 85위안). 버스가 호텔로 먼저 가면 이 동선은 쓰지 마세요."};
 function show(r){if(layer){map.removeLayer(layer);layer=null}
-if(r==="all"||r==="near"){label(r==="near"?["jm","bl","lq","jjy","wd","hm","rtm"]:["jm","shj","td","sq","zq"]);map.fitBounds(r==="near"?nearB:allB,{padding:[30,30]});info.innerHTML=TXT[r];return}
+if(r==="all"||r==="near"){label(r==="near"?["jm","bl","lq","jjy","wd","hm","rtm"]:["jm","shj","td","sq","zq"]);map.fitBounds(r==="near"?nearB:allB,{padding:[30,30],animate:false});info.innerHTML=TXT[r];return}
 const R=RT[r];layer=L.layerGroup().addTo(map);
 R.legs.forEach((l,i)=>{L.polyline(l.g,{color:rcol[r],weight:6,opacity:.85,dashArray:l.b==="htl"?"8 10":null}).addTo(layer)});
 label(R.seq.filter(k=>k!=="htl"));
-map.fitBounds(L.latLngBounds(R.legs.flatMap(l=>l.g)),{padding:[40,40]});
+map.fitBounds(L.latLngBounds(R.legs.flatMap(l=>l.g)),{padding:[40,40],animate:false});
 info.innerHTML="<h3>"+esc2(R.name)+"</h3><p class='ds'>"+esc2(NOTE[r])+"</p><ol class='legs'>"+R.legs.map(l=>"<li>"+esc2(S[l.a].n)+" → "+esc2(S[l.b].n)+" · "+l.km+"km · 약 "+l.min+"분 · "+(l.km<2.5?"걸어가도 됨":"택시 약 "+fare(l.km)+"위안")+"</li>").join("")+"</ol><p class='small'>점선은 호텔로 돌아오는 길입니다.</p>"}
 const nmt=document.getElementById("nmt");
 nmt.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;nmt.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));show(b.dataset.r)});
