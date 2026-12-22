@@ -1,0 +1,8 @@
+/* 두 테마 공통: 밝은 화면 고정, 상품은 옆으로 넘기는 선반 */
+.leaflet-tile-pane,#evening .leaflet-tile-pane{filter:none}
+.lbl,.leaflet-popup-content{font-family:inherit}
+#buylist,#martlist,#eatlist{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;gap:16px;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 16px;scroll-padding-left:max(5vw,16px)}
+#buylist .pc,#martlist .pc,#eatlist .pc{flex:0 0 min(264px,72vw);display:block;scroll-snap-align:start}
+.pc img,.pc .noimg{float:none;display:block;width:100%;height:auto;max-height:none;aspect-ratio:1;object-fit:contain;margin:0 0 12px}
+.pc .noimg{display:flex}
+@media(min-width:1223px){#buylist,#martlist,#eatlist{margin-inline:0;padding-inline:0;scroll-padding-left:0}}

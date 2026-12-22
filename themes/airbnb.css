@@ -1,0 +1,72 @@
+/* awesome-design-md의 airbnb/DESIGN.md: 흰 바탕, 잉크색 글자, 라우슈 한 색, 사진이 먼저.
+   버튼 바탕은 흰 글자가 읽히도록 #ff385c 대신 문서의 눌림 색 #e00b41을 쓴다 */
+:root{--bg:#fff;--ink:#222;--mute:#6a6a6a;--card:#f7f7f7;--line:#ddd;--sea:#fff;--seaink:#222;--ok:#222;--hm:#6a6a6a;--no:#6a6a6a;--rausch:#ff385c;--cta:#e00b41;--lift:0 0 0 1px rgba(0,0,0,.02),0 2px 6px rgba(0,0,0,.04),0 4px 8px rgba(0,0,0,.1)}
+body{font:16px/1.5 "Pretendard Variable",-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.ds{color:#3f3f3f}
+/* 첫 화면: 사진 위로 흰 종이가 올라온다 */
+.hero{padding-bottom:8px}
+.cover{display:flex;flex-direction:column;margin-bottom:24px}
+.cover img{order:-1;height:clamp(300px,88vw,460px);object-position:30% 100%}
+.cover h1{position:relative;margin:-24px 0 0;padding:28px max(5vw,16px) 0;border-radius:24px 24px 0 0;background:#fff;color:var(--ink);font:700 32px/1.25 inherit;font-family:inherit;font-size:32px;font-weight:700;text-align:center;letter-spacing:-.02em}
+.cover h1 span{display:inline;font-size:inherit;line-height:inherit;margin:0}
+.lead{padding-top:8px;text-align:center}.lead .sub{font-size:16px;color:var(--mute);line-height:1.5}
+.cta{display:flex;justify-content:center;border-radius:8px;background:var(--cta);color:#fff;font-weight:600;padding:0 24px}
+.cta:active{background:#b32505}
+/* 예약 카드의 날짜 칸처럼 */
+.facts{gap:0;border:1px solid #b0b0b0;border-radius:14px;margin:0 0 12px;align-content:stretch}
+.facts div{padding:14px clamp(12px,4vw,16px)}.facts div:nth-child(even){border-left:1px solid #b0b0b0}.facts div:nth-child(n+3){border-top:1px solid #b0b0b0}
+.facts dt{font-size:12px;font-weight:600}.facts dd{color:var(--mute)}.facts b{font-size:clamp(16px,5vw,22px);font-weight:600;color:var(--ink)}
+.hotel{border-radius:14px;padding:24px;box-shadow:var(--lift)}.hotel .zh{font-weight:600}
+.btn,.hotel .btn{border:1px solid var(--ink);border-radius:8px;font-weight:600;padding:0 16px}
+.wx{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}.wx div{color:var(--mute)}.wx b{font-size:16px;font-weight:600;color:var(--ink)}
+.hero .wrap>.sub{color:var(--mute)}
+/* 탭: 채우지 않고 굵은 밑줄 */
+nav.scroll{border-bottom:1px solid var(--line)}
+nav a{font-weight:600;min-height:56px;border-block:3px solid transparent}
+nav a[href][aria-current]{background:none;color:var(--ink);border-bottom-color:var(--ink)}
+section.band[id]{scroll-margin-top:calc(8px - clamp(64px,7vw,88px))}
+/* 구역 제목 */
+h2.sec,.day{border-top:1px solid var(--line);padding-top:40px}
+h2.sec .n,.dayhead .n{font:700 30px/1.25 "Pretendard Variable",-apple-system,system-ui,"Apple SD Gothic Neo",sans-serif;letter-spacing:-.02em;color:var(--ink)}
+h2.sec .t{font-size:16px;font-weight:400;color:var(--mute);margin-top:4px}
+.dayhead{display:block;margin-bottom:24px}.dayhead h2,.dayhead .d{display:inline;width:auto}.dayhead .n{display:block}.dayhead .t{font-size:16px;font-weight:400;color:var(--mute)}.dayhead .d{font-size:16px}.dayhead .d::before{content:" · "}
+.day{margin-top:40px}
+h3,.h3s{font-weight:600}.h3s{font-size:20px;letter-spacing:-.01em}
+/* 일정: 사진을 크게, 옆으로 넘긴다 */
+ol.steps i{background:var(--ink);font-family:inherit;font-weight:600}ol.steps li.s-opt i{border:1px solid var(--ink);color:var(--ink);line-height:20px}
+ol.steps li::before{width:1px;left:11px}ol.steps li{padding-bottom:28px}
+.st{font-weight:600;font-size:17px}
+.mlink,.src a,.pl a,.opt .src a,table.taxi td a,.opt details>summary{color:var(--ink);font-weight:500;font-size:14px;text-decoration:underline}
+.opt details>summary{font-weight:600}
+.tag{background:#fff;border:1px solid var(--line);border-radius:99px;color:var(--ink);font-size:12px;font-weight:600}
+.mds{gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:12px 0 4px}
+.mds a{flex:0 0 auto;width:min(248px,64vw);scroll-snap-align:start}.mds a:only-child{width:min(340px,100%)}
+.mds img,.mds .vid::after{aspect-ratio:4/3}.mds img{border-radius:14px}.mds small{font-size:14px;margin-top:8px}
+@media(max-width:600px){.steps .mds{margin-right:calc(-1*max(5vw,16px));padding-right:max(5vw,16px)}}
+.fl .mds{overflow:visible}.fl .mds a,.fl .mds a:only-child{width:100%}.fl .mds img,.fl .mds .vid::after{aspect-ratio:1}.fl .mds small{font-size:12px;margin-top:4px}.fl b{font-weight:600}
+/* 고르는 버튼 */
+.toggles button{border:1px solid var(--line);border-radius:99px;font-size:14px}.toggles button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:600}
+#omap,#lmap{border-radius:14px}
+/* 상자 */
+.box.warn,.box.key{background:var(--card);border-radius:14px;padding:24px}
+.opt.ok{background:#fff;border-radius:14px;padding:24px;box-shadow:var(--lift);margin-bottom:24px}
+.opt.ok .v{border-radius:99px;padding:4px 10px;font-size:12px;box-shadow:var(--lift)}
+.opt .nm,.pc .nm{font-size:16px;font-weight:600}.opt .pr{font-size:18px;font-weight:600}.opt .why{color:#3f3f3f}
+.sum span{font-size:18px;font-weight:600}.sum b{font-weight:400}.sum div:first-child span{font-size:22px}
+/* 밤 계획도 흰 바탕, 사진은 둥근 모서리로 */
+#evening.band{color-scheme:light;--c:var(--ink);margin-top:0;padding-block:clamp(64px,7vw,88px) 0;scroll-margin-top:calc(8px - clamp(64px,7vw,88px))}
+#evening .night{width:100%;margin:0 0 24px;border-radius:14px;height:clamp(260px,78vw,420px)}
+#evening .scroll{clear:none}
+/* 상품 */
+.pc:not(.x){border:0;padding:0}.pc img{background:#fff;border:1px solid var(--line);border-radius:14px}.pc .noimg{background:var(--card);color:var(--ink);border-radius:14px;font-weight:600}
+.pb{font-size:14px;line-height:1.5;padding:0}.pc .zh{font-size:14px;color:var(--mute)}
+ul.chk input{accent-color:var(--ink)}
+/* 연락처: 호스트 카드 */
+.contact{gap:16px}.contact .box:not(.warn){border:1px solid var(--line);border-radius:14px;padding:24px}
+#view{border-radius:14px}
+@media(min-width:900px){
+.cover{display:grid;grid-template-columns:minmax(0,1fr) auto;max-width:1100px;margin:0 auto 32px;padding-top:32px;row-gap:24px;align-items:end}
+.cover h1{grid-area:1/1;margin:0;padding:0;text-align:left;border-radius:0}.lead{grid-area:1/2;display:flex;gap:24px;align-items:center;padding:0;text-align:right}.lead .sub{margin:0;font-size:14px}
+.cover img{grid-area:2/1/3/3;height:460px;border-radius:14px;object-position:50% 100%}
+.hotel{align-self:start}#evening .night{float:none}}
+@media(min-width:900px) and (max-width:1222px){.cover{margin-inline:max(5vw,16px)}}
